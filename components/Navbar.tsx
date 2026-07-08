@@ -24,26 +24,37 @@ export default function Navbar() {
       top: 0,
       zIndex: 50,
     }}>
-      <div className="max-w-7xl mx-auto px-4" style={{ display: 'flex', alignItems: 'center', height: '56px', gap: '4px' }}>
+      <div style={{
+        display: 'flex',
+        alignItems: 'center',
+        minHeight: '68px',
+        gap: '14px',
+        width: '100%',
+        maxWidth: '1440px',
+        margin: '0 auto',
+        padding: '0 28px',
+      }}>
         <Link href="/" style={{
-          fontSize: '16px',
-          fontWeight: '800',
+          fontSize: '24px',
+          fontWeight: '900',
           color: '#c8a96e',
           textDecoration: 'none',
-          marginRight: '16px',
+          marginRight: '18px',
           whiteSpace: 'nowrap',
+          letterSpacing: '-0.03em',
+          lineHeight: 1,
         }}>
           PoE2 Tools
         </Link>
-        <div style={{ display: 'flex', gap: '2px', overflowX: 'auto', flex: 1 }}>
+        <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', flex: 1, alignItems: 'center' }}>
           {NAV_LINKS.map(link => (
             <Link
               key={link.href}
               href={link.href}
               style={{
-                padding: '6px 10px',
-                borderRadius: '4px',
-                fontSize: '12px',
+                padding: '10px 14px',
+                borderRadius: '8px',
+                fontSize: '15px',
                 fontWeight: pathname === link.href ? '700' : '400',
                 color: pathname === link.href ? '#c8a96e' : '#8a8aaa',
                 background: pathname === link.href ? 'rgba(200,169,110,0.1)' : 'transparent',

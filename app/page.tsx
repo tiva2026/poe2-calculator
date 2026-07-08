@@ -43,6 +43,13 @@ const DAMAGE_COLORS: Record<string, string> = {
   Chaos: '#c040c0',
 };
 
+const PAGE_SHELL = {
+  width: '100%',
+  maxWidth: '1180px',
+  margin: '0 auto',
+  padding: '0 28px',
+};
+
 export default function HomePage() {
   const topBuilds = getTopBuilds(6);
 
@@ -57,69 +64,74 @@ export default function HomePage() {
       <section style={{
         background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,169,110,0.12) 0%, transparent 70%)',
         borderBottom: '1px solid #2a2a3a',
-        padding: '80px 24px 64px',
-        textAlign: 'center',
+        padding: '96px 0 76px',
       }}>
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs mb-8" style={{
-          background: 'rgba(200,169,110,0.08)',
-          border: '1px solid rgba(200,169,110,0.25)',
-          color: '#c8a96e',
-          fontWeight: '500',
-        }}>
-          ⚡ Path of Exile 2 · Lightweight Build Toolkit
-        </div>
-        <h1 style={{ 
-          fontSize: '56px', 
-          fontWeight: '800', 
-          color: '#e8d5b0', 
-          lineHeight: '1.1',
-          marginBottom: '20px',
-          letterSpacing: '-0.02em',
-        }}>
-          Build smarter.<br />
-          Progress faster.
-        </h1>
-        <p style={{ 
-          color: '#8a8aaa', 
-          fontSize: '18px', 
-          maxWidth: '560px', 
-          margin: '0 auto 40px',
-          lineHeight: '1.6',
-        }}>
-          Compare starter build templates, learn PoE2 through a 7-day progression path, and sanity-check league migration changes.
-        </p>
-        <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link href="/copilot" style={{
-            padding: '14px 28px',
-            background: 'linear-gradient(180deg, #c8a96e 0%, #9a7a4a 100%)',
-            border: '1px solid #e8c98e',
-            borderRadius: '6px',
-            color: '#0a0a0f',
-            fontWeight: '700',
-            fontSize: '15px',
-            textDecoration: 'none',
-            boxShadow: '0 2px 8px rgba(200,169,110,0.3)',
-          }}>
-            Get AI Build Recommendations
-          </Link>
-          <Link href="/journey" style={{
-            padding: '14px 28px',
-            background: 'rgba(255,255,255,0.03)',
-            border: '1px solid rgba(255,255,255,0.1)',
-            borderRadius: '6px',
-            color: '#e8d5b0',
-            fontWeight: '600',
-            fontSize: '15px',
-            textDecoration: 'none',
-          }}>
-            Start 7-Day Journey
-          </Link>
+        <div style={PAGE_SHELL}>
+          <div style={{ maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs mb-8" style={{
+              background: 'rgba(200,169,110,0.08)',
+              border: '1px solid rgba(200,169,110,0.25)',
+              color: '#c8a96e',
+              fontWeight: '500',
+            }}>
+              ⚡ Path of Exile 2 · Lightweight Build Toolkit
+            </div>
+            <h1 style={{
+              fontSize: '56px',
+              fontWeight: '800',
+              color: '#e8d5b0',
+              lineHeight: '1.1',
+              marginBottom: '20px',
+              letterSpacing: '-0.02em',
+            }}>
+              Build smarter.<br />
+              Progress faster.
+            </h1>
+            <p style={{
+              color: '#8a8aaa',
+              fontSize: '18px',
+              maxWidth: '620px',
+              margin: '0 auto 40px',
+              lineHeight: '1.6',
+            }}>
+              Compare starter build templates, learn PoE2 through a 7-day progression path, and sanity-check league migration changes.
+            </p>
+            <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <Link href="/copilot" style={{
+                minWidth: '320px',
+                padding: '16px 30px',
+                background: 'linear-gradient(180deg, #c8a96e 0%, #9a7a4a 100%)',
+                border: '1px solid #e8c98e',
+                borderRadius: '8px',
+                color: '#0a0a0f',
+                fontWeight: '700',
+                fontSize: '15px',
+                textDecoration: 'none',
+                boxShadow: '0 2px 8px rgba(200,169,110,0.3)',
+              }}>
+                Get AI Build Recommendations
+              </Link>
+              <Link href="/journey" style={{
+                minWidth: '260px',
+                padding: '16px 30px',
+                background: 'rgba(255,255,255,0.03)',
+                border: '1px solid rgba(255,255,255,0.1)',
+                borderRadius: '8px',
+                color: '#e8d5b0',
+                fontWeight: '600',
+                fontSize: '15px',
+                textDecoration: 'none',
+              }}>
+                Start 7-Day Journey
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Season info card */}
-      <section style={{ padding: '32px 24px 0' }}>
-        <div className="max-w-5xl mx-auto">
+      <section style={{ padding: '40px 0 0' }}>
+        <div style={PAGE_SHELL}>
           <div style={{
             background: '#12121a',
             border: '1px solid #2a2a3a',
@@ -176,8 +188,8 @@ export default function HomePage() {
       </section>
 
       {/* 3 Core Features */}
-      <section style={{ padding: '48px 24px' }}>
-        <div className="max-w-5xl mx-auto">
+      <section style={{ padding: '56px 0' }}>
+        <div style={PAGE_SHELL}>
           <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0', textAlign: 'center', marginBottom: '32px' }}>
             Three Core Tools
           </h2>
@@ -222,8 +234,8 @@ export default function HomePage() {
       </section>
 
       {/* Top Builds */}
-      <section style={{ padding: '0 24px 64px' }}>
-        <div className="max-w-5xl mx-auto">
+      <section style={{ padding: '0 0 72px' }}>
+        <div style={PAGE_SHELL}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
             <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0' }}>
               🧭 Starter Build Templates
@@ -293,7 +305,7 @@ export default function HomePage() {
         padding: '32px 24px',
         textAlign: 'center',
       }}>
-        <div className="max-w-5xl mx-auto">
+        <div style={PAGE_SHELL}>
           <div style={{ display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap', marginBottom: '16px' }}>
             {[
               { href: '/builds', label: 'Build Library' },

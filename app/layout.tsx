@@ -25,7 +25,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-screen" style={{ background: 'var(--background)', color: 'var(--foreground)' }}>
         <Navbar />
-        <main style={{ paddingTop: '72px' }}>
+        <main>
           {children}
         </main>
         <footer className="border-t mt-16 py-8 text-center text-sm" style={{ borderColor: '#2a2a3a', color: '#6b6b8a' }}>
