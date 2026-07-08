@@ -53,7 +53,7 @@ export default async function BuildDetailPage({ params }: Props) {
         borderBottom: '1px solid #2a2a3a',
         padding: '32px 24px',
       }}>
-        <div className="max-w-6xl mx-auto">
+        <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', padding: '0 32px' }}>
           <div style={{ marginBottom: '8px' }}>
             <Link href="/builds" style={{ color: '#6b6b8a', fontSize: '13px', textDecoration: 'none' }}>
                 ← Back to Build Library
@@ -113,7 +113,7 @@ export default async function BuildDetailPage({ params }: Props) {
       </div>
 
       {/* Main content */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
+      <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', padding: '34px 32px 64px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '20px' }}>
 
           {/* Left: Core Skills */}

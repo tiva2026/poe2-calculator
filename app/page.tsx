@@ -190,7 +190,7 @@ export default function HomePage() {
       {/* 3 Core Features */}
       <section style={{ padding: '56px 0' }}>
         <div style={PAGE_SHELL}>
-          <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0', textAlign: 'center', marginBottom: '32px' }}>
+          <h2 style={{ fontSize: '32px', fontWeight: '800', color: '#e8d5b0', textAlign: 'center', marginBottom: '36px', letterSpacing: '-0.02em' }}>
             Three Core Tools
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
@@ -200,16 +200,16 @@ export default function HomePage() {
                   background: '#12121a',
                   border: `1px solid ${f.color}30`,
                   borderRadius: '8px',
-                  padding: '24px',
+                  padding: '30px',
                   height: '100%',
                   transition: 'border-color 0.2s',
                 }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '12px' }}>
-                    <span style={{ fontSize: '32px' }}>{f.icon}</span>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '18px' }}>
+                    <span style={{ fontSize: '36px' }}>{f.icon}</span>
                     <span style={{
-                      fontSize: '10px',
-                      padding: '2px 8px',
-                      borderRadius: '3px',
+                      fontSize: '13px',
+                      padding: '5px 10px',
+                      borderRadius: '6px',
                       background: `${f.color}15`,
                       border: `1px solid ${f.color}40`,
                       color: f.color,
@@ -217,13 +217,13 @@ export default function HomePage() {
                       {f.badge}
                     </span>
                   </div>
-                  <h3 style={{ fontSize: '18px', fontWeight: '700', color: '#e8d5b0', marginBottom: '8px' }}>
+                  <h3 style={{ fontSize: '24px', fontWeight: '800', color: '#e8d5b0', marginBottom: '12px', letterSpacing: '-0.01em' }}>
                     {f.title}
                   </h3>
-                  <p style={{ fontSize: '13px', color: '#8a8aaa', lineHeight: '1.6' }}>
+                  <p style={{ fontSize: '17px', color: '#8a8aaa', lineHeight: '1.65' }}>
                     {f.desc}
                   </p>
-                  <div style={{ marginTop: '16px', fontSize: '12px', color: f.color, fontWeight: '600' }}>
+                  <div style={{ marginTop: '22px', fontSize: '16px', color: f.color, fontWeight: '700' }}>
                     Explore →
                   </div>
                 </div>
@@ -237,14 +237,14 @@ export default function HomePage() {
       <section style={{ padding: '0 0 72px' }}>
         <div style={PAGE_SHELL}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0' }}>
+            <h2 style={{ fontSize: '30px', fontWeight: '800', color: '#e8d5b0', letterSpacing: '-0.02em' }}>
               🧭 Starter Build Templates
             </h2>
-            <Link href="/builds" style={{ fontSize: '13px', color: '#c8a96e', textDecoration: 'none' }}>
+            <Link href="/builds" style={{ fontSize: '16px', color: '#c8a96e', textDecoration: 'none', fontWeight: 700 }}>
               View All →
             </Link>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px' }}>
             {topBuilds.map(build => {
               const dmgColor = DAMAGE_COLORS[build.damageType] ?? '#c8a96e';
               return (
@@ -253,23 +253,23 @@ export default function HomePage() {
                     background: '#12121a',
                     border: '1px solid #2a2a3a',
                     borderRadius: '8px',
-                    padding: '16px',
+                    padding: '24px',
                     transition: 'border-color 0.2s',
                   }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '8px' }}>
-                      <div>
-                        <div style={{ fontSize: '14px', fontWeight: '700', color: '#e8d5b0', marginBottom: '2px' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto', gap: '14px', alignItems: 'flex-start', marginBottom: '12px' }}>
+                      <div style={{ minWidth: 0 }}>
+                        <div style={{ fontSize: '20px', fontWeight: '800', color: '#e8d5b0', marginBottom: '6px', lineHeight: 1.3 }}>
                           {build.name}
                         </div>
-                        <div style={{ fontSize: '11px', color: '#6b6b8a' }}>{build.class}</div>
+                        <div style={{ fontSize: '14px', color: '#6b6b8a' }}>{build.class}</div>
                       </div>
-                      <div style={{ fontSize: '12px', color: '#c8a96e' }}>{build.likes.toLocaleString()} samples</div>
+                      <div style={{ fontSize: '14px', color: '#c8a96e', fontWeight: 700, textAlign: 'right' }}>{build.likes.toLocaleString()} samples</div>
                     </div>
-                    <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '8px' }}>
+                    <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '12px' }}>
                       <span style={{
-                        fontSize: '10px',
-                        padding: '2px 6px',
-                        borderRadius: '3px',
+                        fontSize: '13px',
+                        padding: '5px 9px',
+                        borderRadius: '6px',
                         background: `${dmgColor}15`,
                         border: `1px solid ${dmgColor}40`,
                         color: dmgColor,
@@ -277,9 +277,9 @@ export default function HomePage() {
                         {build.damageType}
                       </span>
                       <span style={{
-                        fontSize: '10px',
-                        padding: '2px 6px',
-                        borderRadius: '3px',
+                        fontSize: '13px',
+                        padding: '5px 9px',
+                        borderRadius: '6px',
                         background: '#1a1a2a',
                         border: '1px solid #3a3a5a',
                         color: '#8a8aaa',
@@ -287,7 +287,7 @@ export default function HomePage() {
                         {build.defenseType}
                       </span>
                     </div>
-                    <div style={{ fontSize: '11px', color: '#6b6b8a' }}>
+                    <div style={{ fontSize: '14px', color: '#6b6b8a' }}>
                       {'★'.repeat(build.difficulty)}{'☆'.repeat(5 - build.difficulty)} Difficulty
                     </div>
                   </div>

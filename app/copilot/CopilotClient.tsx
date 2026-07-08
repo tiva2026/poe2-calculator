@@ -126,17 +126,18 @@ export default function CopilotClient() {
         </p>
       </div>
 
-      <div className="max-w-5xl mx-auto px-4 py-10">
+      <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', padding: '48px 32px 72px' }}>
         {/* Input Form */}
         <form onSubmit={handleSubmit} className="mb-10">
           <div style={{
             background: '#12121a',
             border: '1px solid #2a2a3a',
-            borderRadius: '8px',
-            padding: '24px',
+            borderRadius: '14px',
+            padding: '32px',
+            boxShadow: '0 18px 42px rgba(0,0,0,0.22)',
           }}>
             {/* Main input */}
-            <label style={{ display: 'block', color: '#c8a96e', fontSize: '13px', fontWeight: '600', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+            <label style={{ display: 'block', color: '#c8a96e', fontSize: '16px', fontWeight: '800', marginBottom: '12px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
               Describe Your Build Style
             </label>
             <textarea
@@ -148,10 +149,11 @@ export default function CopilotClient() {
                 width: '100%',
                 background: '#0a0a12',
                 border: '1px solid #3a3a5a',
-                borderRadius: '4px',
+                borderRadius: '8px',
                 color: '#e8d5b0',
-                padding: '12px',
-                fontSize: '14px',
+                padding: '16px',
+                fontSize: '18px',
+                lineHeight: 1.55,
                 resize: 'vertical',
                 outline: 'none',
                 boxSizing: 'border-box',
@@ -159,16 +161,16 @@ export default function CopilotClient() {
             />
 
             {/* Example queries */}
-            <div style={{ marginTop: '8px', display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+            <div style={{ marginTop: '14px', display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
               {EXAMPLE_QUERIES.map(q => (
                 <button
                   key={q}
                   type="button"
                   onClick={() => setDescription(q)}
                   style={{
-                    fontSize: '11px',
-                    padding: '3px 10px',
-                    borderRadius: '3px',
+                    fontSize: '14px',
+                    padding: '7px 12px',
+                    borderRadius: '6px',
                     background: '#1a1a2a',
                     border: '1px solid #3a3a5a',
                     color: '#8a8aaa',
@@ -186,7 +188,7 @@ export default function CopilotClient() {
               onClick={() => setShowAdvanced(!showAdvanced)}
               style={{
                 marginTop: '16px',
-                fontSize: '12px',
+                fontSize: '15px',
                 color: '#c8a96e',
                 background: 'none',
                 border: 'none',
@@ -201,12 +203,12 @@ export default function CopilotClient() {
               <div style={{
                 marginTop: '16px',
                 display: 'grid',
-                gridTemplateColumns: 'repeat(2, 1fr)',
+                gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
                 gap: '16px',
               }}>
                 {/* Class */}
                 <div>
-                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '12px', marginBottom: '6px' }}>Preferred Class</label>
+                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '14px', marginBottom: '8px' }}>Preferred Class</label>
                   <select
                     value={preferredClass}
                     onChange={e => setPreferredClass(e.target.value)}
@@ -214,10 +216,10 @@ export default function CopilotClient() {
                       width: '100%',
                       background: '#0a0a12',
                       border: '1px solid #3a3a5a',
-                      borderRadius: '4px',
+                      borderRadius: '7px',
                       color: '#e8d5b0',
-                      padding: '8px',
-                      fontSize: '13px',
+                      padding: '10px',
+                      fontSize: '15px',
                     }}
                   >
                     <option value="">Any class</option>
@@ -227,7 +229,7 @@ export default function CopilotClient() {
 
                 {/* Damage */}
                 <div>
-                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '12px', marginBottom: '6px' }}>Preferred Damage Type</label>
+                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '14px', marginBottom: '8px' }}>Preferred Damage Type</label>
                   <select
                     value={preferredDamage}
                     onChange={e => setPreferredDamage(e.target.value)}
@@ -235,10 +237,10 @@ export default function CopilotClient() {
                       width: '100%',
                       background: '#0a0a12',
                       border: '1px solid #3a3a5a',
-                      borderRadius: '4px',
+                      borderRadius: '7px',
                       color: '#e8d5b0',
-                      padding: '8px',
-                      fontSize: '13px',
+                      padding: '10px',
+                      fontSize: '15px',
                     }}
                   >
                     <option value="">Any damage type</option>
@@ -248,7 +250,7 @@ export default function CopilotClient() {
 
                 {/* Defense */}
                 <div>
-                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '12px', marginBottom: '6px' }}>Preferred Defense Type</label>
+                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '14px', marginBottom: '8px' }}>Preferred Defense Type</label>
                   <select
                     value={preferredDefense}
                     onChange={e => setPreferredDefense(e.target.value)}
@@ -256,10 +258,10 @@ export default function CopilotClient() {
                       width: '100%',
                       background: '#0a0a12',
                       border: '1px solid #3a3a5a',
-                      borderRadius: '4px',
+                      borderRadius: '7px',
                       color: '#e8d5b0',
-                      padding: '8px',
-                      fontSize: '13px',
+                      padding: '10px',
+                      fontSize: '15px',
                     }}
                   >
                     <option value="">Any defense type</option>
@@ -269,7 +271,7 @@ export default function CopilotClient() {
 
                 {/* Difficulty */}
                 <div>
-                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '12px', marginBottom: '6px' }}>Difficulty Preference</label>
+                  <label style={{ display: 'block', color: '#8a8aaa', fontSize: '14px', marginBottom: '8px' }}>Difficulty Preference</label>
                   <select
                     value={difficulty}
                     onChange={e => setDifficulty(e.target.value)}
@@ -277,10 +279,10 @@ export default function CopilotClient() {
                       width: '100%',
                       background: '#0a0a12',
                       border: '1px solid #3a3a5a',
-                      borderRadius: '4px',
+                      borderRadius: '7px',
                       color: '#e8d5b0',
-                      padding: '8px',
-                      fontSize: '13px',
+                      padding: '10px',
+                      fontSize: '15px',
                     }}
                   >
                     <option value="">Any difficulty</option>
@@ -308,7 +310,7 @@ export default function CopilotClient() {
                 borderRadius: '4px',
                 color: '#0a0a0f',
                 fontWeight: '700',
-                fontSize: '15px',
+                fontSize: '18px',
                 cursor: loading ? 'not-allowed' : 'pointer',
                 textTransform: 'uppercase',
                 letterSpacing: '1px',

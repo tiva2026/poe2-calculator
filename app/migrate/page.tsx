@@ -111,7 +111,7 @@ export default function MigratePage() {
         </p>
       </div>
 
-      <div className="max-w-5xl mx-auto px-4 py-10">
+      <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', padding: '48px 32px 72px' }}>
         {/* Season info */}
         <div style={{
           background: '#12121a',

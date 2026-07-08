@@ -397,3 +397,22 @@ body > * {
     display: none;
   }
 }
+
+@media (max-width: 900px) {
+  .builds-hero-grid,
+  .builds-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .builds-layout {
+    padding: 24px 18px 48px !important;
+  }
+
+  .builds-filter-panel {
+    width: 100% !important;
+  }
+
+  .builds-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

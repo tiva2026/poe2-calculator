@@ -375,7 +375,7 @@ export default function JourneyPage() {
         borderBottom: '1px solid #2a2a3a',
         padding: '24px',
       }}>
-        <div className="max-w-4xl mx-auto">
+        <div style={{ width: '100%', maxWidth: '960px', margin: '0 auto', padding: '0 32px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
             <div>
               <h1 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0' }}>
@@ -425,7 +425,7 @@ export default function JourneyPage() {
         </div>
       </div>
 
-      <div className="max-w-4xl mx-auto px-4 py-8">
+      <div style={{ width: '100%', maxWidth: '960px', margin: '0 auto', padding: '34px 32px 64px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
           {/* Build Task */}
           <TaskCard

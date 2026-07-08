@@ -71,16 +71,16 @@ async function BuildsBrowser({
         borderBottom: '1px solid #2a2a3a',
         padding: '32px 24px',
       }}>
-        <div className="max-w-7xl mx-auto">
-          <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(280px, 420px)', gap: '24px', alignItems: 'start' }}>
+        <div style={{ width: '100%', maxWidth: '1320px', margin: '0 auto', padding: '0 32px' }}>
+          <div className="builds-hero-grid" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(320px, 440px)', gap: '32px', alignItems: 'start' }}>
             <div>
-              <h1 style={{ fontSize: '28px', fontWeight: '700', color: '#e8d5b0', marginBottom: '4px' }}>
+              <h1 style={{ fontSize: '36px', fontWeight: '800', color: '#e8d5b0', marginBottom: '10px', letterSpacing: '-0.02em' }}>
                 Build Library
               </h1>
-              <p style={{ color: '#8a8aaa', fontSize: '14px' }}>
+              <p style={{ color: '#8a8aaa', fontSize: '18px', lineHeight: 1.5 }}>
                 {filtered.length} synced archetypes · Filter by class, damage type, and defense type
               </p>
-              <p style={{ color: '#6b6b8a', fontSize: '12px', marginTop: '8px', maxWidth: '760px', lineHeight: 1.6 }}>
+              <p style={{ color: '#6b6b8a', fontSize: '15px', marginTop: '12px', maxWidth: '820px', lineHeight: 1.7 }}>
                 Generated from poe2db skill tags, poe.ninja {BUILD_DATA_META.league.name} character search dimensions,
                 and official forum community build guides. Last sync: {new Date(BUILD_DATA_META.generatedAt).toISOString().slice(0, 10)}.
               </p>
@@ -91,9 +91,25 @@ async function BuildsBrowser({
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 py-8" style={{ display: 'flex', gap: '24px' }}>
+      <div className="builds-layout" style={{
+        width: '100%',
+        maxWidth: '1320px',
+        margin: '0 auto',
+        padding: '34px 32px 64px',
+        display: 'grid',
+        gridTemplateColumns: '220px minmax(0, 1fr)',
+        gap: '28px',
+        alignItems: 'start',
+      }}>
         {/* Sidebar filters */}
-        <aside style={{ width: '200px', flexShrink: 0 }}>
+        <aside className="builds-filter-panel" style={{
+          width: '220px',
+          flexShrink: 0,
+          background: 'rgba(18,18,26,0.55)',
+          border: '1px solid rgba(70,70,104,0.45)',
+          borderRadius: '12px',
+          padding: '18px',
+        }}>
           <FilterGroup
             title="Class"
             options={CLASSES}
@@ -135,38 +151,38 @@ async function BuildsBrowser({
               </Link>
             </div>
           ) : (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }}>
+            <div className="builds-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(330px, 1fr))', gap: '20px' }}>
               {filtered.map(build => {
                 const dmgColor = DAMAGE_COLORS[build.damageType] ?? '#c8a96e';
                 return (
                   <Link key={build.id} href={`/builds/${build.id}`} style={{ textDecoration: 'none' }}>
-                    <div style={{
-                      background: '#12121a',
-                      border: '1px solid #2a2a3a',
-                      borderRadius: '8px',
-                      padding: '16px',
+                    <div className="poe-card" style={{
+                      borderRadius: '12px',
+                      padding: '24px',
                       height: '100%',
                     }}>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '10px' }}>
-                        <div>
-                          <div style={{ fontSize: '15px', fontWeight: '700', color: '#e8d5b0', marginBottom: '2px' }}>
+                      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto', gap: '18px', alignItems: 'start', marginBottom: '14px' }}>
+                        <div style={{ minWidth: 0 }}>
+                          <div style={{ fontSize: '21px', fontWeight: '800', color: '#e8d5b0', marginBottom: '8px', lineHeight: 1.25, letterSpacing: '-0.01em' }}>
                             {build.name}
                           </div>
-                          <div style={{ fontSize: '11px', color: '#6b6b8a' }}>
+                          <div style={{ fontSize: '15px', color: '#777696' }}>
                             {build.class}{build.ascendancy ? ` · ${build.ascendancy}` : ''}
                           </div>
                         </div>
-                        <div style={{ fontSize: '13px', color: '#c8a96e', fontWeight: '600' }}>
-                          {build.likes.toLocaleString()}
+                        <div style={{ textAlign: 'right' }}>
+                          <div style={{ fontSize: '18px', color: '#c8a96e', fontWeight: '800', lineHeight: 1 }}>
+                            {build.likes.toLocaleString()}
+                          </div>
+                          <div style={{ fontSize: '12px', color: '#6b6b8a', marginTop: '4px' }}>sample est.</div>
                         </div>
-                        <div style={{ fontSize: '10px', color: '#6b6b8a' }}>sample est.</div>
                       </div>
 
-                      <div style={{ display: 'flex', gap: '5px', flexWrap: 'wrap', marginBottom: '10px' }}>
+                      <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
                         <span style={{
-                          fontSize: '10px',
-                          padding: '2px 7px',
-                          borderRadius: '3px',
+                          fontSize: '13px',
+                          padding: '5px 10px',
+                          borderRadius: '6px',
                           background: `${dmgColor}15`,
                           border: `1px solid ${dmgColor}40`,
                           color: dmgColor,
@@ -174,9 +190,9 @@ async function BuildsBrowser({
                           {build.damageType}
                         </span>
                         <span style={{
-                          fontSize: '10px',
-                          padding: '2px 7px',
-                          borderRadius: '3px',
+                          fontSize: '13px',
+                          padding: '5px 10px',
+                          borderRadius: '6px',
                           background: '#1a1a2a',
                           border: '1px solid #3a3a5a',
                           color: '#8a8aaa',
@@ -185,9 +201,9 @@ async function BuildsBrowser({
                         </span>
                         {build.gameStage.slice(0, 2).map(s => (
                           <span key={s} style={{
-                            fontSize: '10px',
-                            padding: '2px 7px',
-                            borderRadius: '3px',
+                            fontSize: '13px',
+                            padding: '5px 10px',
+                            borderRadius: '6px',
                             background: 'rgba(80,200,120,0.08)',
                             border: '1px solid rgba(80,200,120,0.25)',
                             color: '#50c878',
@@ -197,16 +213,16 @@ async function BuildsBrowser({
                         ))}
                       </div>
 
-                      <div style={{ marginBottom: '10px' }}>
-                        <div style={{ fontSize: '10px', color: '#6b6b8a', marginBottom: '4px' }}>Core Skills</div>
-                        <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap' }}>
+                      <div style={{ marginBottom: '18px' }}>
+                        <div style={{ fontSize: '13px', color: '#6b6b8a', marginBottom: '8px' }}>Core Skills</div>
+                        <div style={{ display: 'flex', gap: '7px', flexWrap: 'wrap' }}>
                           {build.coreSkills.slice(0, 3).map(skill => (
                             <span key={skill} style={{
-                              fontSize: '10px',
-                              padding: '2px 6px',
+                              fontSize: '13px',
+                              padding: '5px 9px',
                               background: '#0a0a12',
                               border: '1px solid #2a2a3a',
-                              borderRadius: '3px',
+                              borderRadius: '5px',
                               color: '#8a8aaa',
                             }}>
                               {skill}
@@ -216,13 +232,13 @@ async function BuildsBrowser({
                       </div>
 
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                        <div style={{ fontSize: '11px', color: '#c8a96e' }}>
+                        <div style={{ fontSize: '15px', color: '#c8a96e' }}>
                           {'★'.repeat(build.difficulty)}{'☆'.repeat(5 - build.difficulty)}
                         </div>
-                        <div style={{ fontSize: '11px', color: '#50c878' }}>
+                        <div style={{ fontSize: '15px', color: '#50c878', fontWeight: 700 }}>
                           {build.dpsEstimate}
                         </div>
-                        <div style={{ fontSize: '10px', color: '#6b6b8a' }}>source rank</div>
+                        <div style={{ fontSize: '12px', color: '#6b6b8a' }}>source rank</div>
                       </div>
                     </div>
                   </Link>
@@ -252,30 +268,30 @@ function DataSourcesPanel() {
       style={{
         background: 'linear-gradient(135deg, rgba(200,169,110,0.12), rgba(80,200,120,0.05))',
         border: '1px solid rgba(200,169,110,0.28)',
-        borderRadius: '12px',
-        padding: '16px',
+        borderRadius: '14px',
+        padding: '22px',
         boxShadow: '0 18px 42px rgba(0,0,0,0.22)',
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px', marginBottom: '12px' }}>
         <div>
-          <div style={{ fontSize: '11px', color: '#c8a96e', fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+          <div style={{ fontSize: '15px', color: '#c8a96e', fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase' }}>
             Data Sources / Last Sync
           </div>
-          <div style={{ fontSize: '12px', color: '#8a8aaa', marginTop: '4px' }}>
+          <div style={{ fontSize: '15px', color: '#8a8aaa', marginTop: '8px' }}>
             {BUILD_DATA_META.league.name} · {BUILD_DATA_META.league.snapshotVersion ?? 'live snapshot'}
           </div>
         </div>
-        <div style={{ color: '#e8d5b0', fontSize: '12px', fontWeight: 700 }}>
+        <div style={{ color: '#e8d5b0', fontSize: '15px', fontWeight: 700 }}>
           {new Date(BUILD_DATA_META.generatedAt).toISOString().slice(0, 10)}
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '8px', marginBottom: '12px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '10px', marginBottom: '16px' }}>
         {stats.map((stat) => (
-          <div key={stat.label} style={{ background: 'rgba(10,10,18,0.55)', border: '1px solid rgba(255,255,255,0.06)', borderRadius: '8px', padding: '8px' }}>
-            <div style={{ color: '#e8d5b0', fontSize: '14px', fontWeight: 800 }}>{stat.value}</div>
-            <div style={{ color: '#6b6b8a', fontSize: '10px', marginTop: '2px' }}>{stat.label}</div>
+          <div key={stat.label} style={{ background: 'rgba(10,10,18,0.55)', border: '1px solid rgba(255,255,255,0.06)', borderRadius: '10px', padding: '12px' }}>
+            <div style={{ color: '#e8d5b0', fontSize: '20px', fontWeight: 800 }}>{stat.value}</div>
+            <div style={{ color: '#6b6b8a', fontSize: '13px', marginTop: '4px' }}>{stat.label}</div>
           </div>
         ))}
       </div>
@@ -292,8 +308,8 @@ function DataSourcesPanel() {
               border: '1px solid rgba(200,169,110,0.28)',
               background: 'rgba(10,10,18,0.5)',
               borderRadius: '999px',
-              padding: '4px 8px',
-              fontSize: '10px',
+              padding: '6px 10px',
+              fontSize: '13px',
               textDecoration: 'none',
             }}
           >
@@ -317,8 +333,8 @@ function FilterGroup({
   getUrl: (v: string) => string;
 }) {
   return (
-    <div style={{ marginBottom: '20px' }}>
-      <div style={{ fontSize: '11px', fontWeight: '700', color: '#c8a96e', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '8px' }}>
+    <div style={{ marginBottom: '22px' }}>
+      <div style={{ fontSize: '14px', fontWeight: '800', color: '#c8a96e', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '10px' }}>
         {title}
       </div>
       {options.map(opt => (
@@ -327,9 +343,9 @@ function FilterGroup({
           href={getUrl(opt)}
           style={{
             display: 'block',
-            padding: '5px 8px',
-            borderRadius: '3px',
-            fontSize: '12px',
+            padding: '8px 10px',
+            borderRadius: '6px',
+            fontSize: '15px',
             color: selected === opt ? '#e8d5b0' : '#6b6b8a',
             background: selected === opt ? 'rgba(200,169,110,0.1)' : 'transparent',
             textDecoration: 'none',
