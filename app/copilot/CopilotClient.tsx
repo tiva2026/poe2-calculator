@@ -105,7 +105,7 @@ export default function CopilotClient() {
   }
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       {/* Header */}
       <div className="px-4 py-12 text-center" style={{
         background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,169,110,0.1) 0%, transparent 70%)',

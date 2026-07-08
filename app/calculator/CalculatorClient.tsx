@@ -53,7 +53,7 @@ function InputField({ label, field, min = 0, max = 10000, step = 1, suffix = '' 
           value={dpsInput[field] as number}
           onChange={e => updateDPSInput({ [field]: parseFloat(e.target.value) || 0 })}
           className="poe-input text-right"
-          style={{ width: '88px', padding: '4px 8px', fontSize: '13px' }}
+          style={{ width: '104px', padding: '8px 10px', fontSize: '15px' }}
         />
         {suffix && <span className="text-xs w-6" style={{ color: '#6b6b8a' }}>{suffix}</span>}
       </div>
@@ -136,7 +136,7 @@ export default function CalculatorClient() {
   const selectedClass = CLASSES.find(c => c.name === characterClass) || CLASSES[0];
 
   return (
-    <div style={{ background: '#07070d', minHeight: '100vh' }}>
+    <div className="calculator-page poe-page" style={{ background: '#07070d', minHeight: '100vh' }}>
       {/* Top Bar */}
       <div style={{
         background: 'linear-gradient(180deg, #0e0e18 0%, #0a0a12 100%)',
@@ -150,7 +150,7 @@ export default function CalculatorClient() {
             value={buildName}
             onChange={e => setBuildName(e.target.value)}
             className="poe-input font-semibold"
-            style={{ width: '180px', color: '#c8a96e', fontSize: '14px' }}
+            style={{ width: '220px', color: '#c8a96e', fontSize: '16px' }}
             placeholder="Build Name"
           />
 
@@ -161,7 +161,7 @@ export default function CalculatorClient() {
               value={characterClass}
               onChange={e => setCharacterClass(e.target.value)}
               className="poe-input"
-              style={{ width: '120px', fontSize: '13px' }}
+              style={{ width: '150px', fontSize: '15px' }}
             >
               {CLASSES.map(cls => (
                 <option key={cls.name} value={cls.name}>{cls.name}</option>
@@ -190,21 +190,21 @@ export default function CalculatorClient() {
             <button
               onClick={() => setShowImport(!showImport)}
               className="poe-btn text-xs"
-              style={{ padding: '6px 12px' }}
+              style={{ padding: '9px 14px' }}
             >
               📥 Import
             </button>
             <button
               onClick={handleShare}
               className="poe-btn text-xs"
-              style={{ padding: '6px 12px', color: copied ? '#50c878' : '#c8a96e' }}
+              style={{ padding: '9px 14px', color: copied ? '#50c878' : '#c8a96e' }}
             >
               {copied ? '✅ Copied!' : '🔗 Share'}
             </button>
             <button
               onClick={resetBuild}
               className="poe-btn text-xs"
-              style={{ padding: '6px 12px', color: '#e05050', borderColor: '#3a2a2a' }}
+              style={{ padding: '9px 14px', color: '#e05050', borderColor: '#3a2a2a' }}
             >
               🗑️ Reset
             </button>
@@ -222,10 +222,10 @@ export default function CalculatorClient() {
               onKeyDown={e => e.key === 'Enter' && handleImport()}
               className="poe-input flex-1 text-sm"
             />
-            <button onClick={handleImport} className="poe-btn poe-btn-primary text-sm" style={{ padding: '6px 16px' }}>
+            <button onClick={handleImport} className="poe-btn poe-btn-primary text-sm" style={{ padding: '9px 18px' }}>
               Import
             </button>
-            <button onClick={() => setShowImport(false)} className="poe-btn text-sm" style={{ padding: '6px 12px' }}>
+            <button onClick={() => setShowImport(false)} className="poe-btn text-sm" style={{ padding: '9px 14px' }}>
               Cancel
             </button>
           </div>
@@ -244,8 +244,8 @@ export default function CalculatorClient() {
               key={tab.id}
               onClick={() => handleTabChange(tab.id)}
               style={{
-                padding: '12px 20px',
-                fontSize: '13px',
+                padding: '14px 22px',
+                fontSize: '15px',
                 fontWeight: '600',
                 textTransform: 'uppercase' as const,
                 letterSpacing: '0.8px',
@@ -269,7 +269,10 @@ export default function CalculatorClient() {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-screen-2xl mx-auto p-6">
+      <div
+        className="calculator-content max-w-screen-2xl mx-auto"
+        style={{ width: '100%', maxWidth: '1320px', margin: '0 auto', padding: '28px' }}
+      >
 
         {/* DPS Tab - Two Column Layout */}
         {activeTab === 'dps' && (

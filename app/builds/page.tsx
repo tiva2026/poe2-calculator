@@ -65,7 +65,7 @@ async function BuildsBrowser({
   }
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       <div style={{
         background: '#0e0e16',
         borderBottom: '1px solid #2a2a3a',

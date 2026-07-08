@@ -46,7 +46,7 @@ export default async function BuildDetailPage({ params }: Props) {
   const damageColor = DAMAGE_COLORS[build.damageType] ?? '#c8a96e';
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       {/* Header */}
       <div style={{
         background: '#0e0e16',

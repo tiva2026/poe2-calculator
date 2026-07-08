@@ -59,7 +59,7 @@ export default function HomePage() {
   const daysSinceStart = Math.floor((now.getTime() - seasonStart.getTime()) / (1000 * 60 * 60 * 24));
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       {/* Hero */}
       <section style={{
         background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,169,110,0.12) 0%, transparent 70%)',

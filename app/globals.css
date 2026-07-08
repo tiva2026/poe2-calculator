@@ -17,6 +17,8 @@
   --lightning: #ffe040;
   --chaos: #c040c0;
   --physical: #c8c8c8;
+  --shell: 1180px;
+  --wide-shell: 1320px;
 }
 
 * {
@@ -31,12 +33,81 @@ body {
   overflow-x: hidden;
   background-color: var(--background);
   color: var(--foreground);
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: ui-sans-serif, "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
 html {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% -10%, rgba(200, 169, 110, 0.12), transparent 38rem),
+    radial-gradient(circle at 90% 10%, rgba(64, 128, 255, 0.08), transparent 34rem),
+    #07070d;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  z-index: 0;
+  background: url('/poe2-atlas-bg.svg') center top / cover no-repeat;
+  opacity: 0.42;
+}
+
+body::after {
+  z-index: 2;
+  opacity: 0.1;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(232, 201, 142, 0.22), transparent 18rem),
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: auto, 100% 4px;
+  mix-blend-mode: screen;
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+.poe-page {
+  min-height: 100vh;
+  background: rgba(7, 7, 13, 0.82) !important;
+}
+
+.poe-shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.poe-wide-shell,
+.max-w-screen-2xl {
+  max-width: var(--wide-shell) !important;
+}
+
+.max-w-7xl,
+.max-w-6xl,
+.max-w-5xl,
+.max-w-4xl {
+  max-width: var(--shell) !important;
+}
+
+.site-nav-inner {
+  grid-template-columns: 220px minmax(0, 1fr) 220px;
 }
 
 /* PoE2 style scrollbar */
@@ -60,10 +131,12 @@ html {
 
 /* PoE2 style card */
 .poe-card {
-  background: linear-gradient(135deg, #12121a 0%, #0e0e16 100%);
-  border: 1px solid #2a2a3a;
-  border-radius: 4px;
+  background: linear-gradient(135deg, rgba(18, 18, 26, 0.94) 0%, rgba(14, 14, 22, 0.9) 100%);
+  border: 1px solid rgba(70, 70, 104, 0.72);
+  border-radius: 10px;
   position: relative;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(10px);
 }
 
 .poe-card::before {
@@ -78,13 +151,14 @@ html {
 
 /* PoE2 style input */
 .poe-input {
-  background: #0a0a12;
+  background: rgba(10, 10, 18, 0.92);
   border: 1px solid #3a3a5a;
   color: #e8d5b0;
-  border-radius: 3px;
-  padding: 6px 10px;
-  font-size: 13px;
-  transition: border-color 0.2s;
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-size: 15px;
+  min-height: 38px;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
   width: 100%;
 }
 
@@ -99,12 +173,12 @@ html {
   background: linear-gradient(180deg, #2a2a3a 0%, #1a1a28 100%);
   border: 1px solid #4a4a6a;
   color: #c8a96e;
-  padding: 8px 16px;
-  border-radius: 3px;
+  padding: 10px 16px;
+  border-radius: 7px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
-  transition: all 0.2s;
+  transition: transform 0.18s ease, border-color 0.2s, background 0.2s, color 0.2s;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
@@ -113,6 +187,11 @@ html {
   background: linear-gradient(180deg, #3a3a5a 0%, #2a2a3a 100%);
   border-color: #c8a96e;
   color: #e8d5b0;
+  transform: translateY(-1px);
+}
+
+.poe-btn:active {
+  transform: translateY(0) scale(0.99);
 }
 
 .poe-btn-primary {
@@ -180,9 +259,9 @@ html {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 4px 0;
+  padding: 7px 0;
   border-bottom: 1px solid #1a1a2a;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .stat-label {
@@ -198,30 +277,30 @@ html {
 .poe-tooltip {
   background: #12121a;
   border: 1px solid #c8a96e;
-  border-radius: 4px;
+  border-radius: 7px;
   padding: 8px 12px;
-  font-size: 12px;
+  font-size: 13px;
   max-width: 250px;
   z-index: 1000;
 }
 
 /* Section header */
 .section-header {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
   color: #c8a96e;
-  padding: 8px 0 4px;
+  padding: 10px 0 8px;
   border-bottom: 1px solid #2a2a3a;
-  margin-bottom: 8px;
+  margin-bottom: 12px;
 }
 
 /* Tab styles */
 .poe-tab {
-  padding: 8px 16px;
+  padding: 10px 18px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
   color: #6b6b8a;
   border-bottom: 2px solid transparent;
   transition: all 0.2s;
@@ -241,10 +320,36 @@ html {
 
 /* DPS display */
 .dps-total {
-  font-size: 36px;
+  font-size: 42px;
   font-weight: 700;
   color: #c8a96e;
   text-shadow: 0 0 20px #c8a96e60;
+}
+
+.calculator-page {
+  font-size: 15px;
+}
+
+.calculator-page .text-xs {
+  font-size: 13px !important;
+  line-height: 1.55;
+}
+
+.calculator-page .text-sm {
+  font-size: 15px !important;
+  line-height: 1.55;
+}
+
+.calculator-page label {
+  font-size: 15px;
+}
+
+.calculator-page .poe-input {
+  font-size: 15px !important;
+}
+
+.calculator-content {
+  padding: 28px;
 }
 
 /* Animations */
@@ -260,6 +365,35 @@ html {
 /* Responsive */
 @media (max-width: 768px) {
   .poe-card {
-    border-radius: 0;
+    border-radius: 8px;
+  }
+
+  .poe-shell {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  body::before {
+    opacity: 0.26;
+  }
+
+  .calculator-content {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 980px) {
+  .site-nav-inner {
+    grid-template-columns: 1fr !important;
+    justify-items: center;
+    padding: 12px 18px !important;
+  }
+
+  .site-nav-brand {
+    margin-bottom: 2px;
+  }
+
+  .site-nav-spacer {
+    display: none;
   }
 }

@@ -24,8 +24,9 @@ export default function Navbar() {
       top: 0,
       zIndex: 50,
     }}>
-      <div style={{
-        display: 'flex',
+      <div className="site-nav-inner" style={{
+        display: 'grid',
+        gridTemplateColumns: '220px minmax(0, 1fr) 220px',
         alignItems: 'center',
         minHeight: '68px',
         gap: '14px',
@@ -34,19 +35,25 @@ export default function Navbar() {
         margin: '0 auto',
         padding: '0 28px',
       }}>
-        <Link href="/" style={{
+        <Link href="/" className="site-nav-brand" style={{
           fontSize: '24px',
           fontWeight: '900',
           color: '#c8a96e',
           textDecoration: 'none',
-          marginRight: '18px',
           whiteSpace: 'nowrap',
           letterSpacing: '-0.03em',
           lineHeight: 1,
         }}>
           PoE2 Tools
         </Link>
-        <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', flex: 1, alignItems: 'center' }}>
+        <div style={{
+          display: 'flex',
+          gap: '8px',
+          overflowX: 'auto',
+          alignItems: 'center',
+          justifyContent: 'center',
+          minWidth: 0,
+        }}>
           {NAV_LINKS.map(link => (
             <Link
               key={link.href}
@@ -67,6 +74,7 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
+        <div className="site-nav-spacer" aria-hidden="true" />
       </div>
     </nav>
   );

@@ -88,7 +88,7 @@ export default function MigratePage() {
   }
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       {/* Header */}
       <div style={{
         background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(64,128,255,0.08) 0%, transparent 70%)',

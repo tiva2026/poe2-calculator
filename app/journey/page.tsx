@@ -212,7 +212,7 @@ export default function JourneyPage() {
 
   if (!started) {
     return (
-      <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+      <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
         <div style={{
           background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(80,200,120,0.08) 0%, transparent 70%)',
           borderBottom: '1px solid #2a2a3a',
@@ -314,7 +314,7 @@ export default function JourneyPage() {
 
   if (badge) {
     return (
-      <div className="min-h-screen flex items-center justify-center" style={{ background: '#0a0a12' }}>
+      <div className="min-h-screen poe-page flex items-center justify-center" style={{ background: '#0a0a12' }}>
         <div style={{ textAlign: 'center', padding: '48px' }}>
           <div style={{ fontSize: '80px', marginBottom: '24px' }}>🏆</div>
           <h1 style={{ fontSize: '36px', fontWeight: '700', color: '#c8a96e', marginBottom: '12px' }}>
@@ -369,7 +369,7 @@ export default function JourneyPage() {
   const economyDone = completedTasks[`day${currentDay}-economy`];
 
   return (
-    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+    <div className="min-h-screen poe-page" style={{ background: '#0a0a12' }}>
       <div style={{
         background: '#0e0e16',
         borderBottom: '1px solid #2a2a3a',

@@ -103,7 +103,7 @@ export default function GuidesPage() {
   const otherGuides = GUIDES.filter(g => !g.featured);
 
   return (
-    <div style={{ background: '#07070d', minHeight: '100vh' }}>
+    <div className="poe-page" style={{ background: '#07070d', minHeight: '100vh' }}>
       {/* Hero */}
       <div style={{
         background: 'linear-gradient(180deg, #0e0e18 0%, #07070d 100%)',
