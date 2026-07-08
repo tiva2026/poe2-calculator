@@ -1,0 +1,25 @@
+{
+  "id": "witch-zombie",
+  "name": "Raise Zombie Necromancer",
+  "class": "Witch",
+  "subclass": "Necromancer",
+  "gamePhase": ["Campaign", "Mapping", "Endgame"],
+  "damageType": "Chaos",
+  "defenseType": "ES",
+  "difficulty": 1,
+  "likes": 312,
+  "whyThisBuild": "Summoner builds let your minions do the work. You stay safe at range while zombies tank and deal damage. Excellent for beginners and endgame mapping.",
+  "coreSkills": ["Raise Zombie", "Summon Skeleton", "Bone Offering", "Convocation", "Desecrate"],
+  "keyNodes": ["Minion Damage", "Mistress of Sacrifice", "Commander of Darkness", "Grave Intentions", "Death Attunement"],
+  "gearKeywords": ["+1 to Level of all Minion Skills", "Minion Damage", "Minion Life", "Energy Shield", "Chaos Resistance"],
+  "levelingPath": [
+    "1-30: Use Summon Raging Spirits until you can sustain zombies. Focus on +minion gem levels.",
+    "30-60: Transition to full zombie/skeleton army. Get Bone Offering for defence. Cap resistances.",
+    "60-80: Get items with +1 minion skills prefix. Add Animate Guardian for more power.",
+    "80+: Optimize for Spectre supports. Farm Shaper/Elder for minion-specific uniques."
+  ],
+  "author": "System",
+  "updatedAt": "2025-01-15",
+  "tags": ["Minion", "Chaos", "Safe", "Beginner-Friendly"],
+  "poe2dbRef": "https://poe2db.tw/us/Raise_Zombie"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "marauder-cyclone",
+  "name": "Cyclone Berserker",
+  "class": "Warrior",
+  "ascendancy": "Berserker",
+  "damageType": "Physical",
+  "defenseType": "Life",
+  "gamePhase": ["Campaign", "Mapping", "Endgame"],
+  "difficulty": 2,
+  "likes": 1456,
+  "author": "PhysGod",
+  "lastUpdated": "2025-01-10",
+  "tags": ["Melee", "Physical", "AoE", "Beginner-Friendly"],
+  "whyThisBuild": "Cyclone provides non-stop spinning that lets you clear packs while being virtually untouchable. Berserker's Rage mechanic amplifies physical damage massively. Ideal for players who want tankiness combined with reliable melee damage output in all content.",
+  "coreSkills": ["Cyclone", "Fortify", "Blood Rage", "Ancestral Warchief", "Leap Slam", "Enduring Cry"],
+  "keyNodes": [
+    "Iron Grip",
+    "Bloodless",
+    "Resolute Technique",
+    "Berserking",
+    "Master of Metal",
+    "Dirty Techniques",
+    "Blood in the Eyes"
+  ],
+  "gearKeywords": [
+    "% increased Physical Damage",
+    "Attack Speed",
+    "Life Leech",
+    "Two-Handed Axe / Mace",
+    "% increased maximum Life",
+    "Endurance Charges",
+    "Armour",
+    "Fortify Effect"
+  ],
+  "levelingPath": [
+    "Lv1-30: Ground Slam → Sunder. Keep Life on gear. Rush Resolute Technique node.",
+    "Lv30-60: Switch to Cyclone with Melee Physical Damage + Fortify. Add Blood Rage for leech.",
+    "Lv60-80: Acquire 6-link chest with Cyclone setup. Add Enduring Cry for endurance charges.",
+    "Lv80+: Optimize for 6k+ Life, max resistances. Farm Elder items for physical damage mods."
+  ],
+  "poedbLink": "https://poe2db.tw/us/Cyclone",
+  "metaScore": 8
+}

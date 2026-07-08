@@ -1,0 +1,101 @@
+[
+  {"id": "str_start", "name": "Strength", "type": "normal", "stats": ["+10 to Strength"], "x": 400, "y": 500, "connections": ["str1", "str2", "center"]},
+  {"id": "dex_start", "name": "Dexterity", "type": "normal", "stats": ["+10 to Dexterity"], "x": 700, "y": 300, "connections": ["dex1", "dex2", "center"]},
+  {"id": "int_start", "name": "Intelligence", "type": "normal", "stats": ["+10 to Intelligence"], "x": 100, "y": 300, "connections": ["int1", "int2", "center"]},
+  {"id": "center", "name": "Starting Node", "type": "normal", "stats": ["+5 to all Attributes"], "x": 400, "y": 300, "connections": ["str_start", "dex_start", "int_start"]},
+
+  {"id": "str1", "name": "Melee Damage", "type": "normal", "stats": ["5% increased Melee Damage"], "x": 350, "y": 560, "connections": ["str_start", "str_notable1"]},
+  {"id": "str2", "name": "Life", "type": "normal", "stats": ["+15 to maximum Life"], "x": 450, "y": 560, "connections": ["str_start", "str_notable2"]},
+  {"id": "str3", "name": "Armour", "type": "normal", "stats": ["5% increased Armour"], "x": 300, "y": 620, "connections": ["str_notable1", "str4"]},
+  {"id": "str4", "name": "Physical Damage", "type": "normal", "stats": ["4% increased Physical Damage"], "x": 250, "y": 680, "connections": ["str3", "str_notable3"]},
+  {"id": "str5", "name": "Strength Bonus", "type": "normal", "stats": ["+8 to Strength"], "x": 500, "y": 620, "connections": ["str_notable2", "str6"]},
+  {"id": "str6", "name": "Life Regen", "type": "normal", "stats": ["0.4% of Life Regenerated per second"], "x": 550, "y": 680, "connections": ["str5", "str_notable4"]},
+
+  {"id": "str_notable1", "name": "Iron Grip", "type": "notable", "stats": ["20% increased Melee Damage", "+20 to Strength"], "x": 300, "y": 580, "connections": ["str1", "str3", "str_keystone1"]},
+  {"id": "str_notable2", "name": "Vitality", "type": "notable", "stats": ["+40 to maximum Life", "2% increased Life Regeneration"], "x": 500, "y": 580, "connections": ["str2", "str5", "str_notable5"]},
+  {"id": "str_notable3", "name": "Heavy Strike", "type": "notable", "stats": ["30% increased Physical Damage", "10% chance to Stun"], "x": 200, "y": 700, "connections": ["str4", "str7"]},
+  {"id": "str_notable4", "name": "Endurance", "type": "notable", "stats": ["1% of Life Regenerated per second", "+50 to maximum Life"], "x": 600, "y": 700, "connections": ["str6", "str8"]},
+  {"id": "str_notable5", "name": "Fortitude", "type": "notable", "stats": ["+60 to maximum Life", "10% increased Life Recovery"], "x": 550, "y": 640, "connections": ["str_notable2", "str_notable4"]},
+
+  {"id": "str_keystone1", "name": "Iron Will", "type": "keystone", "stats": ["Strength's Damage Bonus applies to Spell Damage", "Strength's Damage Bonus no longer applies to Melee Damage"], "x": 250, "y": 540, "connections": ["str_notable1"]},
+
+  {"id": "str7", "name": "Two-Handed Mastery", "type": "normal", "stats": ["5% increased Two-Handed Weapon Damage"], "x": 150, "y": 740, "connections": ["str_notable3", "str9"]},
+  {"id": "str8", "name": "Shield Mastery", "type": "normal", "stats": ["5% increased Block Chance"], "x": 650, "y": 740, "connections": ["str_notable4", "str10"]},
+  {"id": "str9", "name": "Cleave", "type": "normal", "stats": ["4% increased Area Damage"], "x": 100, "y": 780, "connections": ["str7"]},
+  {"id": "str10", "name": "Block Recovery", "type": "normal", "stats": ["10% faster Block Recovery"], "x": 700, "y": 780, "connections": ["str8"]},
+
+  {"id": "dex1", "name": "Attack Speed", "type": "normal", "stats": ["3% increased Attack Speed"], "x": 760, "y": 260, "connections": ["dex_start", "dex_notable1"]},
+  {"id": "dex2", "name": "Evasion", "type": "normal", "stats": ["5% increased Evasion Rating"], "x": 660, "y": 260, "connections": ["dex_start", "dex_notable2"]},
+  {"id": "dex3", "name": "Accuracy", "type": "normal", "stats": ["+20 Accuracy Rating"], "x": 820, "y": 220, "connections": ["dex_notable1", "dex4"]},
+  {"id": "dex4", "name": "Crit Chance", "type": "normal", "stats": ["5% increased Critical Strike Chance"], "x": 860, "y": 180, "connections": ["dex3", "dex_notable3"]},
+  {"id": "dex5", "name": "Dodge", "type": "normal", "stats": ["3% chance to Dodge Attacks"], "x": 620, "y": 220, "connections": ["dex_notable2", "dex6"]},
+  {"id": "dex6", "name": "Evasion Mastery", "type": "normal", "stats": ["8% increased Evasion Rating"], "x": 580, "y": 180, "connections": ["dex5", "dex_notable4"]},
+
+  {"id": "dex_notable1", "name": "Deadly Precision", "type": "notable", "stats": ["25% increased Critical Strike Chance", "10% increased Attack Speed"], "x": 800, "y": 240, "connections": ["dex1", "dex3", "dex_keystone1"]},
+  {"id": "dex_notable2", "name": "Acrobatics", "type": "notable", "stats": ["20% chance to Dodge Attacks", "20% chance to Dodge Spell Hits"], "x": 640, "y": 240, "connections": ["dex2", "dex5"]},
+  {"id": "dex_notable3", "name": "Assassination", "type": "notable", "stats": ["40% increased Critical Strike Chance", "20% increased Critical Strike Multiplier"], "x": 880, "y": 160, "connections": ["dex4", "dex7"]},
+  {"id": "dex_notable4", "name": "Phase Acrobatics", "type": "notable", "stats": ["30% chance to Dodge Spell Hits", "10% increased Movement Speed"], "x": 560, "y": 160, "connections": ["dex6", "dex8"]},
+
+  {"id": "dex_keystone1", "name": "Precise Technique", "type": "keystone", "stats": ["40% more Attack Damage when your Accuracy Rating is higher than your maximum Life", "Cannot deal Critical Strikes"], "x": 840, "y": 200, "connections": ["dex_notable1"]},
+
+  {"id": "dex7", "name": "Bow Mastery", "type": "normal", "stats": ["5% increased Bow Damage"], "x": 900, "y": 140, "connections": ["dex_notable3", "dex9"]},
+  {"id": "dex8", "name": "Blade Mastery", "type": "normal", "stats": ["5% increased Sword Damage"], "x": 540, "y": 140, "connections": ["dex_notable4", "dex10"]},
+  {"id": "dex9", "name": "Projectile Speed", "type": "normal", "stats": ["10% increased Projectile Speed"], "x": 920, "y": 120, "connections": ["dex7"]},
+  {"id": "dex10", "name": "Dual Wield", "type": "normal", "stats": ["5% increased Damage while Dual Wielding"], "x": 520, "y": 120, "connections": ["dex8"]},
+
+  {"id": "int1", "name": "Spell Damage", "type": "normal", "stats": ["5% increased Spell Damage"], "x": 40, "y": 260, "connections": ["int_start", "int_notable1"]},
+  {"id": "int2", "name": "Energy Shield", "type": "normal", "stats": ["5% increased Energy Shield"], "x": 140, "y": 260, "connections": ["int_start", "int_notable2"]},
+  {"id": "int3", "name": "Cast Speed", "type": "normal", "stats": ["3% increased Cast Speed"], "x": 20, "y": 220, "connections": ["int_notable1", "int4"]},
+  {"id": "int4", "name": "Mana", "type": "normal", "stats": ["+20 to maximum Mana"], "x": 20, "y": 180, "connections": ["int3", "int_notable3"]},
+  {"id": "int5", "name": "ES Recharge", "type": "normal", "stats": ["10% faster Energy Shield Recharge"], "x": 160, "y": 220, "connections": ["int_notable2", "int6"]},
+  {"id": "int6", "name": "ES Mastery", "type": "normal", "stats": ["8% increased Energy Shield"], "x": 180, "y": 180, "connections": ["int5", "int_notable4"]},
+
+  {"id": "int_notable1", "name": "Arcane Mastery", "type": "notable", "stats": ["30% increased Spell Damage", "10% increased Cast Speed"], "x": 40, "y": 240, "connections": ["int1", "int3", "int_keystone1"]},
+  {"id": "int_notable2", "name": "Mystic Bulwark", "type": "notable", "stats": ["30% increased Energy Shield", "10% faster Energy Shield Recharge"], "x": 160, "y": 240, "connections": ["int2", "int5"]},
+  {"id": "int_notable3", "name": "Clarity", "type": "notable", "stats": ["+60 to maximum Mana", "10% reduced Mana Cost of Skills"], "x": 20, "y": 160, "connections": ["int4", "int7"]},
+  {"id": "int_notable4", "name": "Chaos Inoculation", "type": "notable", "stats": ["50% increased Energy Shield", "Immune to Chaos Damage"], "x": 200, "y": 160, "connections": ["int6", "int8"]},
+
+  {"id": "int_keystone1", "name": "Elemental Overload", "type": "keystone", "stats": ["50% more Elemental Damage if you've dealt a Critical Strike recently", "Your Critical Strikes do not deal extra Damage"], "x": 20, "y": 200, "connections": ["int_notable1"]},
+
+  {"id": "int7", "name": "Fire Mastery", "type": "normal", "stats": ["5% increased Fire Damage"], "x": 20, "y": 140, "connections": ["int_notable3", "int9"]},
+  {"id": "int8", "name": "Cold Mastery", "type": "normal", "stats": ["5% increased Cold Damage"], "x": 220, "y": 140, "connections": ["int_notable4", "int10"]},
+  {"id": "int9", "name": "Lightning Mastery", "type": "normal", "stats": ["5% increased Lightning Damage"], "x": 20, "y": 120, "connections": ["int7"]},
+  {"id": "int10", "name": "Chaos Mastery", "type": "normal", "stats": ["5% increased Chaos Damage"], "x": 240, "y": 120, "connections": ["int8"]},
+
+  {"id": "mid1", "name": "Elemental Damage", "type": "normal", "stats": ["5% increased Elemental Damage"], "x": 400, "y": 200, "connections": ["center", "mid_notable1"]},
+  {"id": "mid2", "name": "Damage", "type": "normal", "stats": ["4% increased Damage"], "x": 350, "y": 200, "connections": ["center", "mid_notable2"]},
+  {"id": "mid3", "name": "Resistance", "type": "normal", "stats": ["+8% to all Elemental Resistances"], "x": 450, "y": 200, "connections": ["center", "mid_notable3"]},
+
+  {"id": "mid_notable1", "name": "Elemental Equilibrium", "type": "notable", "stats": ["Enemies you hit with Elemental Damage temporarily get -25% Resistance to those Elements"], "x": 400, "y": 160, "connections": ["mid1", "mid4"]},
+  {"id": "mid_notable2", "name": "Damage Mastery", "type": "notable", "stats": ["20% increased Damage", "10% increased Area of Effect"], "x": 340, "y": 160, "connections": ["mid2", "mid5"]},
+  {"id": "mid_notable3", "name": "Elemental Adaptation", "type": "notable", "stats": ["+20% to all Elemental Resistances", "10% reduced Elemental Damage taken"], "x": 460, "y": 160, "connections": ["mid3", "mid6"]},
+
+  {"id": "mid4", "name": "Penetration", "type": "normal", "stats": ["Damage Penetrates 5% Elemental Resistances"], "x": 400, "y": 120, "connections": ["mid_notable1"]},
+  {"id": "mid5", "name": "AoE Mastery", "type": "normal", "stats": ["10% increased Area of Effect"], "x": 340, "y": 120, "connections": ["mid_notable2"]},
+  {"id": "mid6", "name": "Max Resist", "type": "normal", "stats": ["+1% to Maximum Elemental Resistances"], "x": 460, "y": 120, "connections": ["mid_notable3"]},
+
+  {"id": "crit1", "name": "Critical Mastery", "type": "normal", "stats": ["10% increased Critical Strike Chance"], "x": 600, "y": 400, "connections": ["crit_notable1"]},
+  {"id": "crit2", "name": "Crit Multi", "type": "normal", "stats": ["15% increased Critical Strike Multiplier"], "x": 650, "y": 440, "connections": ["crit_notable1", "crit_notable2"]},
+  {"id": "crit_notable1", "name": "Precise Strikes", "type": "notable", "stats": ["40% increased Critical Strike Chance", "20% increased Critical Strike Multiplier"], "x": 620, "y": 420, "connections": ["crit1", "crit2", "crit3"]},
+  {"id": "crit_notable2", "name": "Overwhelming Crits", "type": "notable", "stats": ["50% increased Critical Strike Multiplier", "Crits ignore 10% of enemy Armour"], "x": 680, "y": 460, "connections": ["crit2", "crit4"]},
+  {"id": "crit3", "name": "Crit Chance", "type": "normal", "stats": ["8% increased Critical Strike Chance"], "x": 600, "y": 460, "connections": ["crit_notable1"]},
+  {"id": "crit4", "name": "Crit Damage", "type": "normal", "stats": ["20% increased Critical Strike Multiplier"], "x": 720, "y": 480, "connections": ["crit_notable2"]},
+
+  {"id": "life1", "name": "Life Mastery", "type": "normal", "stats": ["+20 to maximum Life"], "x": 200, "y": 400, "connections": ["life_notable1"]},
+  {"id": "life2", "name": "Life Regen", "type": "normal", "stats": ["0.5% of Life Regenerated per second"], "x": 160, "y": 440, "connections": ["life_notable1", "life_notable2"]},
+  {"id": "life_notable1", "name": "Constitution", "type": "notable", "stats": ["+80 to maximum Life", "1% of Life Regenerated per second"], "x": 180, "y": 420, "connections": ["life1", "life2", "life3"]},
+  {"id": "life_notable2", "name": "Thick Skin", "type": "notable", "stats": ["+100 to maximum Life", "10% increased Life Recovery from Flasks"], "x": 140, "y": 460, "connections": ["life2", "life4"]},
+  {"id": "life3", "name": "Life Leech", "type": "normal", "stats": ["0.4% of Physical Damage Leeched as Life"], "x": 200, "y": 460, "connections": ["life_notable1"]},
+  {"id": "life4", "name": "Flask Life", "type": "normal", "stats": ["15% increased Life Recovery from Flasks"], "x": 120, "y": 480, "connections": ["life_notable2"]},
+
+  {"id": "speed1", "name": "Movement Speed", "type": "normal", "stats": ["5% increased Movement Speed"], "x": 500, "y": 400, "connections": ["speed_notable1"]},
+  {"id": "speed2", "name": "Action Speed", "type": "normal", "stats": ["3% increased Attack and Cast Speed"], "x": 540, "y": 440, "connections": ["speed_notable1"]},
+  {"id": "speed_notable1", "name": "Swift Killer", "type": "notable", "stats": ["15% increased Movement Speed", "10% increased Attack and Cast Speed"], "x": 520, "y": 420, "connections": ["speed1", "speed2"]},
+
+  {"id": "minion1", "name": "Minion Damage", "type": "normal", "stats": ["10% increased Minion Damage"], "x": 300, "y": 400, "connections": ["minion_notable1"]},
+  {"id": "minion2", "name": "Minion Life", "type": "normal", "stats": ["10% increased Minion Maximum Life"], "x": 260, "y": 440, "connections": ["minion_notable1", "minion_notable2"]},
+  {"id": "minion_notable1", "name": "Minion Mastery", "type": "notable", "stats": ["30% increased Minion Damage", "20% increased Minion Maximum Life"], "x": 280, "y": 420, "connections": ["minion1", "minion2", "minion3"]},
+  {"id": "minion_notable2", "name": "Minion Instability", "type": "notable", "stats": ["Minions Explode on Death dealing 33% of their Life as Fire Damage"], "x": 240, "y": 460, "connections": ["minion2", "minion4"]},
+  {"id": "minion3", "name": "Minion Speed", "type": "normal", "stats": ["10% increased Minion Movement Speed"], "x": 300, "y": 460, "connections": ["minion_notable1"]},
+  {"id": "minion4", "name": "Minion Resist", "type": "normal", "stats": ["Minions have +15% to all Elemental Resistances"], "x": 220, "y": 480, "connections": ["minion_notable2"]}
+]

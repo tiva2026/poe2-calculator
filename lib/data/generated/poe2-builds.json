@@ -1,0 +1,2740 @@
+{
+  "generatedAt": "2026-07-08T03:35:08.509Z",
+  "sourceVersion": 1,
+  "league": {
+    "name": "Runes of Aldur",
+    "url": "runesofaldur",
+    "totalCharacters": 124330,
+    "snapshotVersion": "0232-20260708-49955"
+  },
+  "builds": [
+    {
+      "id": "gemling-legionnaire-spear_throw",
+      "name": "Spear Throw Gemling Legionnaire",
+      "class": "Gemling Legionnaire",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "16.4% skill usage",
+      "likes": 20419,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Spear Throw is a poe2db-listed skill gem tagged Attack, AoE, Projectile, Repeatable. poe.ninja Runes of Aldur search currently reports 16.42% skill usage across 20,419 indexed characters; Gemling Legionnaire is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Spear Throw",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Spear Throw: 48.27%",
+        "poe.ninja skill usage: 16.42%",
+        "Indexed sample estimate: 20,419 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Spear Throw once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Projectile, Repeatable) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Spear_Throw",
+      "observedSkillUsage": {
+        "count": 20419,
+        "percentage": 16.42322850478565
+      },
+      "communityGuide": {
+        "title": "[0.5] Explosive Grenade Build | Gemling Legionnaire | Runes of Aldur | Path of Exile 2",
+        "url": "https://www.pathofexile.com/forum/view-thread/3973742",
+        "author": "wishdropper#0634",
+        "postedAt": "Jun 23, 2026, 7:16:16 PM",
+        "replies": 0,
+        "views": 1360,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Gemling Legionnaire"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Spear_Throw",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3973742"
+      }
+    },
+    {
+      "id": "stormweaver-comet",
+      "name": "Comet Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Cold",
+        "Spell",
+        "AoE",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "ES",
+      "dpsEstimate": "15.8% skill usage",
+      "likes": 19645,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Comet is a poe2db-listed skill gem tagged Spell, AoE, Cold, Repeatable. poe.ninja Runes of Aldur search currently reports 15.80% skill usage across 19,645 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Comet",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Comet: 30.44%",
+        "poe.ninja skill usage: 15.80%",
+        "Indexed sample estimate: 19,645 characters",
+        "poe2db gem tier: 11",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Comet once available from gem tier 11.",
+        "Use poe2db tags (Spell, AoE, Cold, Repeatable) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Comet",
+      "observedSkillUsage": {
+        "count": 19645,
+        "percentage": 15.800691707552481
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Comet",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "stormweaver-spark",
+      "name": "Spark Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Cold",
+        "Spell",
+        "Projectile",
+        "Trigger",
+        "Lightning",
+        "Duration",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "ES",
+      "dpsEstimate": "15.5% skill usage",
+      "likes": 19222,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Spark is a poe2db-listed skill gem tagged Spell, Projectile, Trigger, Lightning, Cold. poe.ninja Runes of Aldur search currently reports 15.46% skill usage across 19,222 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Spark",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Spark: 32.07%",
+        "poe.ninja skill usage: 15.46%",
+        "Indexed sample estimate: 19,222 characters",
+        "poe2db gem tier: 1",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Spark once available from gem tier 1.",
+        "Use poe2db tags (Spell, Projectile, Trigger, Lightning) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Spark",
+      "observedSkillUsage": {
+        "count": 19222,
+        "percentage": 15.460468109064587
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Spark",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "martial-artist-whirling_assault",
+      "name": "Whirling Assault Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "14.7% skill usage",
+      "likes": 18223,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Whirling Assault is a poe2db-listed skill gem tagged Attack, AoE, Melee, Strike. poe.ninja Runes of Aldur search currently reports 14.66% skill usage across 18,223 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Whirling Assault",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Whirling Assault: 87.14%",
+        "poe.ninja skill usage: 14.66%",
+        "Indexed sample estimate: 18,223 characters",
+        "poe2db gem tier: 11",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Whirling Assault once available from gem tier 11.",
+        "Use poe2db tags (Attack, AoE, Melee, Strike) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Whirling_Assault",
+      "observedSkillUsage": {
+        "count": 18223,
+        "percentage": 14.656961312635728
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Whirling_Assault",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "stormweaver-frost_bomb",
+      "name": "Frost Bomb Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Cold",
+        "Spell",
+        "AoE",
+        "Duration",
+        "Orb",
+        "Remnant"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "ES",
+      "dpsEstimate": "13.6% skill usage",
+      "likes": 16852,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Frost Bomb is a poe2db-listed skill gem tagged Spell, AoE, Cold, Duration, Orb. poe.ninja Runes of Aldur search currently reports 13.55% skill usage across 16,852 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Frost Bomb",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Frost Bomb: 34.14%",
+        "poe.ninja skill usage: 13.55%",
+        "Indexed sample estimate: 16,852 characters",
+        "poe2db gem tier: 1",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Frost Bomb once available from gem tier 1.",
+        "Use poe2db tags (Spell, AoE, Cold, Duration) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Frost_Bomb",
+      "observedSkillUsage": {
+        "count": 16852,
+        "percentage": 13.554250784203331
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Frost_Bomb",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "spirit-walker-wild_protector",
+      "name": "Wild Protector Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Physical",
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "13.4% skill usage",
+      "likes": 16654,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Wild Protector is a poe2db-listed skill gem tagged Minion, Companion, Persistent, Physical. poe.ninja Runes of Aldur search currently reports 13.39% skill usage across 16,654 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Wild Protector",
+        "Minion Damage Support",
+        "Meat Shield Support",
+        "Feeding Frenzy Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Wild Protector: 99.27%",
+        "poe.ninja skill usage: 13.39%",
+        "Indexed sample estimate: 16,654 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Wild Protector once available from gem tier 1.",
+        "Use poe2db tags (Minion, Companion, Persistent, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Wild_Protector",
+      "observedSkillUsage": {
+        "count": 16654,
+        "percentage": 13.394997184911123
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Wild_Protector",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "stormweaver-sigil_of_power",
+      "name": "Sigil of Power Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Spell",
+        "AoE",
+        "Duration",
+        "Staged"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "ES",
+      "dpsEstimate": "13.3% skill usage",
+      "likes": 16583,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Sigil of Power is a poe2db-listed skill gem tagged Spell, AoE, Duration, Staged. poe.ninja Runes of Aldur search currently reports 13.34% skill usage across 16,583 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Sigil of Power",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Sigil of Power: 23.16%",
+        "poe.ninja skill usage: 13.34%",
+        "Indexed sample estimate: 16,583 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Sigil of Power once available from gem tier 1.",
+        "Use poe2db tags (Spell, AoE, Duration, Staged) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Sigil_of_Power",
+      "observedSkillUsage": {
+        "count": 16583,
+        "percentage": 13.337891096276039
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Sigil_of_Power",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "spirit-walker-whirling_slash",
+      "name": "Whirling Slash Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Staged",
+        "Wind",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "13.3% skill usage",
+      "likes": 16566,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Whirling Slash is a poe2db-listed skill gem tagged Attack, AoE, Melee, Strike, Staged. poe.ninja Runes of Aldur search currently reports 13.32% skill usage across 16,566 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Whirling Slash",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Whirling Slash: 52.41%",
+        "poe.ninja skill usage: 13.32%",
+        "Indexed sample estimate: 16,566 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Whirling Slash once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Strike) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Whirling_Slash",
+      "observedSkillUsage": {
+        "count": 16566,
+        "percentage": 13.324217807447921
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Whirling_Slash",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "spirit-walker-twister",
+      "name": "Twister Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Duration",
+        "Repeatable",
+        "Wind",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "11.9% skill usage",
+      "likes": 14780,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Twister is a poe2db-listed skill gem tagged Attack, AoE, Projectile, Duration, Repeatable. poe.ninja Runes of Aldur search currently reports 11.89% skill usage across 14,780 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Twister",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Twister: 58.48%",
+        "poe.ninja skill usage: 11.89%",
+        "Indexed sample estimate: 14,780 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Twister once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Projectile, Duration) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Twister",
+      "observedSkillUsage": {
+        "count": 14780,
+        "percentage": 11.887718169387918
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Twister",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "martial-artist-rend",
+      "name": "Rend Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Duration"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "11.6% skill usage",
+      "likes": 14450,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Rend is a poe2db-listed skill gem tagged Attack, Shapeshift, Wyvern, AoE, Melee. poe.ninja Runes of Aldur search currently reports 11.62% skill usage across 14,450 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Rend",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Rend: 93.05%",
+        "poe.ninja skill usage: 11.62%",
+        "Indexed sample estimate: 14,450 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Rend once available from gem tier 1.",
+        "Use poe2db tags (Attack, Shapeshift, Wyvern, AoE) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Rend",
+      "observedSkillUsage": {
+        "count": 14450,
+        "percentage": 11.62229550390091
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Rend",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "martial-artist-hollow_form",
+      "name": "Hollow Form Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "Melee",
+        "Sustained",
+        "Channelling",
+        "Meta"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "10.6% skill usage",
+      "likes": 13123,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Hollow Form is a poe2db-listed skill gem tagged Attack, Melee, Sustained, Channelling, Meta. poe.ninja Runes of Aldur search currently reports 10.55% skill usage across 13,123 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Hollow Form",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Hollow Form: 99.91%",
+        "poe.ninja skill usage: 10.55%",
+        "Indexed sample estimate: 13,123 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Hollow Form once available from gem tier 1.",
+        "Use poe2db tags (Attack, Melee, Sustained, Channelling) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Hollow_Form",
+      "observedSkillUsage": {
+        "count": 13123,
+        "percentage": 10.554974664200113
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Hollow_Form",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "deadeye-tornado_shot",
+      "name": "Tornado Shot Deadeye",
+      "class": "Deadeye",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Duration",
+        "Repeatable",
+        "Wind"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "9.7% skill usage",
+      "likes": 12057,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Tornado Shot is a poe2db-listed skill gem tagged Attack, AoE, Projectile, Physical, Duration. poe.ninja Runes of Aldur search currently reports 9.70% skill usage across 12,057 indexed characters; Deadeye is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Tornado Shot",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Tornado Shot: 71.23%",
+        "poe.ninja skill usage: 9.70%",
+        "Indexed sample estimate: 12,057 characters",
+        "poe2db gem tier: 11",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Tornado Shot once available from gem tier 11.",
+        "Use poe2db tags (Attack, AoE, Projectile, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Tornado_Shot",
+      "observedSkillUsage": {
+        "count": 12057,
+        "percentage": 9.697579023566314
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Tornado_Shot",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "deadeye-ice_shot",
+      "name": "Ice Shot Deadeye",
+      "class": "Deadeye",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Cold",
+        "Attack",
+        "Projectile",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "Evasion",
+      "dpsEstimate": "9.7% skill usage",
+      "likes": 12043,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Ice Shot is a poe2db-listed skill gem tagged Attack, Projectile, Cold, Repeatable. poe.ninja Runes of Aldur search currently reports 9.69% skill usage across 12,043 indexed characters; Deadeye is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Ice Shot",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Ice Shot: 72.91%",
+        "poe.ninja skill usage: 9.69%",
+        "Indexed sample estimate: 12,043 characters",
+        "poe2db gem tier: 9",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Ice Shot once available from gem tier 9.",
+        "Use poe2db tags (Attack, Projectile, Cold, Repeatable) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and Evasion defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Ice_Shot",
+      "observedSkillUsage": {
+        "count": 12043,
+        "percentage": 9.686318668060807
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Ice_Shot",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "spirit-walker-wolf_pack",
+      "name": "Wolf Pack Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Physical",
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "9.5% skill usage",
+      "likes": 11766,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Wolf Pack is a poe2db-listed skill gem tagged Minion, Companion, Persistent, Physical. poe.ninja Runes of Aldur search currently reports 9.46% skill usage across 11,766 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Wolf Pack",
+        "Minion Damage Support",
+        "Meat Shield Support",
+        "Feeding Frenzy Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Wolf Pack: 55.80%",
+        "poe.ninja skill usage: 9.46%",
+        "Indexed sample estimate: 11,766 characters",
+        "poe2db gem tier: 8",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Wolf Pack once available from gem tier 8.",
+        "Use poe2db tags (Minion, Companion, Persistent, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Wolf_Pack",
+      "observedSkillUsage": {
+        "count": 11766,
+        "percentage": 9.463524491273224
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Wolf_Pack",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "martial-artist-charged_staff",
+      "name": "Charged Staff Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 4,
+      "tags": [
+        "Lightning",
+        "Spell",
+        "Attack",
+        "Buff",
+        "AoE",
+        "Duration",
+        "Conditional",
+        "Melee"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Lightning",
+      "defenseType": "Evasion",
+      "dpsEstimate": "9.4% skill usage",
+      "likes": 11694,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Charged Staff is a poe2db-listed skill gem tagged Spell, Attack, Buff, AoE, Lightning. poe.ninja Runes of Aldur search currently reports 9.41% skill usage across 11,694 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Charged Staff",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Charged Staff: 88.77%",
+        "poe.ninja skill usage: 9.41%",
+        "Indexed sample estimate: 11,694 characters",
+        "poe2db gem tier: 9",
+        "Lightning scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Lightning Damage",
+        "Spell Damage / Cast Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Charged Staff once available from gem tier 9.",
+        "Use poe2db tags (Spell, Attack, Buff, AoE) to choose compatible supports.",
+        "Prioritize Lightning damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Charged_Staff",
+      "observedSkillUsage": {
+        "count": 11694,
+        "percentage": 9.405614091530603
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Charged_Staff",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "gemling-legionnaire-arc",
+      "name": "Arc Gemling Legionnaire",
+      "class": "Gemling Legionnaire",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Lightning",
+        "Spell",
+        "Projectile",
+        "Chaining",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Lightning",
+      "defenseType": "Life",
+      "dpsEstimate": "9.1% skill usage",
+      "likes": 11333,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Arc is a poe2db-listed skill gem tagged Spell, Projectile, Lightning, Chaining, Repeatable. poe.ninja Runes of Aldur search currently reports 9.12% skill usage across 11,333 indexed characters; Gemling Legionnaire is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Arc",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Arc: 45.19%",
+        "poe.ninja skill usage: 9.12%",
+        "Indexed sample estimate: 11,333 characters",
+        "poe2db gem tier: 5",
+        "Lightning scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Lightning Damage",
+        "Spell Damage / Cast Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Arc once available from gem tier 5.",
+        "Use poe2db tags (Spell, Projectile, Lightning, Chaining) to choose compatible supports.",
+        "Prioritize Lightning damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Arc",
+      "observedSkillUsage": {
+        "count": 11333,
+        "percentage": 9.115257781709966
+      },
+      "communityGuide": {
+        "title": "[0.5] Explosive Grenade Build | Gemling Legionnaire | Runes of Aldur | Path of Exile 2",
+        "url": "https://www.pathofexile.com/forum/view-thread/3973742",
+        "author": "wishdropper#0634",
+        "postedAt": "Jun 23, 2026, 7:16:16 PM",
+        "replies": 0,
+        "views": 1360,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Gemling Legionnaire"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Arc",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3973742"
+      }
+    },
+    {
+      "id": "martial-artist-devour",
+      "name": "Devour Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Physical",
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Melee",
+        "Slam"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "8.6% skill usage",
+      "likes": 10731,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Devour is a poe2db-listed skill gem tagged Attack, Shapeshift, Wyvern, AoE, Melee. poe.ninja Runes of Aldur search currently reports 8.63% skill usage across 10,731 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Devour",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Devour: 92.31%",
+        "poe.ninja skill usage: 8.63%",
+        "Indexed sample estimate: 10,731 characters",
+        "poe2db gem tier: 5",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Devour once available from gem tier 5.",
+        "Use poe2db tags (Attack, Shapeshift, Wyvern, AoE) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Devour",
+      "observedSkillUsage": {
+        "count": 10731,
+        "percentage": 8.631062494973056
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Devour",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "martial-artist-tempest_bell",
+      "name": "Tempest Bell Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Sustained",
+        "Duration",
+        "Conditional"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "8.6% skill usage",
+      "likes": 10647,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Tempest Bell is a poe2db-listed skill gem tagged Attack, AoE, Melee, Sustained, Duration. poe.ninja Runes of Aldur search currently reports 8.56% skill usage across 10,647 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Tempest Bell",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Tempest Bell: 92.54%",
+        "poe.ninja skill usage: 8.56%",
+        "Indexed sample estimate: 10,647 characters",
+        "poe2db gem tier: 3",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Tempest Bell once available from gem tier 3.",
+        "Use poe2db tags (Attack, AoE, Melee, Sustained) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Tempest_Bell",
+      "observedSkillUsage": {
+        "count": 10647,
+        "percentage": 8.56350036194
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Tempest_Bell",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "spirit-walker-ice-tipped_arrows",
+      "name": "Ice-Tipped Arrows Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Cold",
+        "Spell",
+        "Attack",
+        "Buff",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Duration"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "8.5% skill usage",
+      "likes": 10521,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Ice-Tipped Arrows is a poe2db-listed skill gem tagged Spell, Attack, Buff, AoE, Projectile. poe.ninja Runes of Aldur search currently reports 8.46% skill usage across 10,521 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Ice-Tipped Arrows",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Ice-Tipped Arrows: 52.72%",
+        "poe.ninja skill usage: 8.46%",
+        "Indexed sample estimate: 10,521 characters",
+        "poe2db gem tier: 5",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Spell Damage / Cast Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Ice-Tipped Arrows once available from gem tier 5.",
+        "Use poe2db tags (Spell, Attack, Buff, AoE) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Ice-Tipped_Arrows",
+      "observedSkillUsage": {
+        "count": 10521,
+        "percentage": 8.462157162390413
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Ice-Tipped_Arrows",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "spirit-walker-righteous_descent",
+      "name": "Righteous Descent Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Lightning",
+        "Travel",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "8.4% skill usage",
+      "likes": 10471,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Righteous Descent is a poe2db-listed skill gem tagged Attack, AoE, Melee, Slam, Physical. poe.ninja Runes of Aldur search currently reports 8.42% skill usage across 10,471 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Righteous Descent",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Righteous Descent: 48.21%",
+        "poe.ninja skill usage: 8.42%",
+        "Indexed sample estimate: 10,471 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Righteous Descent once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Slam) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Righteous_Descent",
+      "observedSkillUsage": {
+        "count": 10471,
+        "percentage": 8.421941607013594
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Righteous_Descent",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "gemling-legionnaire-raise_shield",
+      "name": "Raise Shield Gemling Legionnaire",
+      "class": "Gemling Legionnaire",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Channelling",
+        "Projectile"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "7.9% skill usage",
+      "likes": 9853,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Raise Shield is a poe2db-listed skill gem tagged Attack, AoE, Melee, Physical, Channelling. poe.ninja Runes of Aldur search currently reports 7.92% skill usage across 9,853 indexed characters; Gemling Legionnaire is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Raise Shield",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Raise Shield: 36.74%",
+        "poe.ninja skill usage: 7.92%",
+        "Indexed sample estimate: 9,853 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Raise Shield once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Raise_Shield",
+      "observedSkillUsage": {
+        "count": 9853,
+        "percentage": 7.924877342556101
+      },
+      "communityGuide": {
+        "title": "[0.5] Explosive Grenade Build | Gemling Legionnaire | Runes of Aldur | Path of Exile 2",
+        "url": "https://www.pathofexile.com/forum/view-thread/3973742",
+        "author": "wishdropper#0634",
+        "postedAt": "Jun 23, 2026, 7:16:16 PM",
+        "replies": 0,
+        "views": 1360,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Gemling Legionnaire"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Raise_Shield",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3973742"
+      }
+    },
+    {
+      "id": "spirit-walker-vivid_stampede",
+      "name": "Vivid Stampede Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Lightning",
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Duration",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Lightning",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "7.7% skill usage",
+      "likes": 9526,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Vivid Stampede is a poe2db-listed skill gem tagged Attack, AoE, Trigger, Lightning, Duration. poe.ninja Runes of Aldur search currently reports 7.66% skill usage across 9,526 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Vivid Stampede",
+        "Persistence Support",
+        "Inspiration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Vivid Stampede: 98.99%",
+        "poe.ninja skill usage: 7.66%",
+        "Indexed sample estimate: 9,526 characters",
+        "poe2db gem tier: 1",
+        "Lightning scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Lightning Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Vivid Stampede once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Trigger, Lightning) to choose compatible supports.",
+        "Prioritize Lightning damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Vivid_Stampede",
+      "observedSkillUsage": {
+        "count": 9526,
+        "percentage": 7.6618676103917
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Vivid_Stampede",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    },
+    {
+      "id": "martial-artist-quarterstaff_strike",
+      "name": "Quarterstaff Strike Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "7.2% skill usage",
+      "likes": 9013,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Quarterstaff Strike is a poe2db-listed skill gem tagged Attack, AoE, Melee, Strike. poe.ninja Runes of Aldur search currently reports 7.25% skill usage across 9,013 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Quarterstaff Strike",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Quarterstaff Strike: 80.78%",
+        "poe.ninja skill usage: 7.25%",
+        "Indexed sample estimate: 9,013 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Quarterstaff Strike once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Strike) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Quarterstaff_Strike",
+      "observedSkillUsage": {
+        "count": 9013,
+        "percentage": 7.249256012225529
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Quarterstaff_Strike",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "blood-mage-powered_by_verisium",
+      "name": "Powered by Verisium Blood Mage",
+      "class": "Blood Mage",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Spell",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "7.2% skill usage",
+      "likes": 8988,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Powered by Verisium is a poe2db-listed skill gem tagged Spell, Repeatable. poe.ninja Runes of Aldur search currently reports 7.23% skill usage across 8,988 indexed characters; Blood Mage is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Powered by Verisium",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Powered by Verisium: 20.51%",
+        "poe.ninja skill usage: 7.23%",
+        "Indexed sample estimate: 8,988 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Spell Damage / Cast Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Powered by Verisium once available from gem tier 1.",
+        "Use poe2db tags (Spell, Repeatable) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Powered_by_Verisium",
+      "observedSkillUsage": {
+        "count": 8988,
+        "percentage": 7.229148234537119
+      },
+      "communityGuide": {
+        "title": "Gemling flicker strike build with split personality and powered by verisium 0.5",
+        "url": "https://www.pathofexile.com/forum/view-thread/3974077",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jun 24, 2026, 2:59:44 AM",
+        "replies": 0,
+        "views": 594,
+        "matchedSkills": [
+          "Powered by Verisium"
+        ],
+        "matchedClasses": []
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Powered_by_Verisium",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3974077"
+      }
+    },
+    {
+      "id": "oracle-entangle",
+      "name": "Entangle Oracle",
+      "class": "Oracle",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Duration",
+        "Repeatable",
+        "Plant"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "ES",
+      "dpsEstimate": "7.2% skill usage",
+      "likes": 8977,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Entangle is a poe2db-listed skill gem tagged Spell, AoE, Sustained, Physical, Duration. poe.ninja Runes of Aldur search currently reports 7.22% skill usage across 8,977 indexed characters; Oracle is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Entangle",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Entangle: 42.20%",
+        "poe.ninja skill usage: 7.22%",
+        "Indexed sample estimate: 8,977 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Entangle once available from gem tier 1.",
+        "Use poe2db tags (Spell, AoE, Sustained, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and ES defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Entangle",
+      "observedSkillUsage": {
+        "count": 8977,
+        "percentage": 7.220300812354219
+      },
+      "communityGuide": {
+        "title": "0.5.0 Fastest AUTOBOMBER to DATE Str Stacking Oracle Molten Shower",
+        "url": "https://www.pathofexile.com/forum/view-thread/3969161",
+        "author": "prozureofficial#4985",
+        "postedAt": "Jun 19, 2026, 12:58:32 PM",
+        "replies": 1,
+        "views": 1572,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Oracle"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Entangle",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3969161"
+      }
+    },
+    {
+      "id": "gemling-legionnaire-frost_wall",
+      "name": "Frost Wall Gemling Legionnaire",
+      "class": "Gemling Legionnaire",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Cold",
+        "Spell",
+        "AoE",
+        "Duration",
+        "Projectile"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "Life",
+      "dpsEstimate": "7.1% skill usage",
+      "likes": 8827,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Frost Wall is a poe2db-listed skill gem tagged Spell, AoE, Cold, Duration. poe.ninja Runes of Aldur search currently reports 7.10% skill usage across 8,827 indexed characters; Gemling Legionnaire is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Frost Wall",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Frost Wall: 36.09%",
+        "poe.ninja skill usage: 7.10%",
+        "Indexed sample estimate: 8,827 characters",
+        "poe2db gem tier: 9",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Spell Damage / Cast Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Frost Wall once available from gem tier 9.",
+        "Use poe2db tags (Spell, AoE, Cold, Duration) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Frost_Wall",
+      "observedSkillUsage": {
+        "count": 8827,
+        "percentage": 7.0996541462237595
+      },
+      "communityGuide": {
+        "title": "[0.5] Explosive Grenade Build | Gemling Legionnaire | Runes of Aldur | Path of Exile 2",
+        "url": "https://www.pathofexile.com/forum/view-thread/3973742",
+        "author": "wishdropper#0634",
+        "postedAt": "Jun 23, 2026, 7:16:16 PM",
+        "replies": 0,
+        "views": 1360,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Gemling Legionnaire"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Frost_Wall",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3973742"
+      }
+    },
+    {
+      "id": "stormweaver-orb_of_storms",
+      "name": "Orb of Storms Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Lightning",
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Duration",
+        "Chaining",
+        "Orb",
+        "Remnant"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Lightning",
+      "defenseType": "ES",
+      "dpsEstimate": "6.6% skill usage",
+      "likes": 8226,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Orb of Storms is a poe2db-listed skill gem tagged Spell, AoE, Sustained, Lightning, Duration. poe.ninja Runes of Aldur search currently reports 6.62% skill usage across 8,226 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Orb of Storms",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Orb of Storms: 31.44%",
+        "poe.ninja skill usage: 6.62%",
+        "Indexed sample estimate: 8,226 characters",
+        "poe2db gem tier: 3",
+        "Lightning scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Lightning Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Orb of Storms once available from gem tier 3.",
+        "Use poe2db tags (Spell, AoE, Sustained, Lightning) to choose compatible supports.",
+        "Prioritize Lightning damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Orb_of_Storms",
+      "observedSkillUsage": {
+        "count": 8226,
+        "percentage": 6.616263170594386
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Orb_of_Storms",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "martial-artist-killing_palm",
+      "name": "Killing Palm Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "6.6% skill usage",
+      "likes": 8146,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Killing Palm is a poe2db-listed skill gem tagged Attack, AoE, Melee, Strike, Physical. poe.ninja Runes of Aldur search currently reports 6.55% skill usage across 8,146 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Killing Palm",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Killing Palm: 98.22%",
+        "poe.ninja skill usage: 6.55%",
+        "Indexed sample estimate: 8,146 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Killing Palm once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Strike) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Killing_Palm",
+      "observedSkillUsage": {
+        "count": 8146,
+        "percentage": 6.551918281991474
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Killing_Palm",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "martial-artist-shattering_palm",
+      "name": "Shattering Palm Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 3,
+      "tags": [
+        "Cold",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Trigger"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "Evasion",
+      "dpsEstimate": "6.5% skill usage",
+      "likes": 8021,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Shattering Palm is a poe2db-listed skill gem tagged Attack, AoE, Melee, Strike, Trigger. poe.ninja Runes of Aldur search currently reports 6.45% skill usage across 8,021 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Shattering Palm",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Shattering Palm: 97.22%",
+        "poe.ninja skill usage: 6.45%",
+        "Indexed sample estimate: 8,021 characters",
+        "poe2db gem tier: 11",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Shattering Palm once available from gem tier 11.",
+        "Use poe2db tags (Attack, AoE, Melee, Strike) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Shattering_Palm",
+      "observedSkillUsage": {
+        "count": 8021,
+        "percentage": 6.451379393549425
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Shattering_Palm",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "stormweaver-living_bomb",
+      "name": "Living Bomb Stormweaver",
+      "class": "Stormweaver",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Fire",
+        "Spell",
+        "AoE",
+        "Duration",
+        "Remnant"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Fire",
+      "defenseType": "ES",
+      "dpsEstimate": "6.4% skill usage",
+      "likes": 7986,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Living Bomb is a poe2db-listed skill gem tagged Spell, AoE, Fire, Duration, Remnant. poe.ninja Runes of Aldur search currently reports 6.42% skill usage across 7,986 indexed characters; Stormweaver is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Living Bomb",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Living Bomb: 26.44%",
+        "poe.ninja skill usage: 6.42%",
+        "Indexed sample estimate: 7,986 characters",
+        "poe2db gem tier: 3",
+        "Fire scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Fire Damage",
+        "Spell Damage / Cast Speed",
+        "ES base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Living Bomb once available from gem tier 3.",
+        "Use poe2db tags (Spell, AoE, Fire, Duration) to choose compatible supports.",
+        "Prioritize Fire damage, resistances, and ES defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Living_Bomb",
+      "observedSkillUsage": {
+        "count": 7986,
+        "percentage": 6.423228504785651
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Living_Bomb",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "martial-artist-hollow_resonance",
+      "name": "Hollow Resonance Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Melee"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "6.4% skill usage",
+      "likes": 7958,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Hollow Resonance is a poe2db-listed skill gem tagged Attack, AoE, Trigger. poe.ninja Runes of Aldur search currently reports 6.40% skill usage across 7,958 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Hollow Resonance",
+        "Persistence Support",
+        "Inspiration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Hollow Resonance: 99.75%",
+        "poe.ninja skill usage: 6.40%",
+        "Indexed sample estimate: 7,958 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Hollow Resonance once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Trigger) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Hollow_Resonance",
+      "observedSkillUsage": {
+        "count": 7958,
+        "percentage": 6.400707793774632
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Hollow_Resonance",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "martial-artist-skeletal_cleric",
+      "name": "Skeletal Cleric Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Physical",
+        "Minion",
+        "Persistent",
+        "Melee"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Evasion",
+      "dpsEstimate": "6.4% skill usage",
+      "likes": 7905,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Skeletal Cleric is a poe2db-listed skill gem tagged Minion, Persistent. poe.ninja Runes of Aldur search currently reports 6.36% skill usage across 7,905 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Skeletal Cleric",
+        "Minion Damage Support",
+        "Meat Shield Support",
+        "Feeding Frenzy Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Skeletal Cleric: 20.90%",
+        "poe.ninja skill usage: 6.36%",
+        "Indexed sample estimate: 7,905 characters",
+        "poe2db gem tier: 13",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Skeletal Cleric once available from gem tier 13.",
+        "Use poe2db tags (Minion, Persistent) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Skeletal_Cleric",
+      "observedSkillUsage": {
+        "count": 7905,
+        "percentage": 6.3580793050752025
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Skeletal_Cleric",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "gemling-legionnaire-power_siphon",
+      "name": "Power Siphon Gemling Legionnaire",
+      "class": "Gemling Legionnaire",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Physical",
+        "Spell",
+        "Projectile"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Life",
+      "dpsEstimate": "6.0% skill usage",
+      "likes": 7516,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Power Siphon is a poe2db-listed skill gem tagged Spell, Physical. poe.ninja Runes of Aldur search currently reports 6.05% skill usage across 7,516 indexed characters; Gemling Legionnaire is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Power Siphon",
+        "Arcane Tempo Support",
+        "Controlled Destruction Support",
+        "Elemental Focus Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Power Siphon: 87.58%",
+        "poe.ninja skill usage: 6.05%",
+        "Indexed sample estimate: 7,516 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Spell Damage / Cast Speed",
+        "Life base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Power Siphon once available from gem tier 1.",
+        "Use poe2db tags (Spell, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Life defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Power_Siphon",
+      "observedSkillUsage": {
+        "count": 7516,
+        "percentage": 6.045202284243546
+      },
+      "communityGuide": {
+        "title": "[0.5] Explosive Grenade Build | Gemling Legionnaire | Runes of Aldur | Path of Exile 2",
+        "url": "https://www.pathofexile.com/forum/view-thread/3973742",
+        "author": "wishdropper#0634",
+        "postedAt": "Jun 23, 2026, 7:16:16 PM",
+        "replies": 0,
+        "views": 1360,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Gemling Legionnaire"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Power_Siphon",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3973742"
+      }
+    },
+    {
+      "id": "deadeye-snipe",
+      "name": "Snipe Deadeye",
+      "class": "Deadeye",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Cold",
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Channelling",
+        "Payoff",
+        "Repeatable"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Cold",
+      "defenseType": "Evasion",
+      "dpsEstimate": "6.0% skill usage",
+      "likes": 7403,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Snipe is a poe2db-listed skill gem tagged Attack, AoE, Projectile, Cold, Channelling. poe.ninja Runes of Aldur search currently reports 5.95% skill usage across 7,403 indexed characters; Deadeye is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Snipe",
+        "Pierce Support",
+        "Scattershot Support",
+        "Acceleration Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Snipe: 82.12%",
+        "poe.ninja skill usage: 5.95%",
+        "Indexed sample estimate: 7,403 characters",
+        "poe2db gem tier: 3",
+        "Cold scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Cold Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Snipe once available from gem tier 3.",
+        "Use poe2db tags (Attack, AoE, Projectile, Cold) to choose compatible supports.",
+        "Prioritize Cold damage, resistances, and Evasion defense gear before maps.",
+        "Use poe.ninja trends as popularity context, not as a complete build guide."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Snipe",
+      "observedSkillUsage": {
+        "count": 7403,
+        "percentage": 5.954315129091933
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Snipe",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur"
+      }
+    },
+    {
+      "id": "martial-artist-falling_thunder",
+      "name": "Falling Thunder Martial Artist",
+      "class": "Martial Artist",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 1,
+      "tags": [
+        "Lightning",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Projectile"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Lightning",
+      "defenseType": "Evasion",
+      "dpsEstimate": "5.6% skill usage",
+      "likes": 6992,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Falling Thunder is a poe2db-listed skill gem tagged Attack, AoE, Melee, Slam, Projectile. poe.ninja Runes of Aldur search currently reports 5.62% skill usage across 6,992 indexed characters; Martial Artist is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Falling Thunder",
+        "Martial Tempo Support",
+        "Brutality Support",
+        "Close Combat Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Falling Thunder: 81.54%",
+        "poe.ninja skill usage: 5.62%",
+        "Indexed sample estimate: 6,992 characters",
+        "poe2db gem tier: 1",
+        "Lightning scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Lightning Damage",
+        "Weapon DPS / Attack Speed",
+        "Evasion base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Falling Thunder once available from gem tier 1.",
+        "Use poe2db tags (Attack, AoE, Melee, Slam) to choose compatible supports.",
+        "Prioritize Lightning damage, resistances, and Evasion defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Falling_Thunder",
+      "observedSkillUsage": {
+        "count": 6992,
+        "percentage": 5.623743263894474
+      },
+      "communityGuide": {
+        "title": "Martial artist combo build",
+        "url": "https://www.pathofexile.com/forum/view-thread/3979765",
+        "author": "PepeTheKiller#7383",
+        "postedAt": "Jul 1, 2026, 10:12:25 PM",
+        "replies": 0,
+        "views": 199,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Martial Artist"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Falling_Thunder",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3979765"
+      }
+    },
+    {
+      "id": "spirit-walker-azmerian_wolf",
+      "name": "Azmerian Wolf Spirit Walker",
+      "class": "Spirit Walker",
+      "version": "PassiveTree-0.5",
+      "season": "Runes of Aldur",
+      "difficulty": 2,
+      "tags": [
+        "Physical",
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Spirit"
+      ],
+      "gameStage": [
+        "Campaign",
+        "Mapping",
+        "Endgame"
+      ],
+      "damageType": "Physical",
+      "defenseType": "Hybrid",
+      "dpsEstimate": "5.5% skill usage",
+      "likes": 6860,
+      "author": "poe.ninja + poe2db sync",
+      "lastUpdated": "2026-07-08",
+      "whyThisBuild": "Azmerian Wolf is a poe2db-listed skill gem tagged Minion, Companion, Persistent, Physical. poe.ninja Runes of Aldur search currently reports 5.52% skill usage across 6,860 indexed characters; Spirit Walker is selected from the poe.ninja class dimension after filtering for this skill. This is source-ranked observed data, not a hand-written build.",
+      "coreSkills": [
+        "Azmerian Wolf",
+        "Minion Damage Support",
+        "Meat Shield Support",
+        "Feeding Frenzy Support"
+      ],
+      "keyNodes": [
+        "poe.ninja class share for Azmerian Wolf: 94.91%",
+        "poe.ninja skill usage: 5.52%",
+        "Indexed sample estimate: 6,860 characters",
+        "poe2db gem tier: 1",
+        "Physical scaling cluster"
+      ],
+      "gearKeywords": [
+        "% increased Physical Damage",
+        "Weapon DPS / Attack Speed",
+        "Hybrid base gear",
+        "Elemental Resistances",
+        "Movement Speed",
+        "+ Level to relevant Skill Gems"
+      ],
+      "levelingPath": [
+        "Start with Azmerian Wolf once available from gem tier 1.",
+        "Use poe2db tags (Minion, Companion, Persistent, Physical) to choose compatible supports.",
+        "Prioritize Physical damage, resistances, and Hybrid defense gear before maps.",
+        "Cross-check the linked official forum guide for practical gearing and rotation notes."
+      ],
+      "poe2dbLink": "https://poe2db.tw/us/Azmerian_Wolf",
+      "observedSkillUsage": {
+        "count": 6860,
+        "percentage": 5.51757419769967
+      },
+      "communityGuide": {
+        "title": "[0.5.4] | Eldritch Spirit Walker Summoner Megathread – All Bosses, Builds, and Tests",
+        "url": "https://www.pathofexile.com/forum/view-thread/3931901",
+        "author": "Heroxsolbadguy#5368",
+        "postedAt": "May 17, 2026, 5:26:18 AM",
+        "replies": 182,
+        "views": 49958,
+        "matchedSkills": [],
+        "matchedClasses": [
+          "Spirit Walker"
+        ]
+      },
+      "sources": {
+        "poe2db": "https://poe2db.tw/us/Azmerian_Wolf",
+        "poeNinja": "https://poe.ninja/poe2/builds",
+        "poeNinjaSnapshot": "https://poe.ninja/poe2/builds/runesofaldur",
+        "poeNinjaSearch": "https://poe.ninja/poe2/api/builds/0232-20260708-49955/search?overview=runes-of-aldur",
+        "officialForum": "https://www.pathofexile.com/forum/view-thread/3931901"
+      }
+    }
+  ],
+  "sourceStatus": {
+    "poe2dbSkillCount": 407,
+    "poeNinjaClassCount": 31,
+    "poeNinjaSkillUsageCount": 261,
+    "officialForumGuideCount": 44,
+    "warnings": []
+  }
+}

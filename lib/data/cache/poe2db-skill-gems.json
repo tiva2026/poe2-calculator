@@ -1,0 +1,5750 @@
+{
+  "fetchedAt": "2026-07-08T03:35:04.902Z",
+  "sourceUrl": "https://poe2db.tw/us/Skill_Gems",
+  "count": 407,
+  "skills": [
+    {
+      "name": "Boneshatter",
+      "slug": "Boneshatter",
+      "url": "https://poe2db.tw/us/Boneshatter",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Earthquake",
+      "slug": "Earthquake",
+      "url": "https://poe2db.tw/us/Earthquake",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rolling Slam",
+      "slug": "Rolling_Slam",
+      "url": "https://poe2db.tw/us/Rolling_Slam",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Armour Breaker",
+      "slug": "Armour_Breaker",
+      "url": "https://poe2db.tw/us/Armour_Breaker",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Infernal Cry",
+      "slug": "Infernal_Cry",
+      "url": "https://poe2db.tw/us/Infernal_Cry",
+      "tier": 3,
+      "tags": [
+        "Warcry",
+        "AoE",
+        "Trigger",
+        "Fire",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shield Charge",
+      "slug": "Shield_Charge",
+      "url": "https://poe2db.tw/us/Shield_Charge",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Physical",
+        "Channelling",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shockwave Totem",
+      "slug": "Shockwave_Totem",
+      "url": "https://poe2db.tw/us/Shockwave_Totem",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Totem",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of Ash",
+      "slug": "Herald_of_Ash",
+      "url": "https://poe2db.tw/us/Herald_of_Ash",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Herald"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Iron Ward",
+      "slug": "Iron_Ward",
+      "url": "https://poe2db.tw/us/Iron_Ward",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Magma Barrier",
+      "slug": "Magma_Barrier",
+      "url": "https://poe2db.tw/us/Magma_Barrier",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Melee",
+        "Trigger",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Scavenged Plating",
+      "slug": "Scavenged_Plating",
+      "url": "https://poe2db.tw/us/Scavenged_Plating",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Molten Blast",
+      "slug": "Molten_Blast",
+      "url": "https://poe2db.tw/us/Molten_Blast",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Perfect Strike",
+      "slug": "Perfect_Strike",
+      "url": "https://poe2db.tw/us/Perfect_Strike",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Fire",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Resonating Shield",
+      "slug": "Resonating_Shield",
+      "url": "https://poe2db.tw/us/Resonating_Shield",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Sustained",
+        "Physical",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Earthshatter",
+      "slug": "Earthshatter",
+      "url": "https://poe2db.tw/us/Earthshatter",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Leap Slam",
+      "slug": "Leap_Slam",
+      "url": "https://poe2db.tw/us/Leap_Slam",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Travel",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shield Wall",
+      "slug": "Shield_Wall",
+      "url": "https://poe2db.tw/us/Shield_Wall",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Volcanic Fissure",
+      "slug": "Volcanic_Fissure",
+      "url": "https://poe2db.tw/us/Volcanic_Fissure",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Sustained",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Overwhelming Presence",
+      "slug": "Overwhelming_Presence",
+      "url": "https://poe2db.tw/us/Overwhelming_Presence",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Time of Need",
+      "slug": "Time_of_Need",
+      "url": "https://poe2db.tw/us/Time_of_Need",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Forge Hammer",
+      "slug": "Forge_Hammer",
+      "url": "https://poe2db.tw/us/Forge_Hammer",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fortifying Cry",
+      "slug": "Fortifying_Cry",
+      "url": "https://poe2db.tw/us/Fortifying_Cry",
+      "tier": 9,
+      "tags": [
+        "Warcry",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Trigger",
+        "Physical",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sunder",
+      "slug": "Sunder",
+      "url": "https://poe2db.tw/us/Sunder",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Seismic Cry",
+      "slug": "Seismic_Cry",
+      "url": "https://poe2db.tw/us/Seismic_Cry",
+      "tier": 11,
+      "tags": [
+        "Warcry",
+        "AoE",
+        "Physical",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Stampede",
+      "slug": "Stampede",
+      "url": "https://poe2db.tw/us/Stampede",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Supercharged Slam",
+      "slug": "Supercharged_Slam",
+      "url": "https://poe2db.tw/us/Supercharged_Slam",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Channelling",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ancestral Cry",
+      "slug": "Ancestral_Cry",
+      "url": "https://poe2db.tw/us/Ancestral_Cry",
+      "tier": 13,
+      "tags": [
+        "Warcry",
+        "Attack",
+        "Buff",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Projectile",
+        "Trigger",
+        "Fire",
+        "Duration",
+        "Nova",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ancestral Warrior Totem",
+      "slug": "Ancestral_Warrior_Totem",
+      "url": "https://poe2db.tw/us/Ancestral_Warrior_Totem",
+      "tier": 13,
+      "tags": [
+        "Totem",
+        "Attack",
+        "AoE",
+        "Melee",
+        "Duration",
+        "Conditional",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hammer of the Gods",
+      "slug": "Hammer_of_the_Gods",
+      "url": "https://poe2db.tw/us/Hammer_of_the_Gods",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Berserk",
+      "slug": "Berserk",
+      "url": "https://poe2db.tw/us/Berserk",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Eternal Rage",
+      "slug": "Eternal_Rage",
+      "url": "https://poe2db.tw/us/Eternal_Rage",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Companion: {0}",
+      "slug": "Companion%3A_%7B0%7D",
+      "url": "https://poe2db.tw/us/Companion%3A_%7B0%7D",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Disengage",
+      "slug": "Disengage",
+      "url": "https://poe2db.tw/us/Disengage",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Escape Shot",
+      "slug": "Escape_Shot",
+      "url": "https://poe2db.tw/us/Escape_Shot",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Explosive Spear",
+      "slug": "Explosive_Spear",
+      "url": "https://poe2db.tw/us/Explosive_Spear",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Duration",
+        "Detonator",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Arrow",
+      "slug": "Lightning_Arrow",
+      "url": "https://poe2db.tw/us/Lightning_Arrow",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning",
+        "Chaining",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Rod",
+      "slug": "Lightning_Rod",
+      "url": "https://poe2db.tw/us/Lightning_Rod",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Poisonburst Arrow",
+      "slug": "Poisonburst_Arrow",
+      "url": "https://poe2db.tw/us/Poisonburst_Arrow",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Twister",
+      "slug": "Twister",
+      "url": "https://poe2db.tw/us/Twister",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Duration",
+        "Repeatable",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Whirling Slash",
+      "slug": "Whirling_Slash",
+      "url": "https://poe2db.tw/us/Whirling_Slash",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Staged",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cull The Weak",
+      "slug": "Cull_The_Weak",
+      "url": "https://poe2db.tw/us/Cull_The_Weak",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fangs of Frost",
+      "slug": "Fangs_of_Frost",
+      "url": "https://poe2db.tw/us/Fangs_of_Frost",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Freezing Salvo",
+      "slug": "Freezing_Salvo",
+      "url": "https://poe2db.tw/us/Freezing_Salvo",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Spear",
+      "slug": "Lightning_Spear",
+      "url": "https://poe2db.tw/us/Lightning_Spear",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rake",
+      "slug": "Rake",
+      "url": "https://poe2db.tw/us/Rake",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Snipe",
+      "slug": "Snipe",
+      "url": "https://poe2db.tw/us/Snipe",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Cold",
+        "Channelling",
+        "Payoff",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Stormcaller Arrow",
+      "slug": "Stormcaller_Arrow",
+      "url": "https://poe2db.tw/us/Stormcaller_Arrow",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Vine Arrow",
+      "slug": "Vine_Arrow",
+      "url": "https://poe2db.tw/us/Vine_Arrow",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Chaos",
+        "Duration",
+        "Repeatable",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of Thunder",
+      "slug": "Herald_of_Thunder",
+      "url": "https://poe2db.tw/us/Herald_of_Thunder",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Lightning",
+        "Herald",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Plague Bearer",
+      "slug": "Plague_Bearer",
+      "url": "https://poe2db.tw/us/Plague_Bearer",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Chaos",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wind Dancer",
+      "slug": "Wind_Dancer",
+      "url": "https://poe2db.tw/us/Wind_Dancer",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Melee",
+        "Trigger",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Barrage",
+      "slug": "Barrage",
+      "url": "https://poe2db.tw/us/Barrage",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Electrocuting Arrow",
+      "slug": "Electrocuting_Arrow",
+      "url": "https://poe2db.tw/us/Electrocuting_Arrow",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ice-Tipped Arrows",
+      "slug": "Ice-Tipped_Arrows",
+      "url": "https://poe2db.tw/us/Ice-Tipped_Arrows",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "Attack",
+        "Buff",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rapid Assault",
+      "slug": "Rapid_Assault",
+      "url": "https://poe2db.tw/us/Rapid_Assault",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spearfield",
+      "slug": "Spearfield",
+      "url": "https://poe2db.tw/us/Spearfield",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Sustained",
+        "Duration",
+        "Hazard"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Storm Lance",
+      "slug": "Storm_Lance",
+      "url": "https://poe2db.tw/us/Storm_Lance",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Toxic Growth",
+      "slug": "Toxic_Growth",
+      "url": "https://poe2db.tw/us/Toxic_Growth",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Chaos",
+        "Repeatable",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Blood Hunt",
+      "slug": "Blood_Hunt",
+      "url": "https://poe2db.tw/us/Blood_Hunt",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Gas Arrow",
+      "slug": "Gas_Arrow",
+      "url": "https://poe2db.tw/us/Gas_Arrow",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Glacial Lance",
+      "slug": "Glacial_Lance",
+      "url": "https://poe2db.tw/us/Glacial_Lance",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Cold",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sniper's Mark",
+      "slug": "Snipers_Mark",
+      "url": "https://poe2db.tw/us/Snipers_Mark",
+      "tier": 7,
+      "tags": [
+        "Mark",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Tame Beast",
+      "slug": "Tame_Beast",
+      "url": "https://poe2db.tw/us/Tame_Beast",
+      "tier": 7,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Voltaic Mark",
+      "slug": "Voltaic_Mark",
+      "url": "https://poe2db.tw/us/Voltaic_Mark",
+      "tier": 7,
+      "tags": [
+        "Mark",
+        "Buff",
+        "Lightning",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Combat Frenzy",
+      "slug": "Combat_Frenzy",
+      "url": "https://poe2db.tw/us/Combat_Frenzy",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of Plague",
+      "slug": "Herald_of_Plague",
+      "url": "https://poe2db.tw/us/Herald_of_Plague",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Chaos",
+        "Herald"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mirage Archer",
+      "slug": "Mirage_Archer",
+      "url": "https://poe2db.tw/us/Mirage_Archer",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Duration",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Trail of Caltrops",
+      "slug": "Trail_of_Caltrops",
+      "url": "https://poe2db.tw/us/Trail_of_Caltrops",
+      "tier": 8,
+      "tags": [
+        "Attack",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Physical",
+        "Duration",
+        "Hazard"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bloodhound's Mark",
+      "slug": "Bloodhounds_Mark",
+      "url": "https://poe2db.tw/us/Bloodhounds_Mark",
+      "tier": 9,
+      "tags": [
+        "Mark",
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Duration",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Detonating Arrow",
+      "slug": "Detonating_Arrow",
+      "url": "https://poe2db.tw/us/Detonating_Arrow",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Channelling",
+        "Detonator",
+        "Staged",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ice Shot",
+      "slug": "Ice_Shot",
+      "url": "https://poe2db.tw/us/Ice_Shot",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "Projectile",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Primal Strikes",
+      "slug": "Primal_Strikes",
+      "url": "https://poe2db.tw/us/Primal_Strikes",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Lightning",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rain of Arrows",
+      "slug": "Rain_of_Arrows",
+      "url": "https://poe2db.tw/us/Rain_of_Arrows",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Sustained"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Thunderous Leap",
+      "slug": "Thunderous_Leap",
+      "url": "https://poe2db.tw/us/Thunderous_Leap",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Lightning",
+        "Detonator",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Sundering",
+      "slug": "Elemental_Sundering",
+      "url": "https://poe2db.tw/us/Elemental_Sundering",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Nova",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shockchain Arrow",
+      "slug": "Shockchain_Arrow",
+      "url": "https://poe2db.tw/us/Shockchain_Arrow",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning",
+        "Chaining",
+        "Payoff",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Tornado Shot",
+      "slug": "Tornado_Shot",
+      "url": "https://poe2db.tw/us/Tornado_Shot",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Physical",
+        "Duration",
+        "Repeatable",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Whirlwind Lance",
+      "slug": "Whirlwind_Lance",
+      "url": "https://poe2db.tw/us/Whirlwind_Lance",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Duration",
+        "Repeatable",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Magnetic Salvo",
+      "slug": "Magnetic_Salvo",
+      "url": "https://poe2db.tw/us/Magnetic_Salvo",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spear of Solaris",
+      "slug": "Spear_of_Solaris",
+      "url": "https://poe2db.tw/us/Spear_of_Solaris",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Fire",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spiral Volley",
+      "slug": "Spiral_Volley",
+      "url": "https://poe2db.tw/us/Spiral_Volley",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "Projectile",
+        "Sustained"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Toxic Domain",
+      "slug": "Toxic_Domain",
+      "url": "https://poe2db.tw/us/Toxic_Domain",
+      "tier": 13,
+      "tags": [
+        "Buff",
+        "Attack",
+        "AoE",
+        "Physical",
+        "Chaos",
+        "Duration",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wind Serpent's Fury",
+      "slug": "Wind_Serpents_Fury",
+      "url": "https://poe2db.tw/us/Wind_Serpents_Fury",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Sustained",
+        "Conditional",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Alchemist's Boon",
+      "slug": "Alchemists_Boon",
+      "url": "https://poe2db.tw/us/Alchemists_Boon",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rhoa Mount",
+      "slug": "Rhoa_Mount",
+      "url": "https://poe2db.tw/us/Rhoa_Mount",
+      "tier": 14,
+      "tags": [
+        "Minion",
+        "Buff",
+        "Companion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Untether",
+      "slug": "Untether",
+      "url": "https://poe2db.tw/us/Untether",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Abyssal Pact",
+      "slug": "Abyssal_Pact",
+      "url": "https://poe2db.tw/us/Abyssal_Pact",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion",
+        "AoE",
+        "Physical",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bone Blast",
+      "slug": "Bone_Blast",
+      "url": "https://poe2db.tw/us/Bone_Blast",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Freeze",
+      "slug": "Cast_on_Freeze",
+      "url": "https://poe2db.tw/us/Cast_on_Freeze",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Cold",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Ignite",
+      "slug": "Cast_on_Ignite",
+      "url": "https://poe2db.tw/us/Cast_on_Ignite",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Fire",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Shock",
+      "slug": "Cast_on_Shock",
+      "url": "https://poe2db.tw/us/Cast_on_Shock",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Lightning",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Chaos Bolt",
+      "slug": "Chaos_Bolt",
+      "url": "https://poe2db.tw/us/Chaos_Bolt",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Chaos",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Coiling Bolts",
+      "slug": "Coiling_Bolts",
+      "url": "https://poe2db.tw/us/Coiling_Bolts",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Chaos",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Conductivity",
+      "slug": "Conductivity",
+      "url": "https://poe2db.tw/us/Conductivity",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Decompose",
+      "slug": "Decompose",
+      "url": "https://poe2db.tw/us/Decompose",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "[DNT] Crushing Earth",
+      "slug": "DNT_Crushing_Earth",
+      "url": "https://poe2db.tw/us/DNT_Crushing_Earth",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Dark Pact",
+      "slug": "Dark_Pact",
+      "url": "https://poe2db.tw/us/Dark_Pact",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion",
+        "AoE",
+        "Chaos",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Discipline",
+      "slug": "Discipline",
+      "url": "https://poe2db.tw/us/Discipline",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Enervating Nova",
+      "slug": "Enervating_Nova",
+      "url": "https://poe2db.tw/us/Enervating_Nova",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Duration",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Exsanguinate",
+      "slug": "Exsanguinate",
+      "url": "https://poe2db.tw/us/Exsanguinate",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Physical",
+        "Duration",
+        "Chaining",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Feast of Flesh",
+      "slug": "Feast_of_Flesh",
+      "url": "https://poe2db.tw/us/Feast_of_Flesh",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "AoE",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Firebolt",
+      "slug": "Firebolt",
+      "url": "https://poe2db.tw/us/Firebolt",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flammability",
+      "slug": "Flammability",
+      "url": "https://poe2db.tw/us/Flammability",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Freezing Shards",
+      "slug": "Freezing_Shards",
+      "url": "https://poe2db.tw/us/Freezing_Shards",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fulmination",
+      "slug": "Fulmination",
+      "url": "https://poe2db.tw/us/Fulmination",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Galvanic Field",
+      "slug": "Galvanic_Field",
+      "url": "https://poe2db.tw/us/Galvanic_Field",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Chaining",
+        "Orb"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Heart of Ice",
+      "slug": "Heart_of_Ice",
+      "url": "https://poe2db.tw/us/Heart_of_Ice",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hypothermia",
+      "slug": "Hypothermia",
+      "url": "https://poe2db.tw/us/Hypothermia",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Icestorm",
+      "slug": "Icestorm",
+      "url": "https://poe2db.tw/us/Icestorm",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Cold",
+        "Duration",
+        "Payoff",
+        "Repeatable",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Impurity",
+      "slug": "Impurity",
+      "url": "https://poe2db.tw/us/Impurity",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Bolt",
+      "slug": "Lightning_Bolt",
+      "url": "https://poe2db.tw/us/Lightning_Bolt",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Malice",
+      "slug": "Malice",
+      "url": "https://poe2db.tw/us/Malice",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mana Drain",
+      "slug": "Mana_Drain",
+      "url": "https://poe2db.tw/us/Mana_Drain",
+      "tier": 1,
+      "tags": [
+        "Spell"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mirror of Refraction",
+      "slug": "Mirror_of_Refraction",
+      "url": "https://poe2db.tw/us/Mirror_of_Refraction",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Power Siphon",
+      "slug": "Power_Siphon",
+      "url": "https://poe2db.tw/us/Power_Siphon",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Purity of Fire",
+      "slug": "Purity_of_Fire",
+      "url": "https://poe2db.tw/us/Purity_of_Fire",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Purity of Ice",
+      "slug": "Purity_of_Ice",
+      "url": "https://poe2db.tw/us/Purity_of_Ice",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Purity of Lightning",
+      "slug": "Purity_of_Lightning",
+      "url": "https://poe2db.tw/us/Purity_of_Lightning",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Reap",
+      "slug": "Reap",
+      "url": "https://poe2db.tw/us/Reap",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sigil of Power",
+      "slug": "Sigil_of_Power",
+      "url": "https://poe2db.tw/us/Sigil_of_Power",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Sniper",
+      "slug": "Skeletal_Sniper",
+      "url": "https://poe2db.tw/us/Skeletal_Sniper",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Physical",
+        "Fire",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Warrior",
+      "slug": "Skeletal_Warrior",
+      "url": "https://poe2db.tw/us/Skeletal_Warrior",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Solar Orb",
+      "slug": "Solar_Orb",
+      "url": "https://poe2db.tw/us/Solar_Orb",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Orb",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Soulrend",
+      "slug": "Soulrend",
+      "url": "https://poe2db.tw/us/Soulrend",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spellslinger",
+      "slug": "Spellslinger",
+      "url": "https://poe2db.tw/us/Spellslinger",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Invocation",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spiraling Conspiracy",
+      "slug": "Spiraling_Conspiracy",
+      "url": "https://poe2db.tw/us/Spiraling_Conspiracy",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ember Fusillade",
+      "slug": "Ember_Fusillade",
+      "url": "https://poe2db.tw/us/Ember_Fusillade",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Fire",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spark",
+      "slug": "Spark",
+      "url": "https://poe2db.tw/us/Spark",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Unleash",
+      "slug": "Unleash",
+      "url": "https://poe2db.tw/us/Unleash",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Volatile Dead",
+      "slug": "Volatile_Dead",
+      "url": "https://poe2db.tw/us/Volatile_Dead",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wither",
+      "slug": "Wither",
+      "url": "https://poe2db.tw/us/Wither",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Chaos",
+        "Duration",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Contagion",
+      "slug": "Contagion",
+      "url": "https://poe2db.tw/us/Contagion",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flame Wall",
+      "slug": "Flame_Wall",
+      "url": "https://poe2db.tw/us/Flame_Wall",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frost Bomb",
+      "slug": "Frost_Bomb",
+      "url": "https://poe2db.tw/us/Frost_Bomb",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Duration",
+        "Orb",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ice Nova",
+      "slug": "Ice_Nova",
+      "url": "https://poe2db.tw/us/Ice_Nova",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Duration",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Unearth",
+      "slug": "Unearth",
+      "url": "https://poe2db.tw/us/Unearth",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bone Cage",
+      "slug": "Bone_Cage",
+      "url": "https://poe2db.tw/us/Bone_Cage",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Enfeeble",
+      "slug": "Enfeeble",
+      "url": "https://poe2db.tw/us/Enfeeble",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Essence Drain",
+      "slug": "Essence_Drain",
+      "url": "https://poe2db.tw/us/Essence_Drain",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fireball",
+      "slug": "Fireball",
+      "url": "https://poe2db.tw/us/Fireball",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frost Darts",
+      "slug": "Frost_Darts",
+      "url": "https://poe2db.tw/us/Frost_Darts",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Cold",
+        "Payoff",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Living Bomb",
+      "slug": "Living_Bomb",
+      "url": "https://poe2db.tw/us/Living_Bomb",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Orb of Storms",
+      "slug": "Orb_of_Storms",
+      "url": "https://poe2db.tw/us/Orb_of_Storms",
+      "tier": 3,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Chaining",
+        "Orb",
+        "Remnant",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Arsonist",
+      "slug": "Skeletal_Arsonist",
+      "url": "https://poe2db.tw/us/Skeletal_Arsonist",
+      "tier": 3,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Fire",
+        "Detonator"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Arctic Armour",
+      "slug": "Arctic_Armour",
+      "url": "https://poe2db.tw/us/Arctic_Armour",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Persistent",
+        "Sustained",
+        "Cold",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Convalescence",
+      "slug": "Convalescence",
+      "url": "https://poe2db.tw/us/Convalescence",
+      "tier": 4,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Grim Feast",
+      "slug": "Grim_Feast",
+      "url": "https://poe2db.tw/us/Grim_Feast",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Minion",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mana Remnants",
+      "slug": "Mana_Remnants",
+      "url": "https://poe2db.tw/us/Mana_Remnants",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Raging Spirits",
+      "slug": "Raging_Spirits",
+      "url": "https://poe2db.tw/us/Raging_Spirits",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ravenous Swarm",
+      "slug": "Ravenous_Swarm",
+      "url": "https://poe2db.tw/us/Ravenous_Swarm",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent",
+        "Physical",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Withering Presence",
+      "slug": "Withering_Presence",
+      "url": "https://poe2db.tw/us/Withering_Presence",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Aura",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Arc",
+      "slug": "Arc",
+      "url": "https://poe2db.tw/us/Arc",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Lightning",
+        "Chaining",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bonestorm",
+      "slug": "Bonestorm",
+      "url": "https://poe2db.tw/us/Bonestorm",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Physical",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frostbolt",
+      "slug": "Frostbolt",
+      "url": "https://poe2db.tw/us/Frostbolt",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Pain Offering",
+      "slug": "Pain_Offering",
+      "url": "https://poe2db.tw/us/Pain_Offering",
+      "tier": 5,
+      "tags": [
+        "Minion",
+        "Buff",
+        "AoE",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Raise Zombie",
+      "slug": "Raise_Zombie",
+      "url": "https://poe2db.tw/us/Raise_Zombie",
+      "tier": 5,
+      "tags": [
+        "Minion",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Frost Mage",
+      "slug": "Skeletal_Frost_Mage",
+      "url": "https://poe2db.tw/us/Skeletal_Frost_Mage",
+      "tier": 5,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Snap",
+      "slug": "Snap",
+      "url": "https://poe2db.tw/us/Snap",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Payoff",
+        "Remnant",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bind Spectre",
+      "slug": "Bind_Spectre",
+      "url": "https://poe2db.tw/us/Bind_Spectre",
+      "tier": 7,
+      "tags": [
+        "Minion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Detonate Dead",
+      "slug": "Detonate_Dead",
+      "url": "https://poe2db.tw/us/Detonate_Dead",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Fire",
+        "Detonator",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Weakness",
+      "slug": "Elemental_Weakness",
+      "url": "https://poe2db.tw/us/Elemental_Weakness",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mana Tempest",
+      "slug": "Mana_Tempest",
+      "url": "https://poe2db.tw/us/Mana_Tempest",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Lightning",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Profane Ritual",
+      "slug": "Profane_Ritual",
+      "url": "https://poe2db.tw/us/Profane_Ritual",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Chaos",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Temporal Chains",
+      "slug": "Temporal_Chains",
+      "url": "https://poe2db.tw/us/Temporal_Chains",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Vulnerability",
+      "slug": "Vulnerability",
+      "url": "https://poe2db.tw/us/Vulnerability",
+      "tier": 7,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Blasphemy",
+      "slug": "Blasphemy",
+      "url": "https://poe2db.tw/us/Blasphemy",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Aura",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Blink",
+      "slug": "Blink",
+      "url": "https://poe2db.tw/us/Blink",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Persistent",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Minion Death",
+      "slug": "Cast_on_Minion_Death",
+      "url": "https://poe2db.tw/us/Cast_on_Minion_Death",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent",
+        "Trigger",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Siphon Elements",
+      "slug": "Siphon_Elements",
+      "url": "https://poe2db.tw/us/Siphon_Elements",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Dark Effigy",
+      "slug": "Dark_Effigy",
+      "url": "https://poe2db.tw/us/Dark_Effigy",
+      "tier": 9,
+      "tags": [
+        "Totem",
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Despair",
+      "slug": "Despair",
+      "url": "https://poe2db.tw/us/Despair",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Chaos",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frost Wall",
+      "slug": "Frost_Wall",
+      "url": "https://poe2db.tw/us/Frost_Wall",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Incinerate",
+      "slug": "Incinerate",
+      "url": "https://poe2db.tw/us/Incinerate",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Warp",
+      "slug": "Lightning_Warp",
+      "url": "https://poe2db.tw/us/Lightning_Warp",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning",
+        "Duration",
+        "Remnant",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Reaver",
+      "slug": "Skeletal_Reaver",
+      "url": "https://poe2db.tw/us/Skeletal_Reaver",
+      "tier": 9,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ball Lightning",
+      "slug": "Ball_Lightning",
+      "url": "https://poe2db.tw/us/Ball_Lightning",
+      "tier": 11,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Chaining",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bone Offering",
+      "slug": "Bone_Offering",
+      "url": "https://poe2db.tw/us/Bone_Offering",
+      "tier": 11,
+      "tags": [
+        "Minion",
+        "Buff",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Comet",
+      "slug": "Comet",
+      "url": "https://poe2db.tw/us/Comet",
+      "tier": 11,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Firestorm",
+      "slug": "Firestorm",
+      "url": "https://poe2db.tw/us/Firestorm",
+      "tier": 11,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Repeatable",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hexblast",
+      "slug": "Hexblast",
+      "url": "https://poe2db.tw/us/Hexblast",
+      "tier": 11,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Chaos",
+        "Payoff",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Storm Mage",
+      "slug": "Skeletal_Storm_Mage",
+      "url": "https://poe2db.tw/us/Skeletal_Storm_Mage",
+      "tier": 11,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Eye of Winter",
+      "slug": "Eye_of_Winter",
+      "url": "https://poe2db.tw/us/Eye_of_Winter",
+      "tier": 13,
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flameblast",
+      "slug": "Flameblast",
+      "url": "https://poe2db.tw/us/Flameblast",
+      "tier": 13,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Fire",
+        "Channelling",
+        "Nova",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lightning Conduit",
+      "slug": "Lightning_Conduit",
+      "url": "https://poe2db.tw/us/Lightning_Conduit",
+      "tier": 13,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Brute",
+      "slug": "Skeletal_Brute",
+      "url": "https://poe2db.tw/us/Skeletal_Brute",
+      "tier": 13,
+      "tags": [
+        "Minion",
+        "Warcry",
+        "Persistent",
+        "Physical",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skeletal Cleric",
+      "slug": "Skeletal_Cleric",
+      "url": "https://poe2db.tw/us/Skeletal_Cleric",
+      "tier": 13,
+      "tags": [
+        "Minion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Soul Offering",
+      "slug": "Soul_Offering",
+      "url": "https://poe2db.tw/us/Soul_Offering",
+      "tier": 13,
+      "tags": [
+        "Minion",
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Archmage",
+      "slug": "Archmage",
+      "url": "https://poe2db.tw/us/Archmage",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Critical",
+      "slug": "Cast_on_Critical",
+      "url": "https://poe2db.tw/us/Cast_on_Critical",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Elemental Ailment",
+      "slug": "Cast_on_Elemental_Ailment",
+      "url": "https://poe2db.tw/us/Cast_on_Elemental_Ailment",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Conflux",
+      "slug": "Elemental_Conflux",
+      "url": "https://poe2db.tw/us/Elemental_Conflux",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sacrifice",
+      "slug": "Sacrifice",
+      "url": "https://poe2db.tw/us/Sacrifice",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ancestral Spirits",
+      "slug": "Ancestral_Spirits",
+      "url": "https://poe2db.tw/us/Ancestral_Spirits",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Trigger",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wildwood's Gifts",
+      "slug": "Wildwoods_Gifts",
+      "url": "https://poe2db.tw/us/Wildwoods_Gifts",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Animus Exchange",
+      "slug": "Animus_Exchange",
+      "url": "https://poe2db.tw/us/Animus_Exchange",
+      "tier": 1,
+      "tags": [
+        "Spell"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Animus Splinters",
+      "slug": "Animus_Splinters",
+      "url": "https://poe2db.tw/us/Animus_Splinters",
+      "tier": 1,
+      "tags": [
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Apocalypse",
+      "slug": "Apocalypse",
+      "url": "https://poe2db.tw/us/Apocalypse",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Spell",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration",
+        "Conditional",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Archon of Chayula",
+      "slug": "Archon_of_Chayula",
+      "url": "https://poe2db.tw/us/Archon_of_Chayula",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Chaos",
+        "Duration",
+        "Conditional",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Align Fate",
+      "slug": "Align_Fate",
+      "url": "https://poe2db.tw/us/Align_Fate",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bleeding Concoction",
+      "slug": "Bleeding_Concoction",
+      "url": "https://poe2db.tw/us/Bleeding_Concoction",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ruzhan's Trap",
+      "slug": "Ruzhans_Trap",
+      "url": "https://poe2db.tw/us/Ruzhans_Trap",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Duration",
+        "Hazard"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ruzhan's Fury",
+      "slug": "Ruzhans_Fury",
+      "url": "https://poe2db.tw/us/Ruzhans_Fury",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Projectile",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ruzhan's Reckoning",
+      "slug": "Ruzhans_Reckoning",
+      "url": "https://poe2db.tw/us/Ruzhans_Reckoning",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Kelari's Deception",
+      "slug": "Kelaris_Deception",
+      "url": "https://poe2db.tw/us/Kelaris_Deception",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Kelari's Judgment",
+      "slug": "Kelaris_Judgment",
+      "url": "https://poe2db.tw/us/Kelaris_Judgment",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Physical",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Navira's Well",
+      "slug": "Naviras_Well",
+      "url": "https://poe2db.tw/us/Naviras_Well",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Navira's Fracturing",
+      "slug": "Naviras_Fracturing",
+      "url": "https://poe2db.tw/us/Naviras_Fracturing",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Navira's Oasis",
+      "slug": "Naviras_Oasis",
+      "url": "https://poe2db.tw/us/Naviras_Oasis",
+      "tier": 1,
+      "tags": [
+        "Command",
+        "AoE",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Kelari's Malediction",
+      "slug": "Kelaris_Malediction",
+      "url": "https://poe2db.tw/us/Kelaris_Malediction",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Command",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Expression",
+      "slug": "Elemental_Expression",
+      "url": "https://poe2db.tw/us/Elemental_Expression",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Chaining"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Storm",
+      "slug": "Elemental_Storm",
+      "url": "https://poe2db.tw/us/Elemental_Storm",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration",
+        "Orb"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Encase in Jade",
+      "slug": "Encase_in_Jade",
+      "url": "https://poe2db.tw/us/Encase_in_Jade",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Explosive Concoction",
+      "slug": "Explosive_Concoction",
+      "url": "https://poe2db.tw/us/Explosive_Concoction",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fulminating Concoction",
+      "slug": "Fulminating_Concoction",
+      "url": "https://poe2db.tw/us/Fulminating_Concoction",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Virtuous Barrier",
+      "slug": "Virtuous_Barrier",
+      "url": "https://poe2db.tw/us/Virtuous_Barrier",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Life Remnants",
+      "slug": "Life_Remnants",
+      "url": "https://poe2db.tw/us/Life_Remnants",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Meditate",
+      "slug": "Meditate",
+      "url": "https://poe2db.tw/us/Meditate",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Moment of Vulnerability",
+      "slug": "Moment_of_Vulnerability",
+      "url": "https://poe2db.tw/us/Moment_of_Vulnerability",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Acidic Concoction",
+      "slug": "Acidic_Concoction",
+      "url": "https://poe2db.tw/us/Acidic_Concoction",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shattering Concoction",
+      "slug": "Shattering_Concoction",
+      "url": "https://poe2db.tw/us/Shattering_Concoction",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ruzhan, the Blazing Sword",
+      "slug": "Ruzhan%2C_the_Blazing_Sword",
+      "url": "https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Command",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Summon Infernal Hound",
+      "slug": "Summon_Infernal_Hound",
+      "url": "https://poe2db.tw/us/Summon_Infernal_Hound",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Kelari, the Tainted Sands",
+      "slug": "Kelari%2C_the_Tainted_Sands",
+      "url": "https://poe2db.tw/us/Kelari%2C_the_Tainted_Sands",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Command",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Navira, the Last Mirage",
+      "slug": "Navira%2C_the_Last_Mirage",
+      "url": "https://poe2db.tw/us/Navira%2C_the_Last_Mirage",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent",
+        "Command",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Surge",
+      "slug": "Elemental_Surge",
+      "url": "https://poe2db.tw/us/Elemental_Surge",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Unbound Avatar",
+      "slug": "Unbound_Avatar",
+      "url": "https://poe2db.tw/us/Unbound_Avatar",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Azmerian Swarms",
+      "slug": "Azmerian_Swarms",
+      "url": "https://poe2db.tw/us/Azmerian_Swarms",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent",
+        "Physical",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Azmerian Wolf",
+      "slug": "Azmerian_Wolf",
+      "url": "https://poe2db.tw/us/Azmerian_Wolf",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Maul",
+      "slug": "Maul",
+      "url": "https://poe2db.tw/us/Maul",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bitter Dead",
+      "slug": "Bitter_Dead",
+      "url": "https://poe2db.tw/us/Bitter_Dead",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Black Powder Blitz",
+      "slug": "Black_Powder_Blitz",
+      "url": "https://poe2db.tw/us/Black_Powder_Blitz",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Fire",
+        "Detonator",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Blood Boil",
+      "slug": "Blood_Boil",
+      "url": "https://poe2db.tw/us/Blood_Boil",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fire Spell on Hit",
+      "slug": "Fire_Spell_on_Hit",
+      "url": "https://poe2db.tw/us/Fire_Spell_on_Hit",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Fire",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Thundergod's Wrath",
+      "slug": "Thundergods_Wrath",
+      "url": "https://poe2db.tw/us/Thundergods_Wrath",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Lightning",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Block",
+      "slug": "Cast_on_Block",
+      "url": "https://poe2db.tw/us/Cast_on_Block",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Charm Use",
+      "slug": "Cast_on_Charm_Use",
+      "url": "https://poe2db.tw/us/Cast_on_Charm_Use",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Chaotic Surge",
+      "slug": "Chaotic_Surge",
+      "url": "https://poe2db.tw/us/Chaotic_Surge",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Conductive Runes",
+      "slug": "Conductive_Runes",
+      "url": "https://poe2db.tw/us/Conductive_Runes",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Lightning",
+        "Duration",
+        "Hazard"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Crackling Palm",
+      "slug": "Crackling_Palm",
+      "url": "https://poe2db.tw/us/Crackling_Palm",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Requiem",
+      "slug": "Requiem",
+      "url": "https://poe2db.tw/us/Requiem",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Cold",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Crushing Fear",
+      "slug": "Crushing_Fear",
+      "url": "https://poe2db.tw/us/Crushing_Fear",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Demon Form",
+      "slug": "Demon_Form",
+      "url": "https://poe2db.tw/us/Demon_Form",
+      "tier": 1,
+      "tags": [
+        "Shapeshift",
+        "Buff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Detonate Living",
+      "slug": "Detonate_Living",
+      "url": "https://poe2db.tw/us/Detonate_Living",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Eternal March",
+      "slug": "Eternal_March",
+      "url": "https://poe2db.tw/us/Eternal_March",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bursting Fen Toad",
+      "slug": "Bursting_Fen_Toad",
+      "url": "https://poe2db.tw/us/Bursting_Fen_Toad",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Explosive Transmutation",
+      "slug": "Explosive_Transmutation",
+      "url": "https://poe2db.tw/us/Explosive_Transmutation",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Persistent",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fragments Of The Past",
+      "slug": "Fragments_Of_The_Past",
+      "url": "https://poe2db.tw/us/Fragments_Of_The_Past",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Sustained",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frostflame Nova",
+      "slug": "Frostflame_Nova",
+      "url": "https://poe2db.tw/us/Frostflame_Nova",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Fire",
+        "Nova",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Future-Past",
+      "slug": "Future-Past",
+      "url": "https://poe2db.tw/us/Future-Past",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Gemini Surge",
+      "slug": "Gemini_Surge",
+      "url": "https://poe2db.tw/us/Gemini_Surge",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Cold",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Grim Pillars",
+      "slug": "Grim_Pillars",
+      "url": "https://poe2db.tw/us/Grim_Pillars",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Cold",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Harbinger of Madness",
+      "slug": "Harbinger_of_Madness",
+      "url": "https://poe2db.tw/us/Harbinger_of_Madness",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hollow Focus",
+      "slug": "Hollow_Focus",
+      "url": "https://poe2db.tw/us/Hollow_Focus",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hollow Form",
+      "slug": "Hollow_Form",
+      "url": "https://poe2db.tw/us/Hollow_Form",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Melee",
+        "Sustained",
+        "Channelling",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hollow Resonance",
+      "slug": "Hollow_Resonance",
+      "url": "https://poe2db.tw/us/Hollow_Resonance",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hollow Shell",
+      "slug": "Hollow_Shell",
+      "url": "https://poe2db.tw/us/Hollow_Shell",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "AoE",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cackling Companions",
+      "slug": "Cackling_Companions",
+      "url": "https://poe2db.tw/us/Cackling_Companions",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Inevitable Agony",
+      "slug": "Inevitable_Agony",
+      "url": "https://poe2db.tw/us/Inevitable_Agony",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Into the Breach",
+      "slug": "Into_the_Breach",
+      "url": "https://poe2db.tw/us/Into_the_Breach",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Leylines",
+      "slug": "Leylines",
+      "url": "https://poe2db.tw/us/Leylines",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Manifest Weapon",
+      "slug": "Manifest_Weapon",
+      "url": "https://poe2db.tw/us/Manifest_Weapon",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Called Shots",
+      "slug": "Called_Shots",
+      "url": "https://poe2db.tw/us/Called_Shots",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Midnight Zenith",
+      "slug": "Midnight_Zenith",
+      "url": "https://poe2db.tw/us/Midnight_Zenith",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mirage Deadeye",
+      "slug": "Mirage_Deadeye",
+      "url": "https://poe2db.tw/us/Mirage_Deadeye",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Duration",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mist Raven",
+      "slug": "Mist_Raven",
+      "url": "https://poe2db.tw/us/Mist_Raven",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Physical",
+        "Chaos"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Molten Crash",
+      "slug": "Molten_Crash",
+      "url": "https://poe2db.tw/us/Molten_Crash",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Molten Shower",
+      "slug": "Molten_Shower",
+      "url": "https://poe2db.tw/us/Molten_Shower",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Soaring Midnight",
+      "slug": "Soaring_Midnight",
+      "url": "https://poe2db.tw/us/Soaring_Midnight",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Projectile",
+        "Physical",
+        "Cold",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Parry",
+      "slug": "Parry",
+      "url": "https://poe2db.tw/us/Parry",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Melee",
+        "Physical",
+        "Duration",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Phantasmal Arrow",
+      "slug": "Phantasmal_Arrow",
+      "url": "https://poe2db.tw/us/Phantasmal_Arrow",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Pinnacle of Power",
+      "slug": "Pinnacle_of_Power",
+      "url": "https://poe2db.tw/us/Pinnacle_of_Power",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Axe Slash",
+      "slug": "Axe_Slash",
+      "url": "https://poe2db.tw/us/Axe_Slash",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mace Strike",
+      "slug": "Mace_Strike",
+      "url": "https://poe2db.tw/us/Mace_Strike",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sword Slash",
+      "slug": "Sword_Slash",
+      "url": "https://poe2db.tw/us/Sword_Slash",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Bow Shot",
+      "slug": "Bow_Shot",
+      "url": "https://poe2db.tw/us/Bow_Shot",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Projectile",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Claw Stab",
+      "slug": "Claw_Stab",
+      "url": "https://poe2db.tw/us/Claw_Stab",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Crossbow Shot",
+      "slug": "Crossbow_Shot",
+      "url": "https://poe2db.tw/us/Crossbow_Shot",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Dagger Stab",
+      "slug": "Dagger_Stab",
+      "url": "https://poe2db.tw/us/Dagger_Stab",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flail Strike",
+      "slug": "Flail_Strike",
+      "url": "https://poe2db.tw/us/Flail_Strike",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Quarterstaff Strike",
+      "slug": "Quarterstaff_Strike",
+      "url": "https://poe2db.tw/us/Quarterstaff_Strike",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spear Stab",
+      "slug": "Spear_Stab",
+      "url": "https://poe2db.tw/us/Spear_Stab",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spear Throw",
+      "slug": "Spear_Throw",
+      "url": "https://poe2db.tw/us/Spear_Throw",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Punch",
+      "slug": "Punch",
+      "url": "https://poe2db.tw/us/Punch",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Powered by Verisium",
+      "slug": "Powered_by_Verisium",
+      "url": "https://poe2db.tw/us/Powered_by_Verisium",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Primal Bounty",
+      "slug": "Primal_Bounty",
+      "url": "https://poe2db.tw/us/Primal_Bounty",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Trigger"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Queen's Procession",
+      "slug": "Queens_Procession",
+      "url": "https://poe2db.tw/us/Queens_Procession",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rain of Blades",
+      "slug": "Rain_of_Blades",
+      "url": "https://poe2db.tw/us/Rain_of_Blades",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Buff",
+        "AoE",
+        "Trigger",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Refutation",
+      "slug": "Refutation",
+      "url": "https://poe2db.tw/us/Refutation",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Remnants of Kalguur",
+      "slug": "Remnants_of_Kalguur",
+      "url": "https://poe2db.tw/us/Remnants_of_Kalguur",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Repulsion",
+      "slug": "Repulsion",
+      "url": "https://poe2db.tw/us/Repulsion",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Duration",
+        "Curse",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Righteous Descent",
+      "slug": "Righteous_Descent",
+      "url": "https://poe2db.tw/us/Righteous_Descent",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Physical",
+        "Lightning",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ritual Sacrifice",
+      "slug": "Ritual_Sacrifice",
+      "url": "https://poe2db.tw/us/Ritual_Sacrifice",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Runic Reprieve",
+      "slug": "Runic_Reprieve",
+      "url": "https://poe2db.tw/us/Runic_Reprieve",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Runic Tempering",
+      "slug": "Runic_Tempering",
+      "url": "https://poe2db.tw/us/Runic_Tempering",
+      "tier": 1,
+      "tags": [
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sanguine Revelry",
+      "slug": "Sanguine_Revelry",
+      "url": "https://poe2db.tw/us/Sanguine_Revelry",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shattering Spite",
+      "slug": "Shattering_Spite",
+      "url": "https://poe2db.tw/us/Shattering_Spite",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Physical",
+        "Lightning",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Raise Shield",
+      "slug": "Raise_Shield",
+      "url": "https://poe2db.tw/us/Raise_Shield",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Physical",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rite of Restoration",
+      "slug": "Rite_of_Restoration",
+      "url": "https://poe2db.tw/us/Rite_of_Restoration",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Staged"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Skyfall",
+      "slug": "Skyfall",
+      "url": "https://poe2db.tw/us/Skyfall",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion",
+        "AoE",
+        "Physical",
+        "Cold",
+        "Conditional",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Sorcery Ward",
+      "slug": "Sorcery_Ward",
+      "url": "https://poe2db.tw/us/Sorcery_Ward",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Persistent",
+        "Lightning",
+        "Cold",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spirit Vessel",
+      "slug": "Spirit_Vessel",
+      "url": "https://poe2db.tw/us/Spirit_Vessel",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Consecrate",
+      "slug": "Consecrate",
+      "url": "https://poe2db.tw/us/Consecrate",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Starborn Onslaught",
+      "slug": "Starborn_Onslaught",
+      "url": "https://poe2db.tw/us/Starborn_Onslaught",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Physical",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Supporting Fire",
+      "slug": "Supporting_Fire",
+      "url": "https://poe2db.tw/us/Supporting_Fire",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Temper Weapon",
+      "slug": "Temper_Weapon",
+      "url": "https://poe2db.tw/us/Temper_Weapon",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Buff",
+        "AoE",
+        "Melee",
+        "Trigger",
+        "Fire",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Temporal Rift",
+      "slug": "Temporal_Rift",
+      "url": "https://poe2db.tw/us/Temporal_Rift",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "The Stars Answer",
+      "slug": "The_Stars_Answer",
+      "url": "https://poe2db.tw/us/The_Stars_Answer",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "AoE",
+        "Trigger",
+        "Physical",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Time Freeze",
+      "slug": "Time_Freeze",
+      "url": "https://poe2db.tw/us/Time_Freeze",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Time Snap",
+      "slug": "Time_Snap",
+      "url": "https://poe2db.tw/us/Time_Snap",
+      "tier": 1,
+      "tags": [
+        "Spell"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Triskelion Cascade",
+      "slug": "Triskelion_Cascade",
+      "url": "https://poe2db.tw/us/Triskelion_Cascade",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of the Royal Queen",
+      "slug": "Herald_of_the_Royal_Queen",
+      "url": "https://poe2db.tw/us/Herald_of_the_Royal_Queen",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Herald",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of Ice",
+      "slug": "Herald_of_Ice",
+      "url": "https://poe2db.tw/us/Herald_of_Ice",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Cold",
+        "Herald",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Valako's Charge",
+      "slug": "Valakos_Charge",
+      "url": "https://poe2db.tw/us/Valakos_Charge",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Chaining"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Verisium Manifestations",
+      "slug": "Verisium_Manifestations",
+      "url": "https://poe2db.tw/us/Verisium_Manifestations",
+      "tier": 1,
+      "tags": [
+        "Buff",
+        "Minion",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Vivid Stampede",
+      "slug": "Vivid_Stampede",
+      "url": "https://poe2db.tw/us/Vivid_Stampede",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Void Illusion",
+      "slug": "Void_Illusion",
+      "url": "https://poe2db.tw/us/Void_Illusion",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Trigger",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Voltaic Barrier",
+      "slug": "Voltaic_Barrier",
+      "url": "https://poe2db.tw/us/Voltaic_Barrier",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Chaining"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wardbound Minions",
+      "slug": "Wardbound_Minions",
+      "url": "https://poe2db.tw/us/Wardbound_Minions",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "Minion",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wild Protector",
+      "slug": "Wild_Protector",
+      "url": "https://poe2db.tw/us/Wild_Protector",
+      "tier": 1,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shred",
+      "slug": "Shred",
+      "url": "https://poe2db.tw/us/Shred",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Werewolf",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Projectile",
+        "Trigger",
+        "Cold",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rend",
+      "slug": "Rend",
+      "url": "https://poe2db.tw/us/Rend",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Armour Piercing Rounds",
+      "slug": "Armour_Piercing_Rounds",
+      "url": "https://poe2db.tw/us/Armour_Piercing_Rounds",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Entangle",
+      "slug": "Entangle",
+      "url": "https://poe2db.tw/us/Entangle",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Physical",
+        "Duration",
+        "Repeatable",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Explosive Grenade",
+      "slug": "Explosive_Grenade",
+      "url": "https://poe2db.tw/us/Explosive_Grenade",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade",
+        "Fire",
+        "Detonator"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Falling Thunder",
+      "slug": "Falling_Thunder",
+      "url": "https://poe2db.tw/us/Falling_Thunder",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Projectile",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fragmentation Rounds",
+      "slug": "Fragmentation_Rounds",
+      "url": "https://poe2db.tw/us/Fragmentation_Rounds",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Payoff",
+        "Merging"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Frozen Locus",
+      "slug": "Frozen_Locus",
+      "url": "https://poe2db.tw/us/Frozen_Locus",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Furious Slam",
+      "slug": "Furious_Slam",
+      "url": "https://poe2db.tw/us/Furious_Slam",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Melee",
+        "Slam"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Glacial Cascade",
+      "slug": "Glacial_Cascade",
+      "url": "https://poe2db.tw/us/Glacial_Cascade",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Cold",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Killing Palm",
+      "slug": "Killing_Palm",
+      "url": "https://poe2db.tw/us/Killing_Palm",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lunar Assault",
+      "slug": "Lunar_Assault",
+      "url": "https://poe2db.tw/us/Lunar_Assault",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Werewolf",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Permafrost Bolts",
+      "slug": "Permafrost_Bolts",
+      "url": "https://poe2db.tw/us/Permafrost_Bolts",
+      "tier": 1,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Cold",
+        "Merging"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Volcano",
+      "slug": "Volcano",
+      "url": "https://poe2db.tw/us/Volcano",
+      "tier": 1,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flash Grenade",
+      "slug": "Flash_Grenade",
+      "url": "https://poe2db.tw/us/Flash_Grenade",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "High Velocity Rounds",
+      "slug": "High_Velocity_Rounds",
+      "url": "https://poe2db.tw/us/High_Velocity_Rounds",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "Physical",
+        "Duration",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Incendiary Shot",
+      "slug": "Incendiary_Shot",
+      "url": "https://poe2db.tw/us/Incendiary_Shot",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Fire",
+        "Merging"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rolling Magma",
+      "slug": "Rolling_Magma",
+      "url": "https://poe2db.tw/us/Rolling_Magma",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Projectile",
+        "Fire",
+        "Detonator"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Staggering Palm",
+      "slug": "Staggering_Palm",
+      "url": "https://poe2db.tw/us/Staggering_Palm",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Buff",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Projectile",
+        "Physical",
+        "Duration",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Tempest Bell",
+      "slug": "Tempest_Bell",
+      "url": "https://poe2db.tw/us/Tempest_Bell",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Sustained",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wind Blast",
+      "slug": "Wind_Blast",
+      "url": "https://poe2db.tw/us/Wind_Blast",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wing Blast",
+      "slug": "Wing_Blast",
+      "url": "https://poe2db.tw/us/Wing_Blast",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Melee",
+        "Wind"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Pounce",
+      "slug": "Pounce",
+      "url": "https://poe2db.tw/us/Pounce",
+      "tier": 3,
+      "tags": [
+        "Attack",
+        "Minion",
+        "Shapeshift",
+        "Werewolf",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Trigger",
+        "Mark",
+        "Duration",
+        "Travel",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Attrition",
+      "slug": "Attrition",
+      "url": "https://poe2db.tw/us/Attrition",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Briarpatch",
+      "slug": "Briarpatch",
+      "url": "https://poe2db.tw/us/Briarpatch",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Spell",
+        "Persistent",
+        "AoE",
+        "Sustained",
+        "Physical",
+        "Duration",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ghost Dance",
+      "slug": "Ghost_Dance",
+      "url": "https://poe2db.tw/us/Ghost_Dance",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Herald of Blood",
+      "slug": "Herald_of_Blood",
+      "url": "https://poe2db.tw/us/Herald_of_Blood",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Attack",
+        "Persistent",
+        "AoE",
+        "Physical",
+        "Herald",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Savage Fury",
+      "slug": "Savage_Fury",
+      "url": "https://poe2db.tw/us/Savage_Fury",
+      "tier": 4,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "War Banner",
+      "slug": "War_Banner",
+      "url": "https://poe2db.tw/us/War_Banner",
+      "tier": 4,
+      "tags": [
+        "Banner",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Aura",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Fury of the Mountain",
+      "slug": "Fury_of_the_Mountain",
+      "url": "https://poe2db.tw/us/Fury_of_the_Mountain",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Sustained",
+        "Duration",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Galvanic Shards",
+      "slug": "Galvanic_Shards",
+      "url": "https://poe2db.tw/us/Galvanic_Shards",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "Lightning",
+        "Chaining",
+        "Merging"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ice Shards",
+      "slug": "Ice_Shards",
+      "url": "https://poe2db.tw/us/Ice_Shards",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Sustained",
+        "Cold",
+        "Hazard"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ice Strike",
+      "slug": "Ice_Strike",
+      "url": "https://poe2db.tw/us/Ice_Strike",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rapid Shot",
+      "slug": "Rapid_Shot",
+      "url": "https://poe2db.tw/us/Rapid_Shot",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Tempest Flurry",
+      "slug": "Tempest_Flurry",
+      "url": "https://poe2db.tw/us/Tempest_Flurry",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Thunderstorm",
+      "slug": "Thunderstorm",
+      "url": "https://poe2db.tw/us/Thunderstorm",
+      "tier": 5,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Lightning",
+        "Duration",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Gas Grenade",
+      "slug": "Gas_Grenade",
+      "url": "https://poe2db.tw/us/Gas_Grenade",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade",
+        "Fire",
+        "Chaos",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Vaulting Impact",
+      "slug": "Vaulting_Impact",
+      "url": "https://poe2db.tw/us/Vaulting_Impact",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Physical",
+        "Duration",
+        "Travel",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Arctic Howl",
+      "slug": "Arctic_Howl",
+      "url": "https://poe2db.tw/us/Arctic_Howl",
+      "tier": 5,
+      "tags": [
+        "Warcry",
+        "Shapeshift",
+        "Buff",
+        "Werewolf",
+        "AoE",
+        "Cold",
+        "Duration",
+        "Nova"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Devour",
+      "slug": "Devour",
+      "url": "https://poe2db.tw/us/Devour",
+      "tier": 5,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Melee",
+        "Slam"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Artillery Ballista",
+      "slug": "Artillery_Ballista",
+      "url": "https://poe2db.tw/us/Artillery_Ballista",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "Totem",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Explosive Shot",
+      "slug": "Explosive_Shot",
+      "url": "https://poe2db.tw/us/Explosive_Shot",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Fire",
+        "Detonator"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Ferocious Roar",
+      "slug": "Ferocious_Roar",
+      "url": "https://poe2db.tw/us/Ferocious_Roar",
+      "tier": 7,
+      "tags": [
+        "Warcry",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Nova",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Freezing Mark",
+      "slug": "Freezing_Mark",
+      "url": "https://poe2db.tw/us/Freezing_Mark",
+      "tier": 7,
+      "tags": [
+        "Mark",
+        "Buff",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Glacial Bolt",
+      "slug": "Glacial_Bolt",
+      "url": "https://poe2db.tw/us/Glacial_Bolt",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Spell Totem",
+      "slug": "Spell_Totem",
+      "url": "https://poe2db.tw/us/Spell_Totem",
+      "tier": 7,
+      "tags": [
+        "Totem",
+        "Spell",
+        "Duration",
+        "Conditional",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Voltaic Grenade",
+      "slug": "Voltaic_Grenade",
+      "url": "https://poe2db.tw/us/Voltaic_Grenade",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade",
+        "Lightning",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Siphoning Strike",
+      "slug": "Siphoning_Strike",
+      "url": "https://poe2db.tw/us/Siphoning_Strike",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Lightning",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Storm Wave",
+      "slug": "Storm_Wave",
+      "url": "https://poe2db.tw/us/Storm_Wave",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Lightning"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wave of Frost",
+      "slug": "Wave_of_Frost",
+      "url": "https://poe2db.tw/us/Wave_of_Frost",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cross Slash",
+      "slug": "Cross_Slash",
+      "url": "https://poe2db.tw/us/Cross_Slash",
+      "tier": 7,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Werewolf",
+        "AoE",
+        "Melee"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Barkskin",
+      "slug": "Barkskin",
+      "url": "https://poe2db.tw/us/Barkskin",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Barrier Invocation",
+      "slug": "Barrier_Invocation",
+      "url": "https://poe2db.tw/us/Barrier_Invocation",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Invocation",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Defiance Banner",
+      "slug": "Defiance_Banner",
+      "url": "https://poe2db.tw/us/Defiance_Banner",
+      "tier": 8,
+      "tags": [
+        "Banner",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Aura",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Elemental Invocation",
+      "slug": "Elemental_Invocation",
+      "url": "https://poe2db.tw/us/Elemental_Invocation",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Invocation",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lingering Illusion",
+      "slug": "Lingering_Illusion",
+      "url": "https://poe2db.tw/us/Lingering_Illusion",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Duration",
+        "Remnant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shard Scavenger",
+      "slug": "Shard_Scavenger",
+      "url": "https://poe2db.tw/us/Shard_Scavenger",
+      "tier": 8,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Physical",
+        "Lightning",
+        "Cold",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Wolf Pack",
+      "slug": "Wolf_Pack",
+      "url": "https://poe2db.tw/us/Wolf_Pack",
+      "tier": 8,
+      "tags": [
+        "Minion",
+        "Companion",
+        "Persistent",
+        "Physical"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Charged Staff",
+      "slug": "Charged_Staff",
+      "url": "https://poe2db.tw/us/Charged_Staff",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "Attack",
+        "Buff",
+        "AoE",
+        "Lightning",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hand of Chayula",
+      "slug": "Hand_of_Chayula",
+      "url": "https://poe2db.tw/us/Hand_of_Chayula",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Chaos",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mantra of Destruction",
+      "slug": "Mantra_of_Destruction",
+      "url": "https://poe2db.tw/us/Mantra_of_Destruction",
+      "tier": 9,
+      "tags": [
+        "Buff",
+        "Chaos",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Oil Barrage",
+      "slug": "Oil_Barrage",
+      "url": "https://poe2db.tw/us/Oil_Barrage",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Oil Grenade",
+      "slug": "Oil_Grenade",
+      "url": "https://poe2db.tw/us/Oil_Grenade",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade",
+        "Fire",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Siege Ballista",
+      "slug": "Siege_Ballista",
+      "url": "https://poe2db.tw/us/Siege_Ballista",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "Totem",
+        "AoE",
+        "Projectile",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Repeatable"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Stormblast Bolts",
+      "slug": "Stormblast_Bolts",
+      "url": "https://poe2db.tw/us/Stormblast_Bolts",
+      "tier": 9,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Lightning",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Thrashing Vines",
+      "slug": "Thrashing_Vines",
+      "url": "https://poe2db.tw/us/Thrashing_Vines",
+      "tier": 9,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Sustained",
+        "Physical",
+        "Duration",
+        "Plant"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Rampage",
+      "slug": "Rampage",
+      "url": "https://poe2db.tw/us/Rampage",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Bear",
+        "AoE",
+        "Melee",
+        "Slam",
+        "Sustained",
+        "Channelling",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Emergency Reload",
+      "slug": "Emergency_Reload",
+      "url": "https://poe2db.tw/us/Emergency_Reload",
+      "tier": 11,
+      "tags": [
+        "Buff",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Hailstorm Rounds",
+      "slug": "Hailstorm_Rounds",
+      "url": "https://poe2db.tw/us/Hailstorm_Rounds",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Sustained",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Mortar Cannon",
+      "slug": "Mortar_Cannon",
+      "url": "https://poe2db.tw/us/Mortar_Cannon",
+      "tier": 11,
+      "tags": [
+        "Totem",
+        "Grenade",
+        "Duration",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shattering Palm",
+      "slug": "Shattering_Palm",
+      "url": "https://poe2db.tw/us/Shattering_Palm",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike",
+        "Trigger",
+        "Cold"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Shockburst Rounds",
+      "slug": "Shockburst_Rounds",
+      "url": "https://poe2db.tw/us/Shockburst_Rounds",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Lightning",
+        "Payoff"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Tornado",
+      "slug": "Tornado",
+      "url": "https://poe2db.tw/us/Tornado",
+      "tier": 11,
+      "tags": [
+        "Spell",
+        "AoE",
+        "Physical",
+        "Duration",
+        "Wind",
+        "Storm"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Whirling Assault",
+      "slug": "Whirling_Assault",
+      "url": "https://poe2db.tw/us/Whirling_Assault",
+      "tier": 11,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cluster Grenade",
+      "slug": "Cluster_Grenade",
+      "url": "https://poe2db.tw/us/Cluster_Grenade",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Grenade",
+        "Fire"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flicker Strike",
+      "slug": "Flicker_Strike",
+      "url": "https://poe2db.tw/us/Flicker_Strike",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Gathering Storm",
+      "slug": "Gathering_Storm",
+      "url": "https://poe2db.tw/us/Gathering_Storm",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Lightning",
+        "Duration",
+        "Channelling",
+        "Travel"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Plasma Blast",
+      "slug": "Plasma_Blast",
+      "url": "https://poe2db.tw/us/Plasma_Blast",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Lightning",
+        "Channelling"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Siege Cascade",
+      "slug": "Siege_Cascade",
+      "url": "https://poe2db.tw/us/Siege_Cascade",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "AoE",
+        "Ammunition",
+        "Projectile",
+        "Sustained"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Walking Calamity",
+      "slug": "Walking_Calamity",
+      "url": "https://poe2db.tw/us/Walking_Calamity",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Buff",
+        "Bear",
+        "AoE",
+        "Trigger",
+        "Fire",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Lunar Blessing",
+      "slug": "Lunar_Blessing",
+      "url": "https://poe2db.tw/us/Lunar_Blessing",
+      "tier": 13,
+      "tags": [
+        "Warcry",
+        "Attack",
+        "Shapeshift",
+        "Buff",
+        "Werewolf",
+        "AoE",
+        "Trigger",
+        "Cold",
+        "Duration"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Flame Breath",
+      "slug": "Flame_Breath",
+      "url": "https://poe2db.tw/us/Flame_Breath",
+      "tier": 13,
+      "tags": [
+        "Attack",
+        "Shapeshift",
+        "Wyvern",
+        "AoE",
+        "Sustained",
+        "Fire",
+        "Duration",
+        "Channelling",
+        "Detonator"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Cast on Dodge",
+      "slug": "Cast_on_Dodge",
+      "url": "https://poe2db.tw/us/Cast_on_Dodge",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Charge Regulation",
+      "slug": "Charge_Regulation",
+      "url": "https://poe2db.tw/us/Charge_Regulation",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Dread Banner",
+      "slug": "Dread_Banner",
+      "url": "https://poe2db.tw/us/Dread_Banner",
+      "tier": 14,
+      "tags": [
+        "Banner",
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Aura",
+        "Duration",
+        "Conditional"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Feral Invocation",
+      "slug": "Feral_Invocation",
+      "url": "https://poe2db.tw/us/Feral_Invocation",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Invocation",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Reaper's Invocation",
+      "slug": "Reapers_Invocation",
+      "url": "https://poe2db.tw/us/Reapers_Invocation",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Trigger",
+        "Invocation",
+        "Meta"
+      ],
+      "source": "poe2db"
+    },
+    {
+      "name": "Trinity",
+      "slug": "Trinity",
+      "url": "https://poe2db.tw/us/Trinity",
+      "tier": 14,
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Lightning",
+        "Cold",
+        "Fire"
+      ],
+      "source": "poe2db"
+    }
+  ]
+}

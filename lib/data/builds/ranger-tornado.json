@@ -1,0 +1,44 @@
+{
+  "id": "ranger-tornado-shot",
+  "name": "Tornado Shot Ranger",
+  "class": "Ranger",
+  "tags": ["Physical", "Bow", "Attack"],
+  "damageType": "Physical",
+  "defenseType": "Evasion",
+  "gamePhase": ["Campaign", "Mapping", "Endgame"],
+  "difficulty": 4,
+  "likes": 312,
+  "author": "PoE2Scout",
+  "lastUpdated": "2025-01-10",
+  "whyThisBuild": "Tornado Shot fires multiple projectiles that fork and chain, creating a screen-clearing machine. Physical damage scales well with gear and is reliable in all content. High evasion keeps you safe through Dodge.",
+  "coreSkills": ["Tornado Shot", "Barrage", "Splitting Steel"],
+  "supportGems": {
+    "Tornado Shot": ["Greater Multiple Projectiles", "Physical Projectile Attack Damage", "Pierce"],
+    "Barrage": ["Brutality", "Faster Attacks", "Damage on Full Life"]
+  },
+  "keyNodes": [
+    "Point Blank",
+    "Acrobatics",
+    "Phase Acrobatics",
+    "Frenzy Charges",
+    "Ballistic Mastery",
+    "Quill Rain Cluster",
+    "Projectile Damage nodes"
+  ],
+  "gearKeywords": [
+    "High Physical DPS Bow",
+    "Added Physical Damage",
+    "Attack Speed",
+    "Critical Strike Chance",
+    "Evasion Rating",
+    "Frenzy Charge on Hit",
+    "Onslaught on Kill"
+  ],
+  "levelingPath": [
+    "Lv1-30: Use Split Arrow + Lesser Multiple Projectiles. Focus evasion gear. Get Acrobatics early.",
+    "Lv30-60: Swap to Tornado Shot when available. Add Pierce support. Get Phase Acrobatics.",
+    "Lv60-80: Full bow setup. Add Frenzy generation. Farm mid-tier maps for bow upgrades.",
+    "Lv80+: Min-max bow DPS. Get 6-link. Use Dying Sun flask. Push T15+ maps."
+  ],
+  "dataSources": ["https://poe2db.tw", "https://poe.ninja/poe2"]
+}

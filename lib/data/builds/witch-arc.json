@@ -1,0 +1,28 @@
+{
+  "id": "witch-arc",
+  "name": "Arc Chain Witch",
+  "class": "Witch",
+  "subclass": "Sorceress",
+  "tags": ["Lightning", "Spell", "Chain", "AoE"],
+  "damageType": "Lightning",
+  "defenseType": "ES",
+  "gameStage": ["Campaign", "Mapping"],
+  "difficulty": 2,
+  "likes": 312,
+  "author": "LightningMage",
+  "lastUpdated": "2024-12-20",
+  "whyThisBuild": "Arc chains between enemies making it excellent for clearing packs. Energy Shield provides strong defense with Witch's natural ES nodes. Very smooth leveling with constant damage scaling.",
+  "coreSkills": ["Arc", "Lightning Penetration Support", "Chain Support", "Controlled Destruction", "Added Lightning Damage", "Energy Leech Support"],
+  "keyNodes": ["Arcane Guarding", "Static Electricity", "Amplify", "Light Eater", "Ghost Reaver", "Vaal Pact"],
+  "gearKeywords": ["+% Lightning Damage", "Spell Damage", "Cast Speed", "Energy Shield", "+# to Maximum Energy Shield", "Lightning Penetration"],
+  "levelingPath": [
+    "Lv1-30: Arc from Act 1, rush Quickening Covenant notable for cast speed",
+    "Lv30-60: Add Chain Support, get Lightning Penetration node, cap Lightning Resistance",
+    "Lv60-80: Transition to Energy Shield, take Ghost Reaver + Vaal Pact cluster",
+    "Lv80+: Optimize ES pool target 8k+, add Watcher's Eye with Lightning Penetration"
+  ],
+  "poe2dbLinks": {
+    "skill": "https://poe2db.tw/us/Arc",
+    "support": "https://poe2db.tw/us/Chain_Support"
+  }
+}

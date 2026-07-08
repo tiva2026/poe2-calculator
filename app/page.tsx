@@ -1,65 +1,321 @@
-import Image from "next/image";
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { getTopBuilds } from '@/lib/data/builds-db';
+import { CURRENT_SEASON } from '@/lib/copilot/meta-rules';
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: 'PoE2 Tools — Build Copilot + 7-Day Journey + League Migration',
+  description: 'A lightweight Path of Exile 2 toolkit with starter build recommendations, a 7-day beginner journey, and league migration checks.',
+};
+
+const FEATURES = [
+  {
+    href: '/copilot',
+    icon: '🤖',
+    title: 'AI Build Copilot',
+    desc: 'Describe your playstyle and get 3 viable builds with passive tree paths, core skills, gear keywords, and leveling guides.',
+    color: '#c8a96e',
+    badge: 'Core Feature',
+  },
+  {
+    href: '/journey',
+    icon: '🎯',
+    title: '7-Day Beginner Journey',
+    desc: 'Complete one build task and one economy task daily. By day 7, you\'ll master a full PoE2 endgame loop.',
+    color: '#50c878',
+    badge: 'For Beginners',
+  },
+  {
+    href: '/migrate',
+    icon: '🔄',
+    title: 'Season Migration Tool',
+    desc: 'Upload your old league build and get a migration report: what still works, what needs changes, and current meta recommendations.',
+    color: '#4080ff',
+    badge: 'League Start',
+  },
+];
+
+const DAMAGE_COLORS: Record<string, string> = {
+  Physical: '#c8a96e',
+  Fire: '#e05020',
+  Cold: '#4080ff',
+  Lightning: '#ffe040',
+  Chaos: '#c040c0',
+};
+
+export default function HomePage() {
+  const topBuilds = getTopBuilds(6);
+
+  // Calculate days since season start
+  const seasonStart = new Date(CURRENT_SEASON.startDate);
+  const now = new Date();
+  const daysSinceStart = Math.floor((now.getTime() - seasonStart.getTime()) / (1000 * 60 * 60 * 24));
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen" style={{ background: '#0a0a12' }}>
+      {/* Hero */}
+      <section style={{
+        background: 'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,169,110,0.12) 0%, transparent 70%)',
+        borderBottom: '1px solid #2a2a3a',
+        padding: '80px 24px 64px',
+        textAlign: 'center',
+      }}>
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs mb-8" style={{
+          background: 'rgba(200,169,110,0.08)',
+          border: '1px solid rgba(200,169,110,0.25)',
+          color: '#c8a96e',
+          fontWeight: '500',
+        }}>
+          ⚡ Path of Exile 2 · Lightweight Build Toolkit
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <h1 style={{ 
+          fontSize: '56px', 
+          fontWeight: '800', 
+          color: '#e8d5b0', 
+          lineHeight: '1.1',
+          marginBottom: '20px',
+          letterSpacing: '-0.02em',
+        }}>
+          Build smarter.<br />
+          Progress faster.
+        </h1>
+        <p style={{ 
+          color: '#8a8aaa', 
+          fontSize: '18px', 
+          maxWidth: '560px', 
+          margin: '0 auto 40px',
+          lineHeight: '1.6',
+        }}>
+          Compare starter build templates, learn PoE2 through a 7-day progression path, and sanity-check league migration changes.
+        </p>
+        <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <Link href="/copilot" style={{
+            padding: '14px 28px',
+            background: 'linear-gradient(180deg, #c8a96e 0%, #9a7a4a 100%)',
+            border: '1px solid #e8c98e',
+            borderRadius: '6px',
+            color: '#0a0a0f',
+            fontWeight: '700',
+            fontSize: '15px',
+            textDecoration: 'none',
+            boxShadow: '0 2px 8px rgba(200,169,110,0.3)',
+          }}>
+            Get AI Build Recommendations
+          </Link>
+          <Link href="/journey" style={{
+            padding: '14px 28px',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(255,255,255,0.1)',
+            borderRadius: '6px',
+            color: '#e8d5b0',
+            fontWeight: '600',
+            fontSize: '15px',
+            textDecoration: 'none',
+          }}>
+            Start 7-Day Journey
+          </Link>
         </div>
-      </main>
+      </section>
+
+      {/* Season info card */}
+      <section style={{ padding: '32px 24px 0' }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{
+            background: '#12121a',
+            border: '1px solid #2a2a3a',
+            borderRadius: '8px',
+            padding: '20px 24px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '16px',
+          }}>
+            <div>
+              <div style={{ fontSize: '11px', color: '#6b6b8a', textTransform: 'uppercase', letterSpacing: '0.5px', marginBottom: '4px' }}>
+                Current League
+              </div>
+              <div style={{ fontSize: '20px', fontWeight: '700', color: '#c8a96e' }}>
+                {CURRENT_SEASON.name}
+              </div>
+              <div style={{ fontSize: '11px', color: '#6b6b8a', marginTop: '4px' }}>
+                {CURRENT_SEASON.expansionName} · Patch {CURRENT_SEASON.patchVersion}
+              </div>
+            </div>
+            <div style={{ textAlign: 'center' }}>
+              <div style={{ fontSize: '11px', color: '#6b6b8a', marginBottom: '4px' }}>Start Date</div>
+              <div style={{ fontSize: '14px', color: '#e8d5b0' }}>{CURRENT_SEASON.startDate}</div>
+            </div>
+            <div style={{ textAlign: 'center' }}>
+              <div style={{ fontSize: '11px', color: '#6b6b8a', marginBottom: '4px' }}>Days In</div>
+              <div style={{ fontSize: '24px', fontWeight: '700', color: '#50c878' }}>{daysSinceStart}</div>
+            </div>
+            <div style={{ textAlign: 'center' }}>
+              <div style={{ fontSize: '11px', color: '#6b6b8a', marginBottom: '4px' }}>Template Confidence</div>
+              <div style={{ fontSize: '14px', color: '#c8a96e' }}>
+                {CURRENT_SEASON.metaTier === 'S' ? '🔥 S Tier' : CURRENT_SEASON.metaTier === 'A' ? '⭐ A Tier' : 'B Tier'}
+              </div>
+              <div style={{ fontSize: '10px', color: '#6b6b8a', marginTop: '4px' }}>
+                Verified {CURRENT_SEASON.lastVerified}
+              </div>
+            </div>
+            <Link href="/migrate" style={{
+              padding: '10px 20px',
+              background: 'rgba(64,128,255,0.1)',
+              border: '1px solid rgba(64,128,255,0.3)',
+              borderRadius: '4px',
+              color: '#4080ff',
+              fontSize: '13px',
+              fontWeight: '600',
+              textDecoration: 'none',
+            }}>
+              🔄 View League Guide
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 3 Core Features */}
+      <section style={{ padding: '48px 24px' }}>
+        <div className="max-w-5xl mx-auto">
+          <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0', textAlign: 'center', marginBottom: '32px' }}>
+            Three Core Tools
+          </h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+            {FEATURES.map(f => (
+              <Link key={f.href} href={f.href} style={{ textDecoration: 'none' }}>
+                <div style={{
+                  background: '#12121a',
+                  border: `1px solid ${f.color}30`,
+                  borderRadius: '8px',
+                  padding: '24px',
+                  height: '100%',
+                  transition: 'border-color 0.2s',
+                }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '12px' }}>
+                    <span style={{ fontSize: '32px' }}>{f.icon}</span>
+                    <span style={{
+                      fontSize: '10px',
+                      padding: '2px 8px',
+                      borderRadius: '3px',
+                      background: `${f.color}15`,
+                      border: `1px solid ${f.color}40`,
+                      color: f.color,
+                    }}>
+                      {f.badge}
+                    </span>
+                  </div>
+                  <h3 style={{ fontSize: '18px', fontWeight: '700', color: '#e8d5b0', marginBottom: '8px' }}>
+                    {f.title}
+                  </h3>
+                  <p style={{ fontSize: '13px', color: '#8a8aaa', lineHeight: '1.6' }}>
+                    {f.desc}
+                  </p>
+                  <div style={{ marginTop: '16px', fontSize: '12px', color: f.color, fontWeight: '600' }}>
+                    Explore →
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Top Builds */}
+      <section style={{ padding: '0 24px 64px' }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: '700', color: '#e8d5b0' }}>
+              🧭 Starter Build Templates
+            </h2>
+            <Link href="/builds" style={{ fontSize: '13px', color: '#c8a96e', textDecoration: 'none' }}>
+              View All →
+            </Link>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px' }}>
+            {topBuilds.map(build => {
+              const dmgColor = DAMAGE_COLORS[build.damageType] ?? '#c8a96e';
+              return (
+                <Link key={build.id} href={`/builds/${build.id}`} style={{ textDecoration: 'none' }}>
+                  <div style={{
+                    background: '#12121a',
+                    border: '1px solid #2a2a3a',
+                    borderRadius: '8px',
+                    padding: '16px',
+                    transition: 'border-color 0.2s',
+                  }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '8px' }}>
+                      <div>
+                        <div style={{ fontSize: '14px', fontWeight: '700', color: '#e8d5b0', marginBottom: '2px' }}>
+                          {build.name}
+                        </div>
+                        <div style={{ fontSize: '11px', color: '#6b6b8a' }}>{build.class}</div>
+                      </div>
+                      <div style={{ fontSize: '12px', color: '#c8a96e' }}>{build.likes.toLocaleString()} samples</div>
+                    </div>
+                    <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '8px' }}>
+                      <span style={{
+                        fontSize: '10px',
+                        padding: '2px 6px',
+                        borderRadius: '3px',
+                        background: `${dmgColor}15`,
+                        border: `1px solid ${dmgColor}40`,
+                        color: dmgColor,
+                      }}>
+                        {build.damageType}
+                      </span>
+                      <span style={{
+                        fontSize: '10px',
+                        padding: '2px 6px',
+                        borderRadius: '3px',
+                        background: '#1a1a2a',
+                        border: '1px solid #3a3a5a',
+                        color: '#8a8aaa',
+                      }}>
+                        {build.defenseType}
+                      </span>
+                    </div>
+                    <div style={{ fontSize: '11px', color: '#6b6b8a' }}>
+                      {'★'.repeat(build.difficulty)}{'☆'.repeat(5 - build.difficulty)} Difficulty
+                    </div>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer style={{
+        background: '#0e0e16',
+        borderTop: '1px solid #2a2a3a',
+        padding: '32px 24px',
+        textAlign: 'center',
+      }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{ display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap', marginBottom: '16px' }}>
+            {[
+              { href: '/builds', label: 'Build Library' },
+              { href: '/copilot', label: 'AI Copilot' },
+              { href: '/journey', label: '7-Day Journey' },
+              { href: '/migrate', label: 'Season Migration' },
+              { href: '/calculator', label: 'Calculator' },
+              { href: '/guides', label: 'Guides' },
+            ].map(link => (
+              <Link key={link.href} href={link.href} style={{ fontSize: '13px', color: '#6b6b8a', textDecoration: 'none' }}>
+                {link.label}
+              </Link>
+            ))}
+          </div>
+          <div style={{ fontSize: '11px', color: '#4a4a6a' }}>
+            Sources: official patch notes · poe2db.tw · poe.ninja/poe2 · pathofexile.com/api/trade
+          </div>
+          <div style={{ fontSize: '11px', color: '#4a4a6a', marginTop: '4px' }}>
+            Not affiliated with Grinding Gear Games · Path of Exile 2 © GGG
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

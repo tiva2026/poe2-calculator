@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PoE2 Build Toolkit
 
-## Getting Started
+Fan-made Path of Exile 2 toolkit with a synced build archetype catalog, rule-based Build Copilot, 7-day beginner journey, league migration notes, and DPS/defense simulator.
 
-First, run the development server:
+## Data Pipeline
+
+Build archetypes are generated from cached source data instead of being manually written as the primary source.
+
+- `poe2db.tw`: skill gem names, tags, tiers, and source links.
+- `poe.ninja/poe2`: current league class distribution and indexed character counts.
+- Generated catalog: `lib/data/generated/poe2-builds.json`.
+- Cache files: `lib/data/cache/`.
+
+Refresh data:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run sync:poe-data -- --force
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open `http://localhost:3000`.
 
-## Learn More
+## Production Checklist
 
-To learn more about Next.js, take a look at the following resources:
+Set environment variables from `.env.example`:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+NEXT_PUBLIC_SITE_URL=https://poe2calculator.com
+POE2_LEAGUE_URL=runesofaldur
+POE_DATA_CACHE_TTL_MS=21600000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run the full preflight:
 
-## Deploy on Vercel
+```bash
+npm run sync:poe-data -- --force
+npm run verify:production
+npm test
+npm run lint
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Notes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a fan-made tool and is not affiliated with Grinding Gear Games. Exact item prices, skill values, and balance details should be verified on official Path of Exile sources, poe2db.tw, and poe.ninja before spending in-game currency.

@@ -1,0 +1,24 @@
+{
+  "id": "ranger-poison",
+  "name": "Poison Arrow Ranger",
+  "class": "Ranger",
+  "tags": ["Chaos", "Bow", "DoT"],
+  "gamePhase": ["Campaign", "Mapping", "Endgame"],
+  "damageType": "Chaos",
+  "defenseType": "Life",
+  "difficulty": 3,
+  "likes": 187,
+  "author": "ToxicShot",
+  "lastUpdated": "2025-01-10",
+  "description": "Poison Arrow stacks multiple poison DoT instances. High single-target damage for bosses.",
+  "whyThisBuild": "Poison scales extremely well with investment. Stack Chaos DoT multiplier and watch bosses melt.",
+  "coreSkills": ["Poison Arrow", "Withering Step", "Grace"],
+  "keyNodes": ["Entropy", "Heartseeker", "Toxic Strikes", "Vile Toxins"],
+  "gearKeywords": ["Chaos Damage over Time Multiplier", "+1 to Level of Chaos Skills", "Increased Poison Duration", "Malevolence Effect"],
+  "levelingPath": {
+    "1-30": "Use Caustic Arrow + Pierce support for clear. Get basic resistances on gear.",
+    "30-60": "Switch to Poison Arrow + Vicious Projectiles. Start stacking Chaos DoT multi.",
+    "60-80": "Reach maps, pick up Empower for main skill. Use Despair curse.",
+    "80+": "Fully invest in DoT multi gear. Use Wither totem for bosses."
+  }
+}

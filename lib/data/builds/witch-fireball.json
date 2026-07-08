@@ -1,0 +1,41 @@
+{
+  "id": "witch-fireball-001",
+  "name": "Fireball Ignite Witch",
+  "class": "Witch",
+  "ascendancy": "Sorceress",
+  "version": "0.2.0",
+  "season": "Season 2",
+  "difficulty": 2,
+  "tags": ["Fire", "Spell", "Ignite", "AoE"],
+  "gameStage": ["Campaign", "Mapping", "Endgame"],
+  "damageType": "Fire",
+  "defenseType": "ES",
+  "dpsEstimate": "2.4M",
+  "likes": 342,
+  "author": "PoE2Guide",
+  "lastUpdated": "2025-12-01",
+  "whyThisBuild": "Fireball Ignite leverages the burn DoT mechanic so you deal sustained high damage without standing in danger. Energy Shield provides strong survivability, suitable for beginners through veterans.",
+  "coreSkills": ["Fireball", "Flame Wall", "Combustion Support", "Ignite Proliferation"],
+  "keyNodes": [
+    "Elemental Overload",
+    "Fire Penetration cluster",
+    "Elemental Aegis",
+    "Witch starting area life/ES nodes",
+    "Infernal Mantle"
+  ],
+  "gearKeywords": [
+    "+% Fire Damage",
+    "Spell Critical Strike Chance",
+    "Energy Shield",
+    "Fire Penetration",
+    "Ignite Chance",
+    "Cast Speed"
+  ],
+  "levelingPath": [
+    "Lv1-30: Use Fireball as main skill, add Flame Wall to boost ignite rate, path through ES nodes",
+    "Lv30-60: Unlock Combustion Support, focus on ignite build, acquire first ES gear pieces",
+    "Lv60-80: Cap all four elemental resistances, find Fire Penetration affix gear",
+    "Lv80+: Maximize total ES, push Spell Crit cap, tackle map modifiers"
+  ],
+  "source": "Build data manually curated. Skill info from https://poe2db.tw"
+}

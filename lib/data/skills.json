@@ -1,0 +1,301 @@
+[
+  {
+    "id": "fireball",
+    "name": "Fireball",
+    "type": "Active",
+    "tags": ["Fire", "Spell", "AoE", "Projectile"],
+    "description": "Unleashes a ball of fire towards a target which explodes, damaging and igniting enemies in an area around it.",
+    "damageEffectiveness": 1.4,
+    "baseStats": { "damageMultiplier": 1.4, "aoeRadius": 18, "castTime": 0.75 },
+    "levelScaling": "5% increased Damage per level"
+  },
+  {
+    "id": "lightning_strike",
+    "name": "Lightning Strike",
+    "type": "Active",
+    "tags": ["Lightning", "Attack", "Melee", "Projectile"],
+    "description": "Infuses your melee weapon with electrical energies as you strike the enemy, converting some physical damage to lightning.",
+    "damageEffectiveness": 1.2,
+    "baseStats": { "damageMultiplier": 1.2, "projectileCount": 3, "lightningConversion": 0.5 },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "tornado_shot",
+    "name": "Tornado Shot",
+    "type": "Active",
+    "tags": ["Physical", "Attack", "Bow", "Projectile", "AoE"],
+    "description": "Fires a piercing shot that creates a tornado at the end of its path, which then fires additional projectiles.",
+    "damageEffectiveness": 1.0,
+    "baseStats": { "damageMultiplier": 1.0, "projectileCount": 5, "tornadoDuration": 4 },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "raise_zombie",
+    "name": "Raise Zombie",
+    "type": "Active",
+    "tags": ["Minion", "Chaos", "Duration"],
+    "description": "Raises a zombie minion from a corpse, which will follow you and attack enemies with a melee attack.",
+    "damageEffectiveness": 0.8,
+    "baseStats": { "maxZombies": 6, "zombieLife": 1000, "zombieDamage": 0.8 },
+    "levelScaling": "Zombie Life and Damage increase per level"
+  },
+  {
+    "id": "cyclone",
+    "name": "Cyclone",
+    "type": "Active",
+    "tags": ["Physical", "Attack", "Melee", "AoE", "Channel"],
+    "description": "Channel this skill to move and spin, repeatedly striking all nearby enemies.",
+    "damageEffectiveness": 0.44,
+    "baseStats": { "damageMultiplier": 0.44, "aoeRadius": 11, "hitsPerSecond": 5.77 },
+    "levelScaling": "3% increased Damage per level"
+  },
+  {
+    "id": "arc",
+    "name": "Arc",
+    "type": "Active",
+    "tags": ["Lightning", "Spell", "Chaining", "AoE"],
+    "description": "An arc of lightning stretches from the caster to a targeted enemy and chains on to other nearby enemies.",
+    "damageEffectiveness": 1.0,
+    "baseStats": { "damageMultiplier": 1.0, "chainCount": 7, "castTime": 0.7 },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "explosive_arrow",
+    "name": "Explosive Arrow",
+    "type": "Active",
+    "tags": ["Fire", "Attack", "Bow", "AoE", "Duration"],
+    "description": "Fires an arrow which acts as a short duration fuse. When the fuse expires, the arrow detonates dealing fire damage.",
+    "damageEffectiveness": 1.5,
+    "baseStats": { "damageMultiplier": 1.5, "maxFuses": 20, "fuseDuration": 1.0 },
+    "levelScaling": "5% increased Damage per level"
+  },
+  {
+    "id": "blade_vortex",
+    "name": "Blade Vortex",
+    "type": "Active",
+    "tags": ["Physical", "Spell", "AoE", "Duration"],
+    "description": "This spell creates ethereal blades which orbit in an area around you, dealing damage every 0.6 seconds.",
+    "damageEffectiveness": 0.35,
+    "baseStats": { "damageMultiplier": 0.35, "maxBlades": 10, "hitRate": 0.6 },
+    "levelScaling": "3% increased Damage per level"
+  },
+  {
+    "id": "ice_nova",
+    "name": "Ice Nova",
+    "type": "Active",
+    "tags": ["Cold", "Spell", "AoE"],
+    "description": "A chilling circle of ice expands from the caster, dealing cold damage to all enemies in its path.",
+    "damageEffectiveness": 1.1,
+    "baseStats": { "damageMultiplier": 1.1, "aoeRadius": 20, "castTime": 0.7 },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "ground_slam",
+    "name": "Ground Slam",
+    "type": "Active",
+    "tags": ["Physical", "Attack", "Melee", "AoE"],
+    "description": "The character slams the ground in front of them, creating a wave that travels forward and damages enemies.",
+    "damageEffectiveness": 1.3,
+    "baseStats": { "damageMultiplier": 1.3, "stunChance": 0.3, "waveLength": 30 },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "frostbolt",
+    "name": "Frostbolt",
+    "type": "Active",
+    "tags": ["Cold", "Spell", "Projectile"],
+    "description": "Fires a slow-moving projectile that pierces through enemies, dealing cold damage.",
+    "damageEffectiveness": 1.2,
+    "baseStats": { "damageMultiplier": 1.2, "projectileSpeed": 0.5, "piercing": true },
+    "levelScaling": "4% increased Damage per level"
+  },
+  {
+    "id": "spark",
+    "name": "Spark",
+    "type": "Active",
+    "tags": ["Lightning", "Spell", "Projectile", "Duration"],
+    "description": "Launches unpredictable sparks that move randomly until they hit an enemy or expire.",
+    "damageEffectiveness": 0.65,
+    "baseStats": { "damageMultiplier": 0.65, "sparkCount": 3, "duration": 2.0 },
+    "levelScaling": "3% increased Damage per level"
+  },
+  {
+    "id": "contagion",
+    "name": "Contagion",
+    "type": "Active",
+    "tags": ["Chaos", "Spell", "AoE", "Duration"],
+    "description": "Applies a debuff to a target enemy, dealing chaos damage over time. Spreads on death.",
+    "damageEffectiveness": 0.0,
+    "baseStats": { "dotMultiplier": 1.0, "duration": 3.0, "spreadRadius": 20 },
+    "levelScaling": "5% increased Damage per level"
+  },
+  {
+    "id": "essence_drain",
+    "name": "Essence Drain",
+    "type": "Active",
+    "tags": ["Chaos", "Spell", "Projectile", "Duration"],
+    "description": "Fires a projectile that applies a damage over time debuff. You are healed for a portion of the debuff damage.",
+    "damageEffectiveness": 0.0,
+    "baseStats": { "dotMultiplier": 1.0, "lifeLeech": 0.5, "duration": 3.0 },
+    "levelScaling": "5% increased Damage per level"
+  },
+  {
+    "id": "summon_skeletons",
+    "name": "Summon Skeletons",
+    "type": "Active",
+    "tags": ["Minion", "Duration"],
+    "description": "Summons Skeleton Minions from the ground to fight for you. Each skeleton lasts for a duration.",
+    "damageEffectiveness": 0.7,
+    "baseStats": { "maxSkeletons": 5, "skeletonLife": 500, "duration": 20 },
+    "levelScaling": "Skeleton stats increase per level"
+  },
+  {
+    "id": "concentrated_effect",
+    "name": "Concentrated Effect",
+    "type": "Support",
+    "tags": ["AoE"],
+    "effect": "Supported Skills deal 49% more Area Damage. Supported Skills have 30% less Area of Effect.",
+    "moreMultiplier": 1.49,
+    "aoeReduction": 0.7
+  },
+  {
+    "id": "controlled_destruction",
+    "name": "Controlled Destruction",
+    "type": "Support",
+    "tags": ["Spell"],
+    "effect": "Supported Spell Skills deal 44% more Spell Damage. Supported Skills have 100% reduced Critical Strike Chance.",
+    "moreMultiplier": 1.44,
+    "critReduction": 1.0
+  },
+  {
+    "id": "added_fire_damage",
+    "name": "Added Fire Damage",
+    "type": "Support",
+    "tags": ["Fire", "Attack", "Spell"],
+    "effect": "Supported Skills gain 15-23 to 22-35 Added Fire Damage.",
+    "addedFireMin": 15,
+    "addedFireMax": 35
+  },
+  {
+    "id": "melee_physical_damage",
+    "name": "Melee Physical Damage",
+    "type": "Support",
+    "tags": ["Attack", "Melee"],
+    "effect": "Supported Skills deal 40% more Melee Physical Damage. Supported Skills have 10% less Attack Speed.",
+    "moreMultiplier": 1.4,
+    "attackSpeedReduction": 0.9
+  },
+  {
+    "id": "multistrike",
+    "name": "Multistrike",
+    "type": "Support",
+    "tags": ["Attack", "Melee"],
+    "effect": "Supported Melee Attack Skills repeat 2 additional times. Supported Skills deal 44% less Damage on Repeat.",
+    "repeatCount": 2,
+    "repeatDamage": 0.56
+  },
+  {
+    "id": "added_lightning_damage",
+    "name": "Added Lightning Damage",
+    "type": "Support",
+    "tags": ["Lightning", "Attack", "Spell"],
+    "effect": "Supported Skills gain 1-28 to 1-52 Added Lightning Damage.",
+    "addedLightningMin": 1,
+    "addedLightningMax": 52
+  },
+  {
+    "id": "greater_multiple_projectiles",
+    "name": "Greater Multiple Projectiles",
+    "type": "Support",
+    "tags": ["Projectile"],
+    "effect": "Supported Skills fire 4 additional Projectiles. Supported Skills deal 26% less Projectile Damage.",
+    "additionalProjectiles": 4,
+    "damagePenalty": 0.74
+  },
+  {
+    "id": "added_cold_damage",
+    "name": "Added Cold Damage",
+    "type": "Support",
+    "tags": ["Cold", "Attack", "Spell"],
+    "effect": "Supported Skills gain 11-17 to 17-26 Added Cold Damage.",
+    "addedColdMin": 11,
+    "addedColdMax": 26
+  },
+  {
+    "id": "faster_attacks",
+    "name": "Faster Attacks",
+    "type": "Support",
+    "tags": ["Attack"],
+    "effect": "Supported Attack Skills have 20% more Attack Speed.",
+    "moreAttackSpeed": 1.2
+  },
+  {
+    "id": "minion_damage",
+    "name": "Minion Damage",
+    "type": "Support",
+    "tags": ["Minion"],
+    "effect": "Supported Skills have Minions that deal 49% more Damage. Supported Skills have Minions with 10% less Maximum Life.",
+    "moreMultiplier": 1.49,
+    "minionLifePenalty": 0.9
+  },
+  {
+    "id": "spell_echo",
+    "name": "Spell Echo",
+    "type": "Support",
+    "tags": ["Spell"],
+    "effect": "Supported Spells repeat an additional time. Supported Skills deal 10% less Damage.",
+    "repeatCount": 1,
+    "damagePenalty": 0.9
+  },
+  {
+    "id": "lightning_penetration",
+    "name": "Lightning Penetration",
+    "type": "Support",
+    "tags": ["Lightning"],
+    "effect": "Supported Skills Penetrate 35% Lightning Resistance.",
+    "penetration": 35
+  },
+  {
+    "id": "elemental_damage_with_attacks",
+    "name": "Elemental Damage with Attacks",
+    "type": "Support",
+    "tags": ["Attack", "Elemental"],
+    "effect": "Supported Attack Skills deal 39% more Elemental Damage.",
+    "moreMultiplier": 1.39
+  },
+  {
+    "id": "burning_damage",
+    "name": "Burning Damage",
+    "type": "Support",
+    "tags": ["Fire", "Duration"],
+    "effect": "Supported Skills deal 39% more Burning Damage.",
+    "moreMultiplier": 1.39
+  },
+  {
+    "id": "ignite_proliferation",
+    "name": "Ignite Proliferation",
+    "type": "Support",
+    "tags": ["Fire", "AoE"],
+    "effect": "Supported Skills have Ignites spread to nearby enemies. Supported Skills deal 20% less Damage.",
+    "spreadRadius": 15,
+    "damagePenalty": 0.8
+  },
+  {
+    "id": "fortify",
+    "name": "Fortify",
+    "type": "Support",
+    "tags": ["Attack", "Melee"],
+    "effect": "Supported Melee Attacks grant Fortify on Hit. Supported Skills deal 20% less Damage.",
+    "fortifyOnHit": true,
+    "damagePenalty": 0.8
+  },
+  {
+    "id": "infused_channelling",
+    "name": "Infused Channelling",
+    "type": "Support",
+    "tags": ["Channel"],
+    "effect": "Supported Channelling Skills deal 39% more Damage while Channelling.",
+    "moreMultiplier": 1.39,
+    "damagePenalty": 0.9
+  }
+]

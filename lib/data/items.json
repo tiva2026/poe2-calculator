@@ -1,0 +1,36 @@
+{
+  "weapons": [
+    {"id": "w001", "name": "Driftwood Wand", "type": "Wand", "slot": "MainHand", "baseDamage": {"min": 3, "max": 7}, "attackSpeed": 1.4, "critChance": 7, "implicitMods": ["(8-12)% increased Spell Damage"]},
+    {"id": "w002", "name": "Rusted Sword", "type": "One Hand Sword", "slot": "MainHand", "baseDamage": {"min": 5, "max": 11}, "attackSpeed": 1.5, "critChance": 5, "implicitMods": ["(10-15)% increased Accuracy Rating"]},
+    {"id": "w003", "name": "Crude Bow", "type": "Bow", "slot": "TwoHand", "baseDamage": {"min": 4, "max": 12}, "attackSpeed": 1.4, "critChance": 5, "implicitMods": []},
+    {"id": "w004", "name": "Driftwood Club", "type": "One Hand Mace", "slot": "MainHand", "baseDamage": {"min": 6, "max": 10}, "attackSpeed": 1.3, "critChance": 5, "implicitMods": []},
+    {"id": "w005", "name": "Nailed Fist", "type": "Claw", "slot": "MainHand", "baseDamage": {"min": 2, "max": 6}, "attackSpeed": 1.6, "critChance": 6.5, "implicitMods": ["(2-4)% of Physical Attack Damage Leeched as Life"]},
+    {"id": "w006", "name": "Gnarled Branch", "type": "Staff", "slot": "TwoHand", "baseDamage": {"min": 4, "max": 8}, "attackSpeed": 1.2, "critChance": 6, "implicitMods": ["18% Chance to Block Attack Damage while wielding a Staff"]},
+    {"id": "w007", "name": "Skinning Knife", "type": "Dagger", "slot": "MainHand", "baseDamage": {"min": 3, "max": 8}, "attackSpeed": 1.5, "critChance": 6.5, "implicitMods": ["(30-40)% increased Global Critical Strike Chance"]},
+    {"id": "w008", "name": "Rusted Axe", "type": "One Hand Axe", "slot": "MainHand", "baseDamage": {"min": 7, "max": 13}, "attackSpeed": 1.3, "critChance": 5, "implicitMods": []},
+    {"id": "w009", "name": "Crossbow", "type": "Crossbow", "slot": "TwoHand", "baseDamage": {"min": 8, "max": 16}, "attackSpeed": 0.9, "critChance": 5, "implicitMods": ["Fires Bolts"]}
+  ],
+  "armour": [
+    {"id": "a001", "name": "Plate Vest", "type": "Body Armour", "slot": "Body", "baseArmour": 6, "baseEvasion": 0, "baseES": 0, "implicitMods": []},
+    {"id": "a002", "name": "Shabby Jerkin", "type": "Body Armour", "slot": "Body", "baseArmour": 0, "baseEvasion": 6, "baseES": 0, "implicitMods": []},
+    {"id": "a003", "name": "Simple Robe", "type": "Body Armour", "slot": "Body", "baseArmour": 0, "baseEvasion": 0, "baseES": 6, "implicitMods": []},
+    {"id": "a004", "name": "Iron Hat", "type": "Helmet", "slot": "Helmet", "baseArmour": 4, "baseEvasion": 0, "baseES": 0, "implicitMods": []},
+    {"id": "a005", "name": "Leather Cap", "type": "Helmet", "slot": "Helmet", "baseArmour": 0, "baseEvasion": 4, "baseES": 0, "implicitMods": []},
+    {"id": "a006", "name": "Vine Circlet", "type": "Helmet", "slot": "Helmet", "baseArmour": 0, "baseEvasion": 0, "baseES": 4, "implicitMods": []},
+    {"id": "a007", "name": "Rusted Gauntlets", "type": "Gloves", "slot": "Gloves", "baseArmour": 3, "baseEvasion": 0, "baseES": 0, "implicitMods": []},
+    {"id": "a008", "name": "Wrapped Mitts", "type": "Gloves", "slot": "Gloves", "baseArmour": 0, "baseEvasion": 3, "baseES": 0, "implicitMods": []},
+    {"id": "a009", "name": "Rusted Greaves", "type": "Boots", "slot": "Boots", "baseArmour": 3, "baseEvasion": 0, "baseES": 0, "implicitMods": ["(10-15)% increased Movement Speed"]},
+    {"id": "a010", "name": "Rawhide Boots", "type": "Boots", "slot": "Boots", "baseArmour": 0, "baseEvasion": 3, "baseES": 0, "implicitMods": ["(10-15)% increased Movement Speed"]},
+    {"id": "a011", "name": "Plank Kite Shield", "type": "Shield", "slot": "OffHand", "baseArmour": 4, "baseEvasion": 0, "baseES": 0, "blockChance": 22, "implicitMods": []}
+  ],
+  "jewellery": [
+    {"id": "j001", "name": "Coral Ring", "type": "Ring", "slot": "Ring1", "implicitMods": ["+(2-4) to maximum Life"]},
+    {"id": "j002", "name": "Iron Ring", "type": "Ring", "slot": "Ring1", "implicitMods": ["Adds 1 to 4 Physical Damage to Attacks"]},
+    {"id": "j003", "name": "Paua Ring", "type": "Ring", "slot": "Ring1", "implicitMods": ["+(6-8) to maximum Mana"]},
+    {"id": "j004", "name": "Amber Amulet", "type": "Amulet", "slot": "Amulet", "implicitMods": ["+(20-30) to Strength"]},
+    {"id": "j005", "name": "Jade Amulet", "type": "Amulet", "slot": "Amulet", "implicitMods": ["+(20-30) to Dexterity"]},
+    {"id": "j006", "name": "Lapis Amulet", "type": "Amulet", "slot": "Amulet", "implicitMods": ["+(20-30) to Intelligence"]},
+    {"id": "j007", "name": "Rustic Sash", "type": "Belt", "slot": "Belt", "implicitMods": ["(12-24)% increased Global Physical Damage"]},
+    {"id": "j008", "name": "Chain Belt", "type": "Belt", "slot": "Belt", "implicitMods": ["+(9-20) to maximum Mana"]}
+  ]
+}
